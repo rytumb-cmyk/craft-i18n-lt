@@ -407,3 +407,40 @@ theme	Appearance	Išvaizda
 	{n} h ago	Prieš {n} val.
 	{n} min ago	Prieš {n} min.
 	−Bin	−Dvej.
+@id	sizing.imageSizeTitle	Vaizdo dydis
+@id	sizing.canvasSizeTitle	Drobės dydis
+@id	sizing.imageSize	Vaizdo dydis
+@id	sizing.sizeWas	{size} (buvo {old})
+@id	sizing.dimensions	Matmenys
+@id	sizing.dimensionsValue	{width} × {height}
+@id	sizing.currentSize	Dabartinis dydis
+@id	sizing.newSize	Naujas dydis
+@id	sizing.width	Plotis
+@id	sizing.height	Aukštis
+@id	sizing.resolution	Raiška
+@id	sizing.widthUnit	Pločio vienetas
+@id	sizing.heightUnit	Aukščio vienetas
+@id	sizing.resolutionUnit	Raiškos vienetas
+@id	sizing.resample	Diskretizuoti iš naujo
+@id	sizing.resampleMethod	Pakartotinio diskretizavimo metodas
+@id	sizing.scaleStyles	Keisti stilių mastelį
+@id	sizing.relative	Santykinis
+@id	sizing.anchor	Atraminis taškas
+@id	sizing.extension	Drobės išplėtimo spalva
+@id	sizing.resampleOff	Įjunkite pakartotinį diskretizavimą, kad galėtumėte keisti pikselių skaičių.
+@id	sizing.tooLarge	Kiekviena kraštinė turi būti nuo 1 iki {max} pikselių.
+@id	sizing.automatic	Automatinis
+@id	sizing.preserveDetails	Išsaugoti detales
+@id	sizing.bicubicSmoother	Švelnesnis bikubinis (didinant)
+@id	sizing.bicubicSharper	Ryškesnis bikubinis (mažinant)
+@id	sizing.bicubic	Bikubinis (švelniems perėjimams)
+@id	sizing.nearestNeighbor	Artimiausio kaimyno (aštrioms briaunoms)
+@id	sizing.bilinear	Bilinijinis
+@id	sizing.lanczos	Lanczos (ryškus)
+@id	sizing.foreground	Priekinio plano spalva
+@id	sizing.background	Fono spalva
+@id	sizing.white	Balta
+@id	sizing.black	Juoda
+@id	sizing.gray	Pilka
+@id	sizing.other	Kita
+@id	sizing.transparent	Skaidri
