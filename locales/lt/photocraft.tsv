@@ -4660,3 +4660,5 @@ shape	Appearance	Išvaizda
 	Localized color groups	Lokalizuotos spalvų grupės
 	Localized Color Groups	Lokalizuotos spalvų grupės
 	Selection Preview	Žymėjimo peržiūra
+@id	colorRange.localized	Lokalizuotos spalvų grupės
+@id	colorRange.selectionPreview	Žymėjimo peržiūra
