@@ -518,3 +518,252 @@ theme	Appearance	Išvaizda
 @id	paintBar.combination10	Labai šlapias
 @id	paintBar.combination11	Labai šlapias, mažas maišymas
 @id	paintBar.combination12	Labai šlapias, intensyvus maišymas
+@id	crop.frame	Apkirpimas
+@id	crop.cropTo	Apkirpti iki…
+@id	crop.cropToX	X
+@id	crop.cropToY	Y
+@id	crop.cropToWidth	Plotis
+@id	crop.cropToHeight	Aukštis
+@id	crop.cropToAngle	Kampas
+@id	crop.perspectiveWhole	Visos perspektyvos apkirpimas
+@id	crop.perspectiveGroup	Perspektyvos apkirpimas
+@id	crop.perspectiveTopLeftCorner	Viršutinis kairysis kampas
+@id	crop.perspectiveTopRightCorner	Viršutinis dešinysis kampas
+@id	crop.perspectiveBottomRightCorner	Apatinis dešinysis kampas
+@id	crop.perspectiveBottomLeftCorner	Apatinis kairysis kampas
+@id	crop.perspectiveCropTo	Perspektyvą apkirpti iki…
+@id	cropBar.presets	Apkirpimo proporcijos
+@id	cropBar.ratio	Proporcija
+@id	cropBar.sizeMode	P × A × raiška
+@id	cropBar.ratioOriginal	Pradinė proporcija
+@id	cropBar.ratioSquare	1 : 1 (kvadratas)
+@id	cropBar.ratio4x5	4 : 5 (8 : 10)
+@id	cropBar.ratio5x7	5 : 7
+@id	cropBar.ratio2x3	2 : 3 (4 : 6)
+@id	cropBar.ratio16x9	16 : 9
+@id	cropBar.frontImage	Priekinis vaizdas
+@id	cropBar.newPreset	Nauja apkirpimo nuostata…
+@id	cropBar.deletePreset	Šalinti apkirpimo nuostatą…
+@id	cropBar.ppi	ppi
+@id	cropBar.pixelsPerInch	px/col.
+@id	cropBar.pixelsPerCentimeter	px/cm
+@id	cropBar.width	Plotis
+@id	cropBar.height	Aukštis
+@id	cropBar.resolution	Raiška
+@id	cropBar.resolutionUnit	Raiškos vienetas
+@id	cropBar.swap	Sukeisti aukštį ir plotį
+@id	cropBar.clear	Išvalyti
+@id	cropBar.straightenName	Ištiesinti
+@id	cropBar.straighten	Ištiesinti vaizdą nubrėžiant liniją
+@id	cropBar.overlay	Nustatyti apkirpimo įrankio perdangos parinktis
+@id	cropBar.thirds	Trečdalių taisyklė
+@id	cropBar.grid	Tinklelis
+@id	cropBar.diagonal	Įstrižainė
+@id	cropBar.triangle	Trikampis
+@id	cropBar.goldenRatio	Aukso pjūvis
+@id	cropBar.goldenSpiral	Aukso spiralė
+@id	cropBar.showAuto	Perdangą rodyti automatiškai
+@id	cropBar.showAlways	Perdangą rodyti visada
+@id	cropBar.showNever	Perdangos nerodyti
+@id	cropBar.cycleOverlay	Keisti perdangos tipą
+@id	cropBar.cycleOrientation	Keisti orientaciją
+@id	cropBar.options	Papildomos apkirpimo parinktys
+@id	cropBar.classicMode	Naudoti klasikinį režimą
+@id	cropBar.showCroppedArea	Rodyti apkirptą sritį
+@id	cropBar.autoCenter	Automatiškai centruoti peržiūrą
+@id	cropBar.shield	Įjungti apkirpimo srities uždangą
+@id	cropBar.colorName	Spalva
+@id	cropBar.matchCanvas	Sutapatinti
+@id	cropBar.custom	Pasirinktinė…
+@id	cropBar.shieldColor	Apkirpimo srities uždangos spalva
+@id	cropBar.opacityName	Nepermatomumas
+@id	cropBar.autoAdjust	Automatiškai koreguoti nepermatomumą
+@id	cropBar.deletePixels	Šalinti apkirptus pikselius
+@id	cropBar.fillName	Užpildas
+@id	cropBar.fillBackground	Fonas (numatyta)
+@id	cropBar.fillContentAware	Turinį atitinkantis užpildas
+@id	cropBar.selection	Pažymėta sritis
+@id	cropBar.fillTransparent	Skaidrus (numatyta)
+@id	cropBar.resetTip	Atkurti apkirpimo rėmelį, vaizdo pasukimą ir proporcijos nuostatas
+@id	cropBar.fillHelp	Rodyti iššokantį užpildymo metodų paaiškinimą
+@id	cropBar.fillHelpTitle	Užpildymo parinktys
+@id	cropBar.fillHelpBackground	Fonas (numatyta):
+@id	cropBar.fillHelpBackgroundText	Išplėstą sritį užpildyti fono spalva arba skaidriais pikseliais
+@id	cropBar.fillHelpContentAware	Turinį atitinkantis užpildas
+@id	cropBar.fillHelpContentAwareText	Paimti vaizdo dalies turinį ir juo užpildyti nedidelę sritį
+@id	cropBar.showGrid	Rodyti tinklelį
+@id	cropBar.commit	Patvirtinti dabartinį apkirpimą
+@id	cropBar.cancel	Atšaukti dabartinį apkirpimą
+@id	shape.properties	Figūros savybės
+@id	shape.appearance	Išvaizda
+@id	shape.shape	Figūra
+@id	shape.fill	Užpildas
+@id	shape.stroke	Kontūras
+@id	shape.fillColor	Užpildo spalva
+@id	shape.strokeColor	Kontūro spalva
+@id	shape.strokeWidth	Kontūro storis
+@id	shape.strokeStyle	Kontūro stilius
+@id	shape.setFillType	Nustatyti figūros užpildo tipą
+@id	shape.setStrokeType	Nustatyti figūros kontūro tipą
+@id	shape.width	P
+@id	shape.widthName	Plotis
+@id	shape.height	A
+@id	shape.heightName	Aukštis
+@id	shape.cornerRadius	Kampo spindulys
+@id	shape.topLeft	Viršutinis kairysis
+@id	shape.topRight	Viršutinis dešinysis
+@id	shape.bottomRight	Apatinis dešinysis
+@id	shape.bottomLeft	Apatinis kairysis
+@id	shape.sides	Kraštinės
+@id	shape.starRatio	Žvaigždės proporcija
+@id	shape.weight	Storis
+@id	shape.radius	Spindulys
+@id	shape.mode	Režimas
+@id	shape.shapeMode	Figūra
+@id	shape.pathMode	Kontūras
+@id	shape.pixelsMode	Pikseliai
+@id	shape.arrowheads	Rodyklių galvutės
+@id	shape.arrowStart	Pradžia
+@id	shape.arrowEnd	Pabaiga
+@id	shape.arrowWidth	Plotis
+@id	shape.arrowLength	Ilgis
+@id	shape.arrowConcavity	Įgaubtumas
+@id	shape.setAsDefault	Nustatyti kaip numatytąjį
+@id	shape.setAsDefaultTip	Šias nuostatas naudoti naujoms rodyklėms
+@id	shape.shapeOptions	Papildomos figūrų ir kontūrų parinktys
+@id	shape.unconstrained	Be apribojimų
+@id	shape.square	Kvadratas
+@id	shape.fixedSize	Fiksuotas dydis
+@id	shape.proportional	Proporcingas
+@id	shape.fromCenter	Nuo centro
+@id	shape.fixedWidth	Fiksuotas plotis
+@id	shape.fixedHeight	Fiksuotas aukštis
+@id	shape.ratioWidth	Proporcingas plotis
+@id	shape.ratioHeight	Proporcingas aukštis
+@id	shapeDragTool.width	Plotis
+@id	shapeDragTool.height	Aukštis
+@id	shapeDragTool.size	{width} × {height}
+@id	shapeDragTool.draw	Brėžti figūrą
+@id	shapeDragTool.rectangle	Stačiakampis
+@id	shapeDragTool.roundedRectangle	Suapvalintas stačiakampis
+@id	shapeDragTool.ellipse	Elipsė
+@id	shapeDragTool.triangle	Trikampis
+@id	shapeDragTool.polygon	Daugiakampis
+@id	shapeDragTool.star	Žvaigždė
+@id	shapeDragTool.line	Linija
+@id	shapeDragTool.custom	Pasirinktinė figūra
+@id	createShape.rectangle	Kurti stačiakampį
+@id	createShape.roundedRectangle	Kurti suapvalintą stačiakampį
+@id	createShape.ellipse	Kurti elipsę
+@id	createShape.triangle	Kurti trikampį
+@id	createShape.polygon	Kurti daugiakampį
+@id	createShape.star	Kurti žvaigždę
+@id	createShape.width	Plotis
+@id	createShape.height	Aukštis
+@id	createShape.radius	Spindulys
+@id	createShape.topLeft	Viršutinis kairysis
+@id	createShape.topRight	Viršutinis dešinysis
+@id	createShape.bottomRight	Apatinis dešinysis
+@id	createShape.bottomLeft	Apatinis kairysis
+@id	createShape.linkRadii	Susieti spindulius
+@id	createShape.sides	Kraštinės
+@id	createShape.starRatio	Žvaigždės proporcija
+@id	createShape.fromCenter	Nuo centro
+@id	createShape.badPosition	Figūros padėtis nepatenka į leistiną sritį
+@id	createShape.badSize	{field} turi būti nuo 1 iki {max} pikselių
+@id	pen.path	Kontūras
+@id	pen.group	Brėžiamas kontūras
+@id	pen.anchor	{i} iš {n} atraminių taškų
+@id	pen.description	Atviras kontūras. Paspauskite Enter arba Escape, kad užbaigtumėte; tiesioginio žymėjimo įrankiu perkelkite atraminius taškus rodyklių klavišais.
+@id	sliceTool.group	Išpjovos
+@id	sliceTool.slice	Išpjova {number}, {origin}, {width} × {height}, padėtis {x}, {y}
+@id	sliceTool.user	naudotojo išpjova
+@id	sliceTool.auto	automatinė išpjova
+@id	sliceTool.layer	sluoksnio išpjova
+@id	sliceTool.locked	Išpjovos užrakintos (Rodymas › Užrakinti išpjovas)
+@id	sliceTool.newSlice	Nauja išpjova
+@id	sliceTool.moveSlice	Perkelti išpjovą
+@id	sliceTool.resizeSlice	Keisti išpjovos dydį
+@id	sliceTool.tool	Išpjova
+@id	sliceTool.handleTopLeft	Viršutinė kairioji rankenėlė
+@id	sliceTool.handleTop	Viršutinė rankenėlė
+@id	sliceTool.handleTopRight	Viršutinė dešinioji rankenėlė
+@id	sliceTool.handleRight	Dešinioji rankenėlė
+@id	sliceTool.handleBottomRight	Apatinė dešinioji rankenėlė
+@id	sliceTool.handleBottom	Apatinė rankenėlė
+@id	sliceTool.handleBottomLeft	Apatinė kairioji rankenėlė
+@id	sliceTool.handleLeft	Kairioji rankenėlė
+@id	slice.hideAuto	Slėpti automatines išpjovas
+@id	slice.commands	Išpjovų komandos
+@id	slice.optionsTitle	Išpjovos parinktys
+@id	slice.kind	Išpjovos tipas
+@id	slice.image	Vaizdas
+@id	slice.noImage	Be vaizdo
+@id	slice.htmlText	HTML tekstas
+@id	slice.name	Pavadinimas
+@id	slice.url	URL
+@id	slice.target	Paskirties vieta
+@id	slice.message	Pranešimo tekstas
+@id	slice.alt	Alternatyvusis tekstas
+@id	slice.cellText	Tekstas
+@id	slice.background	Fonas
+@id	slice.backgroundNone	Nėra
+@id	slice.backgroundColor	Išpjovos fono spalva
+@id	slice.hAlign	Horizontalus lygiavimas
+@id	slice.vAlign	Vertikalus lygiavimas
+@id	slice.alignDefault	Numatytasis
+@id	slice.alignLeft	Kairėje
+@id	slice.alignCenter	Centre
+@id	slice.alignRight	Dešinėje
+@id	slice.valignDefault	Numatytasis
+@id	slice.valignTop	Viršuje
+@id	slice.valignMiddle	Viduryje
+@id	slice.valignBaseline	Pagal bazinę liniją
+@id	slice.valignBottom	Apačioje
+@id	slice.backgroundMatte	Matinė spalva
+@id	slice.backgroundWhite	Balta
+@id	slice.backgroundBlack	Juoda
+@id	slice.htmlNote	Langelio tekstas yra išpjovos HTML tekstas.
+@id	slice.divideTitle	Padalyti išpjovą
+@id	slice.horizontally	Padalyti horizontaliai į
+@id	slice.vertically	Padalyti vertikaliai į
+@id	slice.divideBy	Dalyti pagal
+@id	slice.count	vienodais intervalais išdėstytos išpjovos
+@id	slice.size	kiekvienos išpjovos dydis
+@id	slice.divideValue	Reikšmė
+@id	slice.axisControl	{control}, {axis}
+@id	strokeEditor.title	Kontūro parinktys
+@id	strokeEditor.solid	Ištisinis
+@id	strokeEditor.dashed	Brūkšniuotas
+@id	strokeEditor.dotted	Taškuotas
+@id	strokeEditor.custom	Pasirinktinis
+@id	strokeEditor.noColor	Be spalvos
+@id	strokeEditor.alignment	Lygiavimas
+@id	strokeEditor.inside	Viduje
+@id	strokeEditor.center	Centre
+@id	strokeEditor.outside	Išorėje
+@id	strokeEditor.caps	Galai
+@id	strokeEditor.butt	Plokščias
+@id	strokeEditor.roundCap	Apvalus
+@id	strokeEditor.roundCapIcon	Apvalus galas
+@id	strokeEditor.square	Kvadratinis
+@id	strokeEditor.corners	Kampai
+@id	strokeEditor.miter	Smailus
+@id	strokeEditor.roundJoin	Apvalus
+@id	strokeEditor.roundJoinIcon	Apvalus sujungimas
+@id	strokeEditor.bevel	Nusklembtas
+@id	strokeEditor.miterLimit	Smailumo riba
+@id	strokeEditor.opacity	Nepermatomumas
+@id	strokeEditor.openPaths	Atviriems kontūrams taikomas centruotas brūkšnys
+@id	strokeEditor.dashedLine	Brūkšniuota linija
+@id	strokeEditor.dashWidths	Brūkšnių / tarpų ilgiai × kontūro storis
+@id	strokeEditor.dashDocument	Brūkšnių / tarpų ilgiai dokumento vienetais
+@id	strokeEditor.dash	Brūkšnys
+@id	strokeEditor.gap	Tarpas
+@id	strokeEditor.dashNumber	Brūkšnys {n}
+@id	strokeEditor.gapNumber	Tarpas {n}
+@id	strokeEditor.dashOffset	Brūkšnių poslinkis
+@id	strokeEditor.dashAlign	Lygiuoti brūkšnius
+@id	strokeEditor.dashExact	Tikslūs brūkšnių ir tarpų ilgiai
+@id	strokeEditor.dashCorners	Lygiuoti brūkšnius pagal kampus ir kontūro galus
+@id	strokeEditor.invalid	Naudokite baigtinius ilgius ir teigiamą šablono sumą
