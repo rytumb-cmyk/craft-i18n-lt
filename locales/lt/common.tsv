@@ -444,3 +444,77 @@ theme	Appearance	Išvaizda
 @id	sizing.gray	Pilka
 @id	sizing.other	Kita
 @id	sizing.transparent	Skaidri
+@id	brushPresets.picker	Teptukų išankstinių nuostatų parinkiklis
+@id	brushPresets.size	Dydis
+@id	brushPresets.hardness	Kietumas
+@id	brushPresets.tip	Teptuko galiuko kampas ir apvalumas
+@id	brushPresets.settings	Teptuko nuostatos…
+@id	brushPresets.newPreset	Nauja teptuko išankstinė nuostata
+@id	brushPresets.options	Teptuko išankstinių nuostatų parinktys
+@id	brushPresets.menuNew	Nauja teptuko išankstinė nuostata…
+@id	brushPresets.menuRename	Pervadinti teptuką…
+@id	brushPresets.menuDelete	Ištrinti teptuką…
+@id	brushPresets.noCurrent	Nepasirinkta teptuko išankstinė nuostata
+@id	brushPresets.partName	Teptuko pavadinimas
+@id	brushPresets.partStroke	Teptuko potėpis
+@id	brushPresets.partTip	Teptuko galiukas
+@id	brushPresets.searchBar	Rodyti paieškos juostą
+@id	brushPresets.menuImport	Importuoti teptukus…
+@id	brushPresets.presetSize	{name}, {size}
+@id	brushSettings.sections	Teptuko nuostatų skyriai
+@id	brushSettings.brushes	Teptukai
+@id	brushSettings.enable	Įjungti: {name}
+@id	brushSettings.lock	Užrakinti: {name}
+@id	brushSettings.lockTip	Užrakinti: išsaugoti šias nuostatas pasirinkus kitą išankstinę nuostatą
+@id	brushSettings.unlockTip	Atrakinti: pasirinkus išankstinę nuostatą šios nuostatos bus pakeistos
+@id	brushSettings.strokePreview	Potėpio peržiūra
+@id	brushSettings.newPreset	Sukurti teptuką iš šių nuostatų
+@id	brushSettings.reset	Atkurti numatytąsias teptuko nuostatas
+@id	brushSettings.update	Atnaujinti esamą teptuką pagal šias nuostatas
+@id	brushSettings.tipAngle	Teptuko galiuko kampas ir apvalumas
+@id	brushSettings.tipAngleValue	{angle}, {roundness}
+@id	brushSettings.control	Valdiklis:
+@id	brushSettings.fadeSteps	Išnykimo žingsniai
+@id	brushSettings.responseCurve	Reakcijos kreivė
+@id	paintBar.opacity	Nepermatomumas
+@id	paintBar.flow	Dažų srautas
+@id	paintBar.mode	Režimas
+@id	paintBar.smoothing	Glotninimas
+@id	paintBar.smoothingOptions	Glotninimo parinktys
+@id	paintBar.pulledString	Įtemptos virvelės režimas
+@id	paintBar.catchUp	Potėpio sekimas
+@id	paintBar.catchUpOnEnd	Sekti iki potėpio pabaigos
+@id	paintBar.adjustForZoom	Koreguoti pagal mastelį
+@id	paintBar.pressureOpacity	Spaudimas valdo nepermatomumą
+@id	paintBar.pressureSize	Spaudimas valdo dydį
+@id	paintBar.buildUp	Dažų kaupimas
+@id	paintBar.eraseToHistory	Trinti iki istorijos būsenos
+@id	paintBar.autoErase	Automatinis trynimas
+@id	paintBar.autoEraseTip	Piešia fono spalva virš priekinio plano spalvų
+@id	paintBar.eraserBrush	Teptukas
+@id	paintBar.eraserPencil	Pieštukas
+@id	paintBar.eraserBlock	Blokas
+@id	paintBar.loadSwatch	Dabartinio teptuko dažų kiekis
+@id	paintBar.loadBrush	Pripildyti teptuką
+@id	paintBar.cleanBrush	Išvalyti teptuką
+@id	paintBar.solidColorsOnly	Imti tik vientisas spalvas
+@id	paintBar.loadAfterStroke	Pripildyti teptuką po kiekvieno potėpio
+@id	paintBar.cleanAfterStroke	Išvalyti teptuką po kiekvieno potėpio
+@id	paintBar.combination	Naudingi maišymo teptuko deriniai
+@id	paintBar.wet	Drėgnumas
+@id	paintBar.load	Dažų kiekis
+@id	paintBar.mix	Maišymas
+@id	paintBar.sampleAllLayers	Naudoti visus sluoksnius
+@id	paintBar.combination0	Pasirinktinis
+@id	paintBar.combination1	Sausas
+@id	paintBar.combination2	Sausas, mažai dažų
+@id	paintBar.combination3	Sausas, daug dažų
+@id	paintBar.combination4	Drėgnas
+@id	paintBar.combination5	Drėgnas, mažas maišymas
+@id	paintBar.combination6	Drėgnas, intensyvus maišymas
+@id	paintBar.combination7	Šlapias
+@id	paintBar.combination8	Šlapias, mažas maišymas
+@id	paintBar.combination9	Šlapias, intensyvus maišymas
+@id	paintBar.combination10	Labai šlapias
+@id	paintBar.combination11	Labai šlapias, mažas maišymas
+@id	paintBar.combination12	Labai šlapias, intensyvus maišymas
