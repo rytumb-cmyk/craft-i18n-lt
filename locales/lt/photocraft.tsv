@@ -2740,7 +2740,7 @@ curves	Smooth	Glotnus
 	Drag to draw the curve · {key}-click draws a straight line	Vilkite, kad brėžtumėte kreivę · spustelėkite laikydami {key}, kad nubrėžtumėte tiesią liniją
 	Edit Plane	Redaguoti plokštumą
 	Create Plane	Sukurti plokštumą
-	Grid Size:	Tinklelio dydis:
+	Grid Size:	Tinklelio langelio dydis:
 	Vanishing Point: click four corners to create a plane	Perspektyvos taškas: spustelėkite keturis kampus, kad sukurtumėte plokštumą
 	Vanishing Point is not active	Perspektyvos taškas neaktyvus
 	Apply Vanishing Point ({key})	Taikyti nykstančio taško perspektyvą ({key})
