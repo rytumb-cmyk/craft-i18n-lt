@@ -4664,3 +4664,38 @@ shape	Appearance	Išvaizda
 	Selection Preview	Žymėjimo peržiūra
 @id	colorRange.localized	Lokalizuotos spalvų grupės
 @id	colorRange.selectionPreview	Žymėjimo peržiūra
+
+@id	colorRange.name	Spalvų diapazonas
+@id	colorRange.select	Žymėjimas
+@id	colorRange.fuzziness	Neapibrėžtumas
+@id	colorRange.range	Diapazonas
+@id	colorRange.shadowsUpTo	Šešėliai iki
+@id	colorRange.highlightsFrom	Šviesios sritys nuo
+@id	colorRange.midtonesFrom	Vidutiniai tonai nuo
+@id	colorRange.midtonesTo	Vidutiniai tonai iki
+@id	colorRange.preview	Spalvų diapazono peržiūra
+@id	colorRange.sampleTools	Mėginių ėmimo įrankiai
+@id	colorRange.eyedropper	Pipetė
+@id	colorRange.addToSample	Pridėti prie pavyzdžio
+@id	colorRange.subtractFromSample	Atimti iš pavyzdžio
+@id	colorRange.sampleForeground	Pavyzdys: priekinio plano spalva
+@id	colorRange.oneSample	{n} pavyzdys
+@id	colorRange.manySamples	{n} pavyzdžiai
+@id	colorRange.withSubtracted	{added}, atimta: {removed}
+@id	colorRange.clearSamples	Išvalyti mėginius
+@id	colorRange.invert	Invertuoti
+@id	colorRange.selection	Žymėjimas
+@id	colorRange.image	Vaizdas
+@id	colorRange.none	Nėra
+@id	colorRange.sampled	Atrinktos spalvos
+@id	colorRange.reds	Raudoni atspalviai
+@id	colorRange.yellows	Geltoni atspalviai
+@id	colorRange.greens	Žali atspalviai
+@id	colorRange.cyans	Žalsvai mėlyni atspalviai
+@id	colorRange.blues	Mėlyni atspalviai
+@id	colorRange.magentas	Purpuriniai atspalviai
+@id	colorRange.highlights	Šviesios sritys
+@id	colorRange.midtones	Vidutiniai tonai
+@id	colorRange.shadows	Šešėliai
+@id	colorRange.skinTones	Odos atspalviai
+@id	colorRange.outOfGamut	Už spalvų aprėpties ribų
