@@ -4213,15 +4213,15 @@ navigator	Zoom	Mastelis
 	Ask On Missing	Klausti, jei trūksta
 	Ask On Paste	Klausti įklijuojant
 	Based On	Pagal
-	Basic Latin	Basic Latin
+	Basic Latin	Pagrindinė lotynų abėcėlė
 	Bend	Lenkimas
 	Blend Text Gamma	Teksto suliejimo gama
 	Bloat	Išpūtimo įrankis
 	Bpc	Bpc
 	Coated-cmyk	Coated-cmyk
 	Convert	Konvertuoti
-	Currency	Currency
-	Cyrillic	Cyrillic
+	Currency	Valiutų simboliai
+	Cyrillic	Kirilica
 	Default Photoshop Size	Numatytasis „Photoshop“ dydis
 	Display-p3	Display-p3
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels	Vilkite apkirpimo rėmelį · vilkite jo viduje, kad perkeltumėte · keiskite dydį už kraštų ({ratio} proporcijos, {centre} centras) · tarpo klavišas perkelia piešiamą rėmelį · {commit} patvirtina · Esc atšaukia
@@ -4230,18 +4230,18 @@ navigator	Zoom	Mastelis
 	Freeze Lasso	Laso maskės įrankis
 	Freeze Mask	Maskės užšaldymo įrankis
 	Gray-gamma-2.2	Gray-gamma-2.2
-	Greek	Greek
+	Greek	Graikų abėcėlė
 	Horizontal Distortion	Horizontalus iškraipymas
 	Import Photoshop brushes (.abr)	Importuoti „Photoshop“ teptukus (.abr)
 	Intent	Atvaizdavimo būdas
 	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)	Kerningas: metrinis, optinis arba reikšmė 1/1000 em vienetais (Alt+←/→ ties žymekliu)
-	Latin 1	Latin 1
-	Latin Extended-A	Latin Extended-A
-	Latin Extended-B	Latin Extended-B
+	Latin 1	Lotynų-1
+	Latin Extended-A	Išplėstinė lotynų abėcėlė A
+	Latin Extended-B	Išplėstinė lotynų abėcėlė B
 	Linear-srgb	Linear-srgb
 	Mask Channel	Maskės kanalas
 	Mask None	Panaikinti visą maskę
-	Math Symbols	Math Symbols
+	Math Symbols	Matematiniai simboliai
 	Monitor Profile	Monitoriaus profilis
 	Numbers	Skaičiai
 	Pick Color From Image	Parinkti spalvą iš vaizdo
