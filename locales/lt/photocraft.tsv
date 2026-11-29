@@ -4804,3 +4804,332 @@ shape	Appearance	Išvaizda
 	Create a new polygonal frame	Sukurti naują daugiakampį rėmelį
 	Create a new triangular frame	Sukurti naują trikampį rėmelį
 	Create a single history state	Sukurti vieną istorijos būseną
+	16 Bit	16 bitų
+	16bit	16 bitų
+	24bit	24 bitų
+	32 Bit	32 bitų
+	32bit	32 bitų
+	8 Bit	8 bitų
+	A command was canceled or stopped during batch processing. Continue with the next file or stop?	Komanda buvo atšaukta arba sustabdyta vykdant paketinį apdorojimą. Tęsti nuo kito failo ar sustabdyti?
+	A custom shape is placed from its preset	Pasirinktinė figūra įterpiama pagal jos išankstinį nustatymą
+	A file is still being placed; try again when it has finished.	Failas vis dar įterpiamas; bandykite dar kartą, kai procesas bus baigtas.
+	A frame supports affine transforms; select its image for perspective transforms	Rėmelis palaiko afininį transformavimą; norėdami perspektyviai transformuoti, pasirinkite jame esantį vaizdą
+	A frame supports affine transforms; select its image to warp it	Rėmelis palaiko afininį transformavimą; norėdami iškreipti vaizdą, pasirinkite jame esantį vaizdą
+	Accelerated	Aparatinis spartinimas
+	Add Anchor Point	Pridėti atraminį tašką
+	Add artboard	Pridėti montažinę
+	Add to mask areas to apply adjustment to more of the image	Pridėkite sričių prie kaukės, kad koregavimas būtų pritaikytas didesnei vaizdo daliai
+	Adjustment Composite	Koregavimo kompozicija
+	Adjustment:	Koregavimas:
+	Align To:	Lygiuoti pagal:
+	Align:	Lygiavimas:
+	All Tools	Visi įrankiai
+	All Visible Layers	Visi matomi sluoksniai
+	All open documents	Visi atverti dokumentai
+	Allows rotation and scaling of selection	Leidžia pasukti ir keisti pažymėtos srities mastelį
+	Always use Pressure for Opacity. When off, Brush Preset controls pressure	Visada naudoti spaudimą neskaidrumui valdyti. Išjungus spaudimą valdo teptuko išankstinis nustatymas
+	Always use Pressure for Size. When off, Brush Preset controls pressure	Visada naudoti spaudimą dydžiui valdyti. Išjungus spaudimą valdo teptuko išankstinis nustatymas
+	Angle and roundness	Kampas ir apvalumas
+	Answer the open import question first, then import this file again.	Pirmiausia atsakykite į atvertą importavimo klausimą, tada importuokite šį failą dar kartą.
+	Answer the open question first.	Pirmiausia atsakykite į atvertą klausimą.
+	Anti-alias brush application	Glotninti teptuko potėpius
+	Apply the removal	Taikyti pašalinimą
+	Are you sure you want to delete all notes?	Ar tikrai norite ištrinti visas pastabas?
+	Artboard Content Only	Tik montažinės turinys
+	As:	Kaip:
+	Auto Refresh	Automatinis atnaujinimas
+	Auto spacing	Automatiniai tarpai
+	BMP	BMP
+	Batch preview	Paketo peržiūra
+	Blend Images Together	Sulieti vaizdus
+	Blur Pins	Suliejimo smeigtukai
+	Brush Preset	Teptuko išankstinis nustatymas
+	Brush tips	Teptukų galiukai
+	CPU Rendering	Atvaizdavimas procesoriumi
+	Calculating…	Skaičiuojama…
+	Cancel any current edits	Atšaukti visus dabartinius pakeitimus
+	Cancel current crop operation	Atšaukti dabartinį apkirpimą
+	Canceled opening {name}	Atšauktas failo „{name}“ atvėrimas
+	Canceled {label}	Atšaukta: {label}
+	Create new layer with results	Sukurti naują sluoksnį su rezultatais
+	Crop presets	Apkirpimo išankstiniai nustatymai
+	Current document	Dabartinis dokumentas
+	Cylindrical	Cilindrinis
+	Data Points	Duomenų taškai
+	Data Points:	Duomenų taškai:
+	Data Set:	Duomenų rinkinys:
+	Data Sets as Files is unavailable on the web	Duomenų rinkiniai kaip failai žiniatinklio versijoje nepasiekiami
+	Default Foreground and Background Colors (D)	Numatytosios priekinio plano ir fono spalvos (D)
+	Delete Anchor Point	Ištrinti atraminį tašką
+	Delete Crop Preset	Ištrinti apkirpimo išankstinį nustatymą
+	Delete Note	Ištrinti pastabą
+	Delete the currently selected count group	Ištrinti šiuo metu pasirinktą skaičiavimo grupę
+	Delete this note?	Ištrinti šią pastabą?
+	Determines the spread of replaced color	Nustato pakeičiamos spalvos išplitimą
+	Dir	Katalogas
+	Distribute Spacing:	Paskirstyti tarpus:
+	Distribute:	Paskirstymas:
+	Do not erase the foreground swatch color	Netryninti priekinio plano spalvos pavyzdžio
+	Document Per Artboard	Atskiras dokumentas kiekvienai montažinei
+	Document Tab	Dokumento kortelė
+	Don't Enlarge	Nedidinti
+	Drawn on the CPU: {reason}. Click for System Info.	Atvaizduojama procesoriumi: {reason}. Spustelėkite, jei norite peržiūrėti sistemos informaciją.
+	Drop files to open them	Numeskite failus, kad juos atvertumėte
+	Dropped files weren't placed: their document was closed.	Numesti failai nebuvo įterpti, nes jų dokumentas buvo užvertas.
+	Dropped files weren't placed: too many are waiting for their document.	Numesti failai nebuvo įterpti, nes jų dokumento laukia per daug failų.
+	Duplicate Group	Dubliuoti grupę
+	Enable to remix all layers	Įjungti visų sluoksnių permaišymą
+	Entire Image	Visas vaizdas
+	Equalize Entire Image Based On Selected Area	Išlyginti visą vaizdą pagal pasirinktą sritį
+	Equalize Histogram	Išlyginti histogramą
+	Equalize Selected Area Only	Išlyginti tik pasirinktą sritį
+	Erase range of similar colors	Ištrinti panašių spalvų diapazoną
+	Error Log	Klaidų žurnalas
+	Event	Įvykis
+	Expand layer group on click	Spustelėjus išskleisti sluoksnių grupę
+	Export Paths to File	Eksportuoti kontūrus į failą
+	Export Selected Artboards	Eksportuoti pasirinktas montažines
+	Exported to {file}	Eksportuota į {file}
+	Eyedroppers	Pipetės
+	File Name Prefix	Failo pavadinimo priešdėlis
+	Fill Subpaths…	Užpildyti kontūrų dalis…
+	Fill Subpath…	Užpildyti kontūro dalį…
+	Fit Content to Frame	Pritaikyti turinį prie rėmelio
+	Fit Frame to Content	Pritaikyti rėmelį prie turinio
+	Flow:	Srautas:
+	Frame Rate	Kadrų dažnis
+	Frame coordinates must be finite and within 600000 pixels	Rėmelio koordinatės turi būti baigtinės ir neviršyti 600 000 pikselių
+	Free Transform Points	Laisvai transformuoti taškus
+	Geometric Distortion Correction	Geometrinių iškraipymų korekcija
+	Gradient mode	Gradiento režimas
+	Gradient style	Gradiento stilius
+	Grid Size	Tinklelio dydis
+	H:	Aukštis:
+	High Memory Photoshop Document	Didelės atminties sąnaudos „Photoshop“ dokumentas
+	History Options	Istorijos parinktys
+	How far to let the erasing spread	Nustato, kiek toli gali išplisti trynimas
+	Image Processor settings contain an unescaped ampersand.	Vaizdų procesoriaus nuostatose yra neekranuotas ampersando ženklas.
+	Image Processor settings must be UTF-8.	Vaizdų procesoriaus nuostatos turi būti UTF-8 koduotės.
+	Import Gradients	Importuoti gradientus
+	Import Image…	Importuoti vaizdą…
+	Import as New Group	Importuoti kaip naują grupę
+	Import as New Group keeps “{group}” and adds the file as a new group beside it.	Importuojant kaip naują grupę, „{group}“ išsaugoma, o failas pridedamas kaip nauja greta esanti grupė.
+	Include Artboard Name	Įtraukti montažinės pavadinimą
+	Include Background in Export	Eksportuojant įtraukti foną
+	Include Overlapping Areas	Įtraukti persidengiančias sritis
+	Input Folder	Šaltinio aplankas
+	Insert Menu Item	Įterpti meniu elementą
+	Insert Stop	Įterpti stabdymą
+	Intersect	Sankirta
+	Invalid Image Processor setting: {setting}	Netinkama vaizdų procesoriaus nuostata: {setting}
+	Invalid Zoom	Netinkamas mastelis
+	Invalid frame transform	Netinkama rėmelio transformacija
+	Invalid nested file drop	Netinkamas failų įterpimas įdėtiniu būdu
+	Invalid panel layout	Netinkamas skydelių išdėstymas
+	JPEG	JPEG
+	Keep the same source offset between strokes	Išlaikyti tą patį šaltinio poslinkį tarp potėpių
+	LZW Compression	LZW glaudinimas
+	Large Thumbnails	Didelės miniatiūros
+	Layer marquee	Sluoksnio pažymėjimo sritis
+	Layer rollover	Sluoksnio užvedimo būsena
+	Layers to Files needs a document with multiple layers.	Norint eksportuoti sluoksnius į failus, dokumente turi būti keli sluoksniai.
+	Learn	Sužinoti daugiau
+	Limits	Ribos
+	Line preview	Linijos peržiūra
+	Little memory would be left after opening this file. Close other apps first, or PhotoCraft may run out of memory.	Atvėrus šį failą liktų labai mažai atminties. Pirmiausia uždarykite kitas programas, nes „PhotoCraft“ gali pritrūkti atminties.
+	Load a settings file from disk	Įkelti nuostatų failą iš disko
+	Loaded RAW Develop settings from {file}	RAW dorojimo nuostatos įkeltos iš {file}
+	Local Adaptation	Vietinis pritaikymas
+	Make:	Gamintojas:
+	Manual Refresh	Rankinis atnaujinimas
+	Mask mode	Kaukės režimas
+	Matte Color	Matavimo spalva
+	Maximize Compatibility	Maksimalus suderinamumas
+	Medium Thumbnails	Vidutinės miniatiūros
+	Memory Usage Percent	Atminties naudojimas procentais
+	Merged	Sujungta
+	Message	Pranešimas
+	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue	Sumažina šešėlių ir šviesių sričių nukirpimą bei apsaugo spalvas nuo atspalvio poslinkio
+	Multi-Page Document	Kelių puslapių dokumentas
+	Name Options	Pavadinimo parinktys
+	Netscape Gray	„Netscape“ pilka
+	New Crop Preset	Naujas apkirpimo išankstinis nustatymas
+	New Frame	Naujas rėmelis
+	New Group from Layers	Sukurti grupę iš sluoksnių
+	New Set	Naujas rinkinys
+	No Thumbnails	Be miniatiūrų
+	No anchor to delete	Nėra atraminio taško, kurį būtų galima ištrinti
+	No document is open.	Neatvertas joks dokumentas.
+	No document.	Nėra dokumento.
+	No menu item belongs to this chooser.	Šiam parinkikliui nepriskirtas joks meniu elementas.
+	No options for the Add Anchor Point Tool.	Įrankis „Pridėti atraminį tašką“ neturi parinkčių.
+	No options for the Delete Anchor Point Tool.	Įrankis „Ištrinti atraminį tašką“ neturi parinkčių.
+	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.	Nėra kontūro, iš kurio būtų galima sukurti kaukę: nubrėžkite jį rašiklio įrankiu arba pasirinkite kontūrų skydelyje.
+	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.	Nėra kontūro, iš kurio būtų galima sukurti figūrą: nubrėžkite jį rašiklio įrankiu arba pasirinkite kontūrų skydelyje.
+	No pixels are selected.	Nepasirinkti jokie pikseliai.
+	No recorded step belongs to this editor.	Šiai rengyklei nepriskirtas joks įrašytas veiksmas.
+	No settings saved: these raws can't keep a sidecar here	Nuostatos neišsaugotos: šie RAW failai čia negali turėti papildomo šalutinio failo
+	No slices are selected. Click a slice in the preview to select it.	Nepasirinkta nė viena išpjova. Spustelėkite išpjovą peržiūroje, kad ją pasirinktumėte.
+	No step is waiting.	Nėra laukiančio veiksmo.
+	Not available yet	Dar nepasiekiama
+	Note deleted, but the preference could not be saved: {error}	Pastaba ištrinta, tačiau nuostatos nepavyko išsaugoti: {error}
+	Nothing to save: these raws are at their default settings	Nėra ką išsaugoti: šių RAW failų nuostatos yra numatytosios
+	Nudge	Pastumti
+	Object Subtract	Objektų atėmimas
+	Open the Brush Preset picker	Atverti teptuko išankstinių nustatymų parinkiklį
+	Opened Files	Atverti failai
+	Opening this document uses more memory and may slow down your computer or other running applications.	Atvėrus šį dokumentą bus naudojama daugiau atminties, todėl kompiuteris ar kitos veikiančios programos gali sulėtėti.
+	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).	Norint atverti „{name}“, reikia maždaug {est} GiB atminties (prieinama {avail} GiB).
+	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.	Norint atverti „{name}“, reikia maždaug {est} GiB atminties. Nepavyko nustatyti, kiek atminties yra prieinama.
+	Other...	Kita…
+	Output Folder	Paskirties aplankas
+	Override Action "Open" Commands	Perimti veiksmo komandas „Atverti“
+	Override Action "Save As" Commands	Perimti veiksmo komandas „Įrašyti kaip“
+	PNG	PNG
+	Painting Mode	Piešimo režimas
+	Painting area diameter	Piešimo srities skersmuo
+	Painting tolerance	Piešimo tolerancija
+	Paragraph Text Size	Pastraipos teksto dydis
+	Path alignment	Kontūro lygiavimas
+	Path arrangement	Kontūro išdėstymas
+	Pause For takes a whole number of seconds	Pauzės trukmė turi būti nurodyta sveikuoju sekundžių skaičiumi
+	Pause For:	Pauzė:
+	Pick an XML file to load	Pasirinkite įkeliamą XML failą
+	Pick an XML file to save	Pasirinkite, į kurį XML failą įrašyti
+	Place across first	Pirmiausia išdėstyti horizontaliai
+	Playback Options	Atkūrimo parinktys
+	Playhead	Atkūrimo žymeklis
+	Preparing Free Transform	Ruošiamas laisvasis transformavimas
+	Preserve Artboard	Išsaugoti montažinę
+	Pressure Curve	Spaudimo kreivė
+	RAW Develop is already open	RAW dorojimas jau atvertas
+	RAW Develop isn't open	RAW dorojimas neatvertas
+	Rasterize Vector Mask	Rastrinti vektorinę kaukę
+	Remove Ghosts	Pašalinti vaizdo dublius
+	Remove area after a single stroke	Pašalinti sritį vienu potėpiu
+	Rendering	Atvaizduojama
+	Replace Image…	Pakeisti vaizdą…
+	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.	Pakeitus pirmiausia ištrinama viskas grupėje „{group}“, įskaitant jūsų redaguotus arba į ją perkeltus išankstinius nustatymus. Šio veiksmo negalima atšaukti.
+	Report a problem	Pranešti apie problemą
+	Reposition	Perkelti į kitą vietą
+	Resize to Fit	Keisti dydį, kad tilptų
+	Reverse Page Order	Apversti puslapių tvarką
+	Rotate for best fit	Pasukti, kad geriau tilptų
+	Run	Vykdyti
+	Same as Source	Kaip šaltinyje
+	Sample	Mėginys
+	Sample all layers	Imti mėginį iš visų sluoksnių
+	Sample content from all visible layers	Imti turinio mėginį iš visų matomų sluoksnių
+	Sampling	Mėginio ėmimas
+	Save and Close	Išsaugoti ir užverti
+	Save as JPEG	Įrašyti kaip JPEG
+	Save as PSD	Įrašyti kaip PSD
+	Save as TIFF	Įrašyti kaip TIFF
+	Save canceled	Įrašymas atšauktas
+	Save the current dialog settings to disk	Įrašyti dabartinio dialogo lango nuostatas į diską
+	Saved RAW Develop settings to {file}	RAW dorojimo nuostatos įrašytos į {file}
+	Saving	Įrašoma
+	Saving Image Processor settings is unavailable.	Vaizdų procesoriaus nuostatų įrašymas negalimas.
+	Scale (%)	Mastelis (%)
+	Scale Layer Effects	Keisti sluoksnio efektų mastelį
+	Select Pixels	Pažymėti pikselius
+	Select a data set to apply.	Pasirinkite taikytiną duomenų rinkinį.
+	Select an action first.	Pirmiausia pasirinkite veiksmą.
+	Select the font style	Pasirinkite šrifto stilių
+	Selected Adjustments	Pasirinkti koregavimai
+	Selected Layer	Pasirinktas sluoksnis
+	Selected Layer Comp Only	Tik pasirinkto sluoksnio kompozicija
+	Selection…	Pažymėjimas…
+	Set additional options	Nustatyti papildomas parinktis
+	Set additional pen and path options	Nustatyti papildomas rašiklio ir kontūrų parinktis
+	Set exposure for stroke	Nustatyti potėpio ekspoziciją
+	Set flow rate for stroke	Nustatyti potėpio srauto stiprumą
+	Set opacity for stroke	Nustatyti potėpio neskaidrumą
+	Set the brush angle	Nustatyti teptuko kampą
+	Shape properties	Figūros savybės
+	Show hover bounds from Layers	Užvedus žymeklį rodyti sluoksnių ribas
+	Show layer bounds on hover	Užvedus žymeklį rodyti sluoksnio ribas
+	Show or hide the painted mask areas	Rodyti arba slėpti nudažytas kaukės sritis
+	Size (pt)	Dydis (pt)
+	Small Thumbnails	Mažos miniatiūros
+	Snapped to 45°	Pritraukta prie 45° kampo
+	Some notes are placed outside the canvas.	Kai kurios pastabos yra už drobės ribų.
+	Some settings could not be saved; the raws stay open	Kai kurių nuostatų nepavyko išsaugoti; RAW failai liko atverti
+	Source Folder	Šaltinio aplankas
+	Source: document closed	Šaltinis: dokumentas užvertas
+	Source: {name}	Šaltinis: {name}
+	Spherical	Sferinis
+	Starting Serial Number	Pradinis eilės numeris
+	Step by Step	Žingsnis po žingsnio
+	Stop recording or playback before changing the Actions library.	Prieš keisdami veiksmų biblioteką sustabdykite įrašymą arba atkūrimą.
+	Stroke Subpaths…	Brėžti kontūrų dalis…
+	Stroke Subpath…	Brėžti kontūro dalį…
+	Stroke footprint	Potėpio aprėptis
+	Stroke preview	Potėpio peržiūra
+	Structure	Struktūra
+	Style Library	Stilių biblioteka
+	Subtract from mask areas to remove adjustment from areas of the image	Atimkite sritis iš kaukės, kad koregavimas nebūtų taikomas toms vaizdo sritims
+	Suppress Color Profile Warnings	Nerodyti spalvų profilio įspėjimų
+	Suppress File Open Options Dialogs	Nerodyti failo atvėrimo parinkčių dialogo langų
+	Switch Foreground and Background Colors (X)	Sukeisti priekinio plano ir fono spalvas (X)
+	TIFF	TIFF
+	Tablet Input	Grafinės planšetės įvestis
+	Text frame	Teksto rėmelis
+	Text on path	Tekstas pagal kontūrą
+	Text outline	Teksto kontūras
+	The Actions file is too large.	Veiksmų failas per didelis.
+	The Actions library changed. Choose the command again.	Veiksmų biblioteka pasikeitė. Pasirinkite komandą dar kartą.
+	The GPU compositor is still being prepared	GPU kompozitorius vis dar ruošiamas
+	The History Brush source was deleted: set a new source in the History panel	Istorijos teptuko šaltinis buvo ištrintas: nustatykite naują šaltinį istorijos skydelyje
+	The Image Processor settings file is too large.	Vaizdų procesoriaus nuostatų failas per didelis.
+	The Record Again command changed.	Komanda „Įrašyti dar kartą“ pasikeitė.
+	The action or insertion command changed. Request Insert Menu Item again.	Veiksmo arba įterpimo komanda pasikeitė. Dar kartą pasirinkite „Įterpti meniu elementą“.
+	The actions changed. Request Record Again again.	Veiksmai pasikeitė. Dar kartą pasirinkite „Įrašyti dar kartą“.
+	The actions changed. Request Replace Actions again.	Veiksmai pasikeitė. Dar kartą pasirinkite „Pakeisti veiksmus“.
+	The adjustment target is missing or unavailable.	Koregavimo objektas nerastas arba nepasiekiamas.
+	The command 'Select' is not currently available	Komanda „Pažymėti“ šiuo metu nepasiekiama
+	The command permissions changed. Choose the command again.	Komandos leidimai pasikeitė. Pasirinkite komandą dar kartą.
+	The command permissions changed. Request Insert Menu Item again.	Komandos leidimai pasikeitė. Dar kartą pasirinkite „Įterpti meniu elementą“.
+	The command permissions changed. Request Record Again again.	Komandos leidimai pasikeitė. Dar kartą pasirinkite „Įrašyti dar kartą“.
+	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.	Dabartinis laikinasis aplankas ({path}) nepateikia informacijos apie laisvą vietą, todėl „PhotoCraft“ negali sustabdyti darbo prieš užsipildant diskui. Be laikinojo disko dydžio ribos dideliems failams jame nebus rezervuota papildomos vietos. Šis įspėjimas taikomas dabartinei konfigūracijai; pirmiau atlikti pakeitimai įsigalios spustelėjus „Taikyti“ arba „Gerai“. Nustatykite ribą arba naudokite vietinį diską.
+	The destination document is no longer open. Choose another one.	Paskirties dokumentas nebeatvertas. Pasirinkite kitą dokumentą.
+	The dialog names no action	Dialogo lange nenurodytas joks veiksmas
+	The document changed. Open Count Group Name again.	Dokumentas pasikeitė. Dar kartą atverkite skaičiavimo grupės pavadinimą.
+	The document changed. Please choose Clear All again.	Dokumentas pasikeitė. Dar kartą pasirinkite „Išvalyti viską“.
+	The document changed. Request Record Again again.	Dokumentas pasikeitė. Dar kartą pasirinkite „Įrašyti dar kartą“.
+	The document or active layer changed. Open Fill again.	Dokumentas arba aktyvus sluoksnis pasikeitė. Dar kartą atverkite „Užpildyti“.
+	The document or active layer changed. Open Stroke again.	Dokumentas arba aktyvus sluoksnis pasikeitė. Dar kartą atverkite „Brėžti kontūrą“.
+	The document or its notes changed. Please delete the note again.	Dokumentas arba jo pastabos pasikeitė. Ištrinkite pastabą dar kartą.
+	The document or selected layers changed. Choose Duplicate Layer again.	Dokumentas arba pasirinkti sluoksniai pasikeitė. Dar kartą pasirinkite „Dubliuoti sluoksnį“.
+	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.	Apskaičiuotas atminties poreikis viršija 8 GiB, o laisvos atminties kiekis nežinomas, todėl šiam procesui arba naršyklės kortelei gali pritrūkti atminties. Vis tiek galite bandyti atverti failą.
+	The frame is locked	Rėmelis užrakintas
+	The frame is unavailable	Rėmelis nepasiekiamas
+	The keyboard shortcuts were not saved: {error}	Klavišų spartieji klavišai nebuvo išsaugoti: {error}
+	The object 'Layer "{name}"' is not currently available	Objektas „Sluoksnis „{name}““ šiuo metu nepasiekiamas
+	The preference could not be saved: {error}	Nuostatos nepavyko išsaugoti: {error}
+	The settings file name is not valid text.	Nuostatų failo pavadinimas nėra tinkamas tekstas.
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer	Šios pasirinktinės figūros negalima pridėti prie figūros sluoksnio, kuriame atliekama kontūro operacija: pasirinkite „Naujas sluoksnis“
+	This file does not contain Image Processor settings.	Šiame faile nėra vaizdų procesoriaus nuostatų.
+	This shape can't be created	Šios figūros negalima sukurti
+	Tip	Patarimas
+	Toggle visibility of count group	Perjungti skaičiavimo grupės matomumą
+	Tolerance for choosing related colors	Susijusių spalvų pasirinkimo tolerancija
+	Transport	Perdavimas
+	Trim Layers	Apkirpti sluoksnius
+	Type editor	Teksto rengyklė
+	Type mask	Teksto kaukė
+	Type transform	Teksto transformavimas
+	Use Open Documents	Naudoti atvertus dokumentus
+	Vignette Removal	Vinjetės pašalinimas
+	Visible Layers Only	Tik matomi sluoksniai
+	Wait for the Actions library to load.	Palaukite, kol bus įkelta veiksmų biblioteka.
+	Waiting removals	Laukiantys pašalinimai
+	WebP	WebP
+	Website	Svetainė
+	WinTab reads pressure, tilt, rotation and the eraser end from the tablet driver. Turn off Windows Ink in your tablet's software utility (for example Wacom Center) before using it.	„WinTab“ iš planšetės tvarkyklės nuskaito spaudimą, pasvirimą, pasukimą ir trintuko galą. Prieš naudodami išjunkite „Windows Ink“ planšetės programinėje įrangoje (pavyzdžiui, „Wacom Center“).
+	Windows Ink (default)	„Windows Ink“ (numatytoji parinktis)
+	seconds	sekundės
+	{label} is writing the file and can no longer be canceled	{label} įrašo failą; šio proceso nebegalima atšaukti
+	{set} from {file} replaced the one from {earlier}	Rinkinys {set} iš failo {file} pakeitė ankstesnį rinkinį iš {earlier}
+@plural	{n} action file loaded|{n} action files loaded	{n} veiksmų failas įkeltas|{n} veiksmų failai įkelti|{n} veiksmų failų įkelta
+@plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} failo nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}
