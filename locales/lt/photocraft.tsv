@@ -4752,3 +4752,55 @@ shape	Appearance	Išvaizda
 @plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed	{what}: nepavyko eksportuoti {n} vaizdo ištekliaus|{what}: nepavyko eksportuoti {n} vaizdo išteklių|{what}: nepavyko eksportuoti {n} vaizdo išteklių
 @plural	{what}: {n} file failed|{what}: {n} files failed	{what}: nepavyko apdoroti {n} failo|{what}: nepavyko apdoroti {n} failų|{what}: nepavyko apdoroti {n} failų
 	{message} into “{group}”	{message} į grupę „{group}“
+	Cancelled placing {name}	Atšauktas {name} įterpimas
+	Canvas Extension	Drobės išplėtimas
+	Canvas Extension Color	Drobės išplėtimo spalva
+	Canvas menu	Drobės meniu
+	Choose a displacement map	Pasirinkite poslinkio žemėlapį
+	Choose a file type that supports this document's colour mode and bit depth.	Pasirinkite failo tipą, palaikantį šio dokumento spalvų režimą ir bitų gylį.
+	Choose a remix mode	Pasirinkite permaišymo režimą
+	Choose an object and have the adjustment applied to it	Pasirinkite objektą, kuriam bus pritaikytas koregavimas
+	Choose which layers to sample	Pasirinkite, iš kurių sluoksnių imti pavyzdį
+	Click a note to view or edit	Spustelėkite pastabą, kad ją peržiūrėtumėte arba redaguotumėte
+	Click to refresh object finder.	Spustelėkite, kad atnaujintumėte objektų ieškiklį.
+	Clip Thumbnails to Document Bounds	Apriboti miniatiūras dokumento ribomis
+	Clone source	Klonavimo šaltinis
+	Clone source overlay	Klonavimo šaltinio perdanga
+	Close the Color Picker first.	Pirmiausia uždarykite spalvų parinkiklį.
+	Closed document	Dokumentas užvertas
+	Collage	Koliažas
+	Color samplers	Spalvų mėginių ėmikliai
+	Command Palette	Komandų paletė
+	Commit	Patvirtinti
+	Commit any current edits	Patvirtinkite visus dabartinius pakeitimus
+	Commit current crop operation	Patvirtinkite dabartinį apkirpimą
+	Commit or cancel the transform first	Pirmiausia patvirtinkite arba atšaukite transformaciją
+	Confirm or cancel the pending Record Again editor first.	Pirmiausia patvirtinkite arba atšaukite atvertą „Įrašyti dar kartą“ rengyklę.
+	Confirm or cancel the pending menu item first.	Pirmiausia patvirtinkite arba atšaukite atvertą meniu elemento redagavimą.
+	Content-Aware Fill Transparent Areas	Turinio atpažinimu užpildyti skaidrias sritis
+	Convert Profile to sRGB	Konvertuoti profilį į sRGB
+	Convert to Frame…	Konvertuoti į kadrą…
+	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	Nepavyko įvykdyti užklausos, nes įrankis neveikia su indeksuotų spalvų vaizdais. Prieš naudodami įrankį konvertuokite vaizdą į RGB arba kitą palaikomą režimą.
+	Could not create a new sampler because the maximum number of samplers is {max}.	Nepavyko sukurti naujo spalvų mėginio, nes didžiausias mėginių skaičius yra {max}.
+	Could not open the Image Processor settings file.	Nepavyko atverti vaizdų procesoriaus nuostatų failo.
+	Could not read Image Processor settings: {error}	Nepavyko perskaityti vaizdų procesoriaus nuostatų: {error}
+	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Nepavyko nustatyti klonavimo šaltinio, nes ši funkcija neveikia su indeksuotų spalvų vaizdais (norėdami redaguoti, konvertuokite vaizdą į RGB spalvų režimą).
+	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	Nepavyko naudoti klonavimo įrankio, nes nenurodyta klonuojama sritis (spustelėkite laikydami nuspaudę Alt klavišą, kad nustatytumėte šaltinio tašką).
+	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	Nepavyko naudoti klonavimo įrankio, nes nenurodyta klonuojama sritis (spustelėkite laikydami nuspaudę Option klavišą, kad nustatytumėte šaltinio tašką).
+	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Nepavyko naudoti stebuklingo trintuko, nes jis neveikia su taškiniais vaizdais (norėdami redaguoti, konvertuokite vaizdą į pilkų atspalvių režimą).
+	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Nepavyko naudoti stebuklingo trintuko, nes jis neveikia su indeksuotų spalvų vaizdais (norėdami redaguoti, konvertuokite vaizdą į RGB spalvų režimą).
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Nepavyko naudoti perspektyvinio apkirpimo įrankio, nes jis neveikia su taškiniais vaizdais (norėdami redaguoti, konvertuokite vaizdą į pilkų atspalvių režimą).
+	Could not use the perspective crop tool because the image contains unsupported layers types.	Nepavyko naudoti perspektyvinio apkirpimo įrankio, nes vaizde yra nepalaikomų tipų sluoksnių.
+	Could not use the type tool because the layer is locked.	Nepavyko naudoti teksto įrankio, nes sluoksnis užrakintas.
+	Could not use the {tool} because the target layer is a group.	Nepavyko naudoti įrankio „{tool}“, nes paskirties sluoksnis yra grupė.
+	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	Nepavyko rasti objekto, kurį būtų galima pasirinkti. Gali būti, kad kraštų kontrastas per mažas arba objektas per mažas.
+	Count Color	Skaičiavimo spalva
+	Count Group	Skaičiavimo grupė
+	Count Group Name	Skaičiavimo grupės pavadinimas
+	Count Group Name:	Skaičiavimo grupės pavadinimas:
+	Count group color	Skaičiavimo grupės spalva
+	Count markers	Skaičiavimo žymekliai
+	Create a new custom frame	Sukurti naują pasirinktinį rėmelį
+	Create a new polygonal frame	Sukurti naują daugiakampį rėmelį
+	Create a new triangular frame	Sukurti naują trikampį rėmelį
+	Create a single history state	Sukurti vieną istorijos būseną
