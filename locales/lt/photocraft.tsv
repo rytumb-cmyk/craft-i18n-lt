@@ -4981,7 +4981,7 @@ shape	Appearance	Išvaizda
 	Opening this document uses more memory and may slow down your computer or other running applications.	Atvėrus šį dokumentą bus naudojama daugiau atminties, todėl kompiuteris ar kitos veikiančios programos gali sulėtėti.
 	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).	Norint atverti „{name}“, reikia maždaug {est} GiB atminties (prieinama {avail} GiB).
 	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.	Norint atverti „{name}“, reikia maždaug {est} GiB atminties. Nepavyko nustatyti, kiek atminties yra prieinama.
-	Other...	Kita…
+	Other...	Kita...
 	Output Folder	Paskirties aplankas
 	Override Action "Open" Commands	Perimti veiksmo komandas „Atverti“
 	Override Action "Save As" Commands	Perimti veiksmo komandas „Įrašyti kaip“
