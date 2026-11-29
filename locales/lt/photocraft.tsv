@@ -1351,7 +1351,7 @@
 	Pattern Size	Rašto dydis
 	Pause	Pristabdyti
 	Percent	Procentai
-	Perceptual	Perceptualusis
+	Perceptual	Suvokiamasis
 	Perspective Warp is not active	Perspektyvos deformavimas neaktyvus
 	Perspective Warp: draw planes along the image's perspective, then switch to Warp	Perspektyvos deformavimas: nubrėžkite plokštumas pagal vaizdo perspektyvą, tada perjunkite į deformavimo režimą
 	Photo Filter	Nuotraukos filtras
@@ -2934,7 +2934,7 @@ curves	Smooth	Glotnus
 	Alternates for Current Selection	Dabartinio žymėjimo alternatyvos
 	Digits	Skaitmenys
 	Path:	Kontūras:
-	Path to Illustrator…	Kontūras į „Illustrator“…
+	Path to Illustrator…	Eksportuoti kontūrą į „Illustrator“…
 	Clipping Path	Apkirpimo kontūras
 	New Path	Naujas kontūras
 	Duplicate Path	Dubliuoti kontūrą
@@ -3249,7 +3249,7 @@ layerLabel	No Color	Be spalvos
 	Save Changes	Įrašyti pakeitimus
 	Rendering…	Atvaizduojama…
 	Importing…	Importuojama…
-	Ready	Paruošta
+	Ready	Parengta
 	Failed	Nepavyko
 	Warning	Įspėjimas
 	Information	Informacija
@@ -3323,7 +3323,7 @@ layerLabel	No Color	Be spalvos
 	Learn More	Sužinoti daugiau
 	Report a Bug	Pranešti apie klaidą
 	Updates	Naujinimai
-	Update	Naujinti
+	Update	Atnaujinti
 	Restart Required	Reikia paleisti iš naujo
 	Restart	Paleisti iš naujo
 	Quit	Baigti darbą
