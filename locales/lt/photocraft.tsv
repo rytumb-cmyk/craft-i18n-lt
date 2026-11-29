@@ -4725,3 +4725,25 @@ shape	Appearance	Išvaizda
 	pixels/cm	pikseliai centimetre
 	Reset…	Atkurti…
 	Select an Image Folder	Pasirinkite vaizdų aplanką
+	(default)	(numatytasis)
+	XML Files (*.xml)	XML failai (*.xml)
+	You must choose a destination folder.	Turite pasirinkti paskirties aplanką.
+	You must choose a source folder.	Turite pasirinkti šaltinio aplanką.
+	You must save to at least one file type.	Turite pasirinkti bent vieną failo tipą, kuriuo norite išsaugoti.
+	art history brush	meno istorijos teptukas
+	blur tool	suliejimo įrankis
+	brush tool	teptuko įrankis
+	burn tool	patamsinimo įrankis
+	couldn't read the file	nepavyko perskaityti failo
+	dodge tool	šviesinimo įrankis
+	gradient tool	gradiento įrankis
+	it is a folder, not a file; drop the files inside it instead	tai aplankas, o ne failas; nuvilkite failus į jo vidų
+	magic eraser	stebuklingas trintukas
+	no destination document	nėra paskirties dokumento
+	pen tool	rašiklio įrankis
+	sharpen tool	ryškinimo įrankis
+	smudge tool	ištepimo įrankis
+	sponge tool	kempinės įrankis
+	{count} stored slices past the first {max} were ignored	Nepaisyta {count} išsaugotų iškarpų, viršijančių pirmųjų {max} skaičių.
+	{dpi} pixels/inch	{dpi} pikselių colyje
+	{ok} written to {dir}	{ok} įrašyta į {dir}
