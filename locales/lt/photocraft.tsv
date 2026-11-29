@@ -443,7 +443,7 @@
 	Combine Shapes	Sujungti figūras
 	Unite Shapes	Sujungti figūras
 	Subtract Front Shape	Atimti priekinę figūrą
-	Intersect Shape Areas	Sankirsti figūrų sritis
+	Intersect Shape Areas	Palikti figūrų sankirtą
 	Exclude Overlapping Shapes	Pašalinti persidengiančias figūras
 	Merge Shape Components	Sujungti figūros komponentus
 	Path operations	Kontūro operacijos
@@ -2331,7 +2331,7 @@
 	GPU Backend	GPU posistemė
 	Details	Išsami informacija
 	Rendering mode	Atvaizdavimo režimas
-	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Šaldymo lasas: vilkite, kad užšaldytumėte sritį; vilkite laikydami Alt, kad ją atšildytumėte (L)
+	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Užšaldymo lasas: vilkite, kad užšaldytumėte sritį; vilkite laikydami Alt, kad ją atšildytumėte (L)
 	Shadow Clipping Warning (U)	Šešėlių nukirpimo įspėjimas (U)
 	Highlight Clipping Warning (O)	Šviesių sričių nukirpimo įspėjimas (O)
 	Show Lab Color Readouts	Rodyti Lab spalvų rodmenis
