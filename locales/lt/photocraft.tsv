@@ -4707,3 +4707,21 @@ shape	Appearance	Išvaizda
 	Remove Variable	Pašalinti kintamąjį
 	Previous Data Set	Ankstesnis duomenų rinkinys
 	Next Data Set	Kitas duomenų rinkinys
+	Source Images	Šaltinio vaizdai
+	[Select Image Folder]	[Pasirinkti vaizdų aplanką]
+	Include Subfolders	Įtraukti poaplankius
+	Group Images by Folder	Grupuoti vaizdus pagal aplankus
+	Images in subfolders will start on a new Contact Sheet	Vaizdai poaplankiuose bus pateikiami naujame kontaktiniame lape
+	Flatten All Layers	Suplokštinti visus sluoksnius
+	Bit Depth	Spalvų gylis
+	Thumbnails	Miniatiūros
+	Place	Išdėstymas
+	across first	Pirmiausia horizontaliai
+	down first	Pirmiausia vertikaliai
+	Rotate For Best Fit	Pasukti, kad geriau tilptų
+	Use Auto-Spacing	Naudoti automatinius tarpus
+	Use Filename as Caption	Naudoti failo pavadinimą kaip antraštę
+	pixels/inch	pikseliai colyje
+	pixels/cm	pikseliai centimetre
+	Reset…	Atkurti…
+	Select an Image Folder	Pasirinkite vaizdų aplanką
