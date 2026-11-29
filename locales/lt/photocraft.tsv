@@ -258,7 +258,7 @@
 	Channel Mixer…	Kanalų maišytuvas…
 	Color Lookup…	Spalvų lentelė…
 	Invert	Invertuoti
-	Posterize…	Plakatizavimas…
+	Posterize…	Posterizacija…
 	Threshold…	Slenkstis…
 	Gradient Map…	Gradiento atvaizdis…
 	Selective Color…	Atrankinė spalva…
@@ -1368,7 +1368,7 @@
 	Portrait	Stačias
 	Position	Padėtis
 	Position and Size	Padėtis ir dydis
-	Posterize	Plakatinis efektas
+	Posterize	Posterizacija
 	Preserve Details	Išsaugoti detales
 	Preserve Luminosity	Išsaugoti šviesį
 	Preset	Išankstinė nuostata
@@ -3516,7 +3516,7 @@ layerLabel	No Color	Be spalvos
 	Smoothness	Glotnumas
 	Edge Thickness	Krašto storis
 	Edge Intensity	Krašto intensyvumas
-	Posterization	Plakatizavimas
+	Posterization	Posterizacija
 	Stroke Length	Brūkšnio ilgis
 	Relief	Reljefas
 	Definition	Aiškumas
