@@ -4747,3 +4747,8 @@ shape	Appearance	Išvaizda
 	{count} stored slices past the first {max} were ignored	Nepaisyta {count} išsaugotų iškarpų, viršijančių pirmųjų {max} skaičių.
 	{dpi} pixels/inch	{dpi} pikselių colyje
 	{ok} written to {dir}	{ok} įrašyta į {dir}
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.	Grupėje „{group}“ jau yra jūsų {n} teptukas|Grupėje „{group}“ jau yra jūsų {n} teptukai|Grupėje „{group}“ jau yra jūsų {n} teptukų
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).	Gradientų grupė „{group}“ jau yra ({n} gradientas)|Gradientų grupė „{group}“ jau yra ({n} gradientai)|Gradientų grupė „{group}“ jau yra ({n} gradientų)
+@plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed	{what}: nepavyko eksportuoti {n} vaizdo ištekliaus|{what}: nepavyko eksportuoti {n} vaizdo išteklių|{what}: nepavyko eksportuoti {n} vaizdo išteklių
+@plural	{what}: {n} file failed|{what}: {n} files failed	{what}: nepavyko apdoroti {n} failo|{what}: nepavyko apdoroti {n} failų|{what}: nepavyko apdoroti {n} failų
+	{message} into “{group}”	{message} į grupę „{group}“
