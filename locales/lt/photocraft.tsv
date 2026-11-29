@@ -2492,6 +2492,7 @@ cameraRaw	Amount	Kiekis
 	Set Neutral Gray Point	Nustatyti neutralų pilką tašką
 	Set White Point	Nustatyti baltąjį tašką
 	Unavailable in this color mode	Nepasiekiama šiuo spalvų režimu
+	Sample: foreground color	Pavyzdys: priekinio plano spalva
 	Selection Preview:	Žymėjimo peržiūra:
 	Black Matte	Juodas matinis fonas
 	White Matte	Baltas matinis fonas
