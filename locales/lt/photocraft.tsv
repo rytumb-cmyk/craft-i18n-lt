@@ -71,7 +71,7 @@
 	Remove from Recent	Pašalinti iš neseniai naudotų
 	Remove {name} from Recent	Pašalinti „{name}“ iš neseniai naudotų
 	Close	Užverti
-	Minimize	Sutraukti
+	Minimize	Sumažinti
 	Maximize	Išdidinti
 	Restore	Atkurti
 	Close All	Užverti visus
@@ -2075,16 +2075,16 @@
 	Angle:	Kampas:
 	Blend If	Maišyti, jei
 	Close Tab Group	Užverti skirtukų grupę
-	Collapse	Sutraukti
-	Collapse All Groups	Sutraukti visas grupes
-	Collapse Panel Group	Sutraukti skydelių grupę
-	Collapse group  ({key}-click: all groups)	Sutraukti grupę ({key}+spustelėjimas – visas grupes)
+	Collapse	Suskleisti
+	Collapse All Groups	Suskleisti visas grupes
+	Collapse Panel Group	Suskleisti skydelių grupę
+	Collapse group  ({key}-click: all groups)	Suskleisti grupę ({key}+spustelėjimas – visas grupes)
 	Create new brush from the current settings	Sukurti teptuką pagal dabartinius nustatymus
 	Create new brush from these settings	Kurti naują teptuką pagal šiuos nustatymus
 	Update the current brush with these settings	Atnaujinti dabartinį teptuką pagal šiuos nustatymus
 	Delete brush	Ištrinti teptuką
 	Drag the arrow to set the angle, the dots to set the roundness	Vilkite rodyklę kampui nustatyti, o taškus – apvalumui nustatyti
-	Expand	Išplėsti
+	Expand	Išskleisti
 	Expand Panel Group	Išskleisti skydelių grupę
 	Expand group  ({key}-click: all groups)	Išskleisti grupę ({key}+spustelėjimas – visas grupes)
 	Fade steps	Išnykimo žingsniai
