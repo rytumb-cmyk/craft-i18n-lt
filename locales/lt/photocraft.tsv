@@ -5135,3 +5135,4 @@ shape	Appearance	Išvaizda
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} failo nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}
 	Set	Rinkinys
 	Set 	Rinkinys
+	Flatten	Suploti sluoksnius
