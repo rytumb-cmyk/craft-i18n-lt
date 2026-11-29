@@ -2331,7 +2331,7 @@
 	GPU Backend	GPU posistemė
 	Details	Išsami informacija
 	Rendering mode	Atvaizdavimo režimas
-	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Užšaldymo lasas: vilkite, kad užšaldytumėte sritį; vilkite laikydami Alt, kad ją atšildytumėte (L)
+	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Laso užšaldymas: vilkite, kad užšaldytumėte sritį; vilkite laikydami Alt, kad ją atšildytumėte (L)
 	Shadow Clipping Warning (U)	Šešėlių nukirpimo įspėjimas (U)
 	Highlight Clipping Warning (O)	Šviesių sričių nukirpimo įspėjimas (O)
 	Show Lab Color Readouts	Rodyti Lab spalvų rodmenis
@@ -2818,7 +2818,7 @@ curves	Smooth	Glotnus
 	Hand	Ranka
 	Sampler	Spalvų mėginių ėmiklis
 	Note tool	Pastabų įrankis
-	Magnetic Lasso	Magnetinis lasas
+	Magnetic Lasso	Magnetinis laso
 	Art History Brush	Meno istorijos teptukas
 	Spot Healing	Dėmių atkūrimas
 	Patch	Lopas
@@ -4227,7 +4227,7 @@ navigator	Zoom	Mastelis
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels	Vilkite apkirpimo rėmelį · vilkite jo viduje, kad perkeltumėte · keiskite dydį už kraštų ({ratio} proporcijos, {centre} centras) · tarpo klavišas perkelia piešiamą rėmelį · {commit} patvirtina · Esc atšaukia
 	Drag: draw freehand · Release on the start point: close	Vilkite, kad pieštumėte laisva ranka · Atleiskite ties pradžios tašku, kad užvertumėte kontūrą
 	Forward Warp	Stūmimo įrankis
-	Freeze Lasso	Laso maskės įrankis
+	Freeze Lasso	Laso užšaldymo įrankis
 	Freeze Mask	Maskės užšaldymo įrankis
 	Gray-gamma-2.2	Gray-gamma-2.2
 	Greek	Graikų abėcėlė
