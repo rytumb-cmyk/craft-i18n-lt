@@ -1363,6 +1363,7 @@
 	PhotoCraft — an open-source, native image editor written in Rust.	„PhotoCraft“ – atvirojo kodo, „Rust“ kalba sukurta vietinė vaizdų redagavimo programa.
 	Pin Depth:	Valdymo taško gylis:
 	Pixel Length:	Pikselio ilgis:
+	pixels	pikseliai
 	Pixels/Centimeter	Pikseliai centimetre
 	Pixels/Centimetre	Pikseliai/centimetre
 	Pixels/Inch	Pikseliai colyje
