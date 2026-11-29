@@ -969,7 +969,7 @@
 	Color & Swatches	Spalvos ir pavyzdžiai
 	Color Balance	Spalvų balansas
 	Color Detail	Spalvų detalės
-	Color Grading	Spalvų tonavimas
+	Color Grading	Tonavimas
 	Color Lookup	Spalvų paieška
 	Color Management	Spalvų valdymas
 	Color Mixer	Spalvų maišytuvas
@@ -3164,7 +3164,7 @@ cameraRaw	Masking	Maskavimas
 cameraRaw	Luminance	Šviesis
 cameraRaw	Color	Spalva
 cameraRaw	Vibrance	Selektyvus sodrumas
-cameraRaw	Color Grading	Spalvų tonavimas
+cameraRaw	Color Grading	Tonavimas
 cameraRaw	Global	Bendras
 cameraRaw	Hue	Atspalvis
 cameraRaw	Luminance Detail	Šviesio detalės
