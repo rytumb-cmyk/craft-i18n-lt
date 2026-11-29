@@ -4704,3 +4704,6 @@ shape	Appearance	Išvaizda
 @id	colorRange.shadows	Šešėliai
 @id	colorRange.skinTones	Odos atspalviai
 @id	colorRange.outOfGamut	Už spalvų aprėpties ribų
+	Remove Variable	Pašalinti kintamąjį
+	Previous Data Set	Ankstesnis duomenų rinkinys
+	Next Data Set	Kitas duomenų rinkinys
