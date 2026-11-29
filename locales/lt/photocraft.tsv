@@ -5133,3 +5133,5 @@ shape	Appearance	Išvaizda
 	{set} from {file} replaced the one from {earlier}	Rinkinys {set} iš failo {file} pakeitė ankstesnį rinkinį iš {earlier}
 @plural	{n} action file loaded|{n} action files loaded	{n} veiksmų failas įkeltas|{n} veiksmų failai įkelti|{n} veiksmų failų įkelta
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} failo nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}
+	Set	Rinkinys
+	Set 	Rinkinys
