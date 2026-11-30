@@ -608,7 +608,7 @@
 	Sharpen Edges	Aštrinti kraštus
 	Sharpen More	Aštrinti labiau
 	Smart Sharpen…	Išmanusis aštrinimas…
-	Unsharp Mask…	Neaštrumo kaukė…
+	Unsharp Mask…	Kontūrų ryškinimas…
 	High Pass…	Aukštųjų dažnių filtras…
 	Stylize	Stilizuoti
 	Diffuse…	Difuzija…
@@ -3906,7 +3906,7 @@ layerLabel	No Color	Be spalvos
 	Trim	Apkirpti
 	Turbulent	Turbulentiškumas
 	Twirl	Sūkurys
-	Unsharp Mask	Kontūro aštrinimas
+	Unsharp Mask	Kontūrų ryškinimas
 	Use File › Open to open an image.	Vaizdui atidaryti naudokite Failas › Atidaryti.
 	Vanishing Point	Išnykimo taškas
 	Variable Data Sets	Kintamieji duomenų rinkiniai
