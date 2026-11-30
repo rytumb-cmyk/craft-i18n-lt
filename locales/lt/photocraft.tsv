@@ -414,7 +414,7 @@
 	Link Layers	Susieti sluoksnius
 	Select Linked Layers	Pažymėti susietus sluoksnius
 	Merge Layers	Sujungti sluoksnius
-	Merge Down	Sujungti su žemiau esančiu sluoksniu
+	Merge Down	Sujungti su žemesniu sluoksniu
 	Merge Group	Sujungti grupę
 	Merge Visible	Sujungti matomus sluoksnius
 	Stamp Visible	Antspauduoti matomus sluoksnius
@@ -550,8 +550,8 @@
 	Camera Raw Filter…	„Camera Raw“ filtras…
 	Liquify…	Suskystinimas…
 	Vanishing Point…	Išnykimo taškas…
-	Blur	Suliejimas
-	Blur Gallery	Suliejimo galerija
+	Blur	Suliejimai
+	Blur Gallery	Suliejimų galerija
 	Field Blur…	Lauko suliejimas…
 	No pin selected	Nepasirinktas nė vienas valdiklis
 	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.	Spustelėkite vaizdą, kad pridėtumėte valdymo tašką; vilkite tašką, kad jį perkeltumėte, arba jo žiedą, kad pakeistumėte suliejimo spindulį. Paspaudus klavišą Delete pašalinamas pasirinktas taškas.
@@ -663,7 +663,7 @@
 	175%	175%
 	250%	250%
 	300%	300%
-	Print Size	Spaudinio dydis
+	Print Size	Spaudinio mastelis
 	Pixel Aspect Ratio	Kraštinių santykis
 	Pixel Aspect Ratio Correction	Kraštinių santykio korekcija
 	Custom Pixel Aspect Ratio…	Pasirinktinis kraštinių santykis…
@@ -1831,7 +1831,7 @@
 	Source	Šaltinis
 	Source: set	Šaltinis: nustatytas
 	Sponge Tool	Kempinė
-	Spot Healing Brush Tool	Taškinio taisymo teptukas
+	Spot Healing Brush Tool	Taisymo teptukas
 	Spread	Išsklaida
 	Square, 12 x 12	Kvadratas, 12 × 12
 	Square, 5 x 5	Kvadratas, 5 × 5
