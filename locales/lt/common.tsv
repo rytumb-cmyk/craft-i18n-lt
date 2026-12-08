@@ -768,3 +768,25 @@ theme	Appearance	Išvaizda
 @id	strokeEditor.dashExact	Tikslūs brūkšnių ir tarpų ilgiai
 @id	strokeEditor.dashCorners	Lygiuoti brūkšnius pagal kampus ir kontūro galus
 @id	strokeEditor.invalid	Naudokite baigtinius ilgius ir teigiamą šablono sumą
+@id	profile.mismatchTitle	Įterptojo spalvų profilio neatitiktis
+@id	profile.missingTitle	Trūksta spalvų profilio
+@id	profile.mismatchMessage	Dokumento „{name}“ įterptasis spalvų profilis nesutampa su dabartine {mode} darbine spalvų erdve.
+@id	profile.missingMessage	Dokumente „{name}“ nėra įterptojo {mode} profilio.
+@id	profile.working	Darbinė spalvų erdvė: {working}
+@id	profile.useEmbedded	Naudoti įterptąjį profilį ({profile})
+@id	profile.convert	Konvertuoti į darbinę spalvų erdvę ({profile})
+@id	profile.discard	Atsisakyti įterptojo profilio (netaikyti spalvų valdymo)
+@id	profile.leave	Palikti nepakeistą (netaikyti spalvų valdymo)
+@id	profile.assignWorking	Priskirti darbinę spalvų erdvę
+@id	profile.assignProfile	Priskirti profilį:
+@id	profile.remember	Įsiminti šį pasirinkimą būsimiems vaizdams
+@id	profile.rememberTip	Vėl įjunkite šį klausimą pasirinkę „Klausti neatitikus profiliams“ skiltyje Redagavimas > Spalvų nustatymai.
+@id	profile.rgb	RGB
+@id	profile.cmyk	CMYK
+@id	profile.gray	Pilkos spalvos
+@id	profile.untagged	Be profilio ({mode})
+@id	profile.invalid	Netinkamas {mode} profilis
+@id	profile.unnamed	Neįvardytas {mode} profilis
+@id	profile.monitorNotRgb	„{profile}“ yra {space} profilis, o ne RGB profilis.
+@id	profile.monitorCannotLink	„{profile}“ negalima naudoti kaip ekrano profilio: {reason}
+@id	profile.monitorUnreadable	Nepavyksta nuskaityti ekrano profilio: {reason}
