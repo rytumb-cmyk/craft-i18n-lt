@@ -5138,3 +5138,8 @@ shape	Appearance	Išvaizda
 	Flatten	Suploti sluoksnius
 	Scratch Size Limit (MB, 0 = No Limit):	Laikinojo disko dydžio riba (MB, 0 = neribojama):
 	Disks:	Diskai:
+	Share	Bendrinti
+	Load Multiple DICOM Files…	Įkelti kelis DICOM failus…
+	Customize Save Dialog File Formats…	Tinkinti įrašymo dialogo failų formatus…
+	Convert to Frame	Konvertuoti į rėmelį
+	Artboard Names	Darbo sričių pavadinimai
