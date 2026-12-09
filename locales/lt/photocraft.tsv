@@ -5241,12 +5241,12 @@ shape	Appearance	Išvaizda
 	Skip transform when placing	Įdedant praleisti transformaciją
 	Specify Channels:	Nurodykite kanalus:
 	Stop Color	Pabaigos spalva
-	Stop syncing this Smart Object	Neb sinchronizuoti šio išmaniojo objekto
+	Stop syncing this Smart Object	Nebesinchronizuoti šio išmaniojo objekto
 	SVG editor opened. Save the SVG to update this Smart Object.	Atverta SVG rengyklė. Išsaugokite SVG, kad atnaujintumėte šį išmanųjį objektą.
 	The fastest and the softest, with color fringing on fine detail.	Greičiausias ir švelniausias metodas, tačiau smulkiose detalėse atsiranda spalvinių pakraščių.
 	This Layer:	Šis sluoksnis:
 	Transparent (default)	Skaidrus (numatytasis)
-	Updates wait while another document or an editing dialog is active.	Atnaujinimai laukiama, kol aktyvus kitas dokumentas arba redagavimo dialogo langas.
+	Updates wait while another document or an editing dialog is active.	Atnaujinimai pristabdomi, kol aktyvus kitas dokumentas arba redagavimo dialogo langas.
 	{name} ({width} × {height})	{name} ({width} × {height})
 	{n} mip level|{n} mip levels	{n} mip lygmuo|{n} mip lygmenų
 	Import Conversion Report	Importavimo konvertavimo ataskaita
@@ -5257,7 +5257,7 @@ shape	Appearance	Išvaizda
 	Layer mask	Sluoksnio kaukė
 	Source item	Šaltinio elementas
 	{first}–{last} of {total}	{first}–{last} iš {total}
-	Native equivalent	Savąjį atitikmenį
+	Native equivalent	Savasis atitikmuo
 	Native approximation	Savasis apytikslis atitikmuo
 	Retained, not applied	Išsaugota, bet nepritaikyta
 	Nonessential data skipped	Nebūtini duomenys praleisti
