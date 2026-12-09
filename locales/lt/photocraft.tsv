@@ -156,7 +156,7 @@
 	Content-Aware Fill…	Užpildymas pagal turinį…
 	Delete and Fill Selection	Pašalinti ir užpildyti pažymėtą sritį
 	Content-Aware Scale	Mastelio keitimas pagal turinį
-	Puppet Warp	Lėlės deformavimas
+	Puppet Warp	Deformavimas valdymo taškais
 	Perspective Warp	Perspektyvos deformavimas
 	Free Transform	Laisvasis transformavimas
 	Free Transform a Copy	Laisvai transformuoti kopiją
@@ -984,7 +984,7 @@
 	Colorize	Spalvinti
 	Colors	Spalvos
 	Commit Perspective Warp ({key})	Patvirtinti perspektyvos deformavimą ({key})
-	Commit Puppet Warp ({key})	Patvirtinti lėlės deformavimą ({key})
+	Commit Puppet Warp ({key})	Patvirtinti deformavimą valdymo taškais ({key})
 	Commit any current edits ({key})	Patvirtinti dabartinius pakeitimus ({key})
 	Commit current crop operation  ({key})	Patvirtinti dabartinį apkarpymą ({key})
 	Commit transform ({key})	Patvirtinti transformaciją ({key})
@@ -1401,7 +1401,7 @@
 	Protect Tones	Apsaugoti tonus
 	Proximity Match	Artumo atitikmuo
 	Pulled String Mode	Virvelės tempimo režimas
-	Puppet Warp is not active	Lėlės deformavimas neaktyvus
+	Puppet Warp is not active	Deformavimo valdymo taškais režimas neaktyvus
 	Purity	Grynumas
 	Quality	Kokybė
 	Quick Actions	Greitieji veiksmai
@@ -1661,8 +1661,8 @@
 	Content-Aware Fill needs a selection on a pixel layer	Turinio suvokimu pagrįstam užpildymui reikia pasirinkimo pikselių sluoksnyje
 	Could not transform: the layer is empty	Nepavyko transformuoti: sluoksnis tuščias
 	Could not use Perspective Warp: the layer is empty	Nepavyko naudoti perspektyvos deformavimo: sluoksnis tuščias
-	Could not use Puppet Warp: no opaque pixels	Nepavyko naudoti lėlių deformavimo: nėra nepermatomų pikselių
-	Could not use Puppet Warp: the layer is empty	Nepavyko naudoti lėlių deformavimo: sluoksnis tuščias
+	Could not use Puppet Warp: no opaque pixels	Nepavyko deformuoti vaizdo valdymo taškais: pasirinktoje srityje nėra nepermatomų pikselių.
+	Could not use Puppet Warp: the layer is empty	Nepavyko deformuoti vaizdo valdymo taškais: sluoksnis tuščias.
 	Crop Tool	Apkirpimas
 	Crosswise	Skersai
 	Current Tool	Dabartinis įrankis
@@ -3139,7 +3139,7 @@ curves	Smooth	Glotnus
 	Click to zoom in  ·  ⌥-click to zoom out	Spustelėkite, kad priartintumėte; spustelėkite laikydami ⌥, kad atitolintumėte
 	Click: corner · Drag: smooth · Click first point: close · ↩ finish · Esc cancel	Spustelėkite – kampinis taškas · Vilkite – glotnus taškas · Spustelėkite pirmąjį tašką – uždaryti · Enter – baigti · Esc – atšaukti
 	Commit Perspective Warp (↩)	Patvirtinti perspektyvos iškraipymą (↩)
-	Commit Puppet Warp (↩)	Patvirtinti lėlinį iškraipymą (↩)
+	Commit Puppet Warp (↩)	Patvirtinti deformavimą valdymo taškais (↩)
 	Commit any current edits (⌘↩)	Patvirtinti visus dabartinius pakeitimus (⌘↩)
 	Commit current crop operation  (↵)	Patvirtinti dabartinį apkirpimą (↵)
 	Commit transform (↩)	Patvirtinti transformaciją (↩)
@@ -5332,3 +5332,4 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Atn
 	Brush Leash Color:	Teptuko vedimo linijos spalva:
 	Brush Preview Color	Teptuko peržiūros spalva
 	Brush Tip Outline	Teptuko galiuko kontūras
+	Could not use Puppet Warp: no opaque pixels at this density and expansion	Nepavyko deformuoti vaizdo valdymo taškais: esant šiam tankiui ir išplėtimui nėra nepermatomų pikselių.
