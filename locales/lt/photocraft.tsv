@@ -330,7 +330,7 @@
 	Overprint	Užspausdinimas
 	Inner Shadow…	Vidinis šešėlis…
 	Inner Glow…	Vidinis švytėjimas…
-	Satin…	Satinas…
+	Satin…	Satino efektas…
 	Color Overlay…	Spalvos perdanga…
 	Gradient Overlay…	Gradiento perdanga…
 	Pattern Overlay…	Rašto perdanga…
@@ -1004,7 +1004,7 @@
 	Corner Crop Marks	Kampų apkarpymo žymės
 	Corner radius	Kampo spindulys
 	Correction	Koregavimas
-	Count Jitter	Matavimo žymeklių sklaida
+	Count Jitter	Atspaudų skaičiaus svyravimas
 	Create	Sukurti
 	Create Droplet	Sukurti automatinio apdorojimo įrankį
 	Create Texture	Sukurti tekstūrą
@@ -1167,7 +1167,7 @@
 	Font size	Šrifto dydis
 	Foreground	Priekinis planas
 	Foreground to Background	Iš priekinio plano į foną
-	Foreground/Background Jitter	Priekinio plano / fono sklaida
+	Foreground/Background Jitter	Priekinio plano ir fono spalvų sklaida
 	Format	Formatas
 	Frame from Layers…	Kadras iš sluoksnių…
 	Free	Laisvas
@@ -1465,9 +1465,9 @@
 	Rulers & Grids	Liniuotės ir tinkleliai
 	Sample All Layers	Naudoti visus sluoksnius
 	Sample:	Pavyzdys:
-	Sampling: Background Swatch	Mėginių ėmimas: fono spalvos pavyzdys
-	Sampling: Continuous	Mėginių ėmimas: nuolatinis
-	Sampling: Once	Mėginių ėmimas: vienkartinis
+	Sampling: Background Swatch	Spalvos ėmimas: fono spalva
+	Sampling: Continuous	Spalvos ėmimas: nuolat
+	Sampling: Once	Spalvos ėmimas: vieną kartą
 	Saturate	Didinti sodrumą
 	Saturation	Sodrumas
 	Saturation Jitter	Sodrumo sklaida
@@ -1476,7 +1476,7 @@
 	Save selection as channel	Išsaugoti žymėjimą kaip kanalą
 	Save…	Išsaugoti…
 	Scale to Fit Media	Pritaikyti mastelį prie laikmenos
-	Scatter	Sklaida
+	Scatter	Išbarstymo kiekis
 	Scratch disks	Laikinieji diskai
 	Search	Ieškoti
 	Search commands	Ieškoti komandų
@@ -1651,7 +1651,7 @@
 	Classic	Klasikinis
 	Click to add text	Spustelėkite, kad pridėtumėte tekstą
 	Click to fill similar colours	Spustelėkite, kad užpildytumėte panašiomis spalvomis
-	Clone Stamp Tool	Klonavimo antspaudas
+	Clone Stamp Tool	Klonavimo antspaudo įrankis
 	Color Burn	Spalvos tamsinimas
 	Color Dodge	Spalvos šviesinimas
 	Color Dynamics	Spalvų dinamika
@@ -1709,7 +1709,7 @@
 	Hand Tool	Perstūmimas ranka
 	Hard	Kietas
 	Hard Mix	Ryškusis maišymas
-	Healing Brush Tool	Taisymo teptukas
+	Healing Brush Tool	Atkūrimo teptukas
 	Highlights from:	Šviesios sritys nuo:
 	History Brush Tool	Istorijos teptukas
 	Horizontal Type Tool	Horizontalus tekstas
@@ -1765,7 +1765,7 @@
 	Outer Bevel	Išorinis nuožulnus kraštas
 	Outer Glow	Išorinis švytėjimas
 	Overlay	Perdanga
-	Paint Bucket Tool	Dažų kibirėlis
+	Paint Bucket Tool	Užpildymo įrankis
 	Paints from the document's opening state	Spalvos iš dokumento pradinės būsenos
 	Path Selection Tool	Kontūro žymėjimas
 	Direct Selection Tool	Tiesioginis žymėjimas
@@ -1811,9 +1811,9 @@
 	Reflected	Atspindėtas
 	Sample: foreground colour	Mėginys: priekinio plano spalva
 	Sampled Colors	Atrinktos spalvos
-	Satin	Satinas
+	Satin	Satino efektas
 	Save Pixel Aspect Ratio	Išsaugoti kraštinių santykį
-	Scattering	Išsklaidymas
+	Scattering	Išbarstymas
 	Scratch Sizes	Laikinosios atminties dydžiai
 	Select Data Points	Pasirinkti duomenų taškus
 	Selection	Žymėjimas
@@ -1825,13 +1825,13 @@
 	Slice Select Tool	Pjūvio pasirinkimas
 	Slice Tool	Pjūvis
 	Smart Filters	Išmanieji filtrai
-	Smudge Tool	Ištepimas
+	Smudge Tool	Ištepimo įrankis
 	Soft	Minkštas
 	Soften	Sušvelninti
 	Source	Šaltinis
 	Source: set	Šaltinis: nustatytas
 	Sponge Tool	Kempinė
-	Spot Healing Brush Tool	Taisymo teptukas
+	Spot Healing Brush Tool	Taškinio atkūrimo teptukas
 	Spread	Išsklaida
 	Square, 12 x 12	Kvadratas, 12 × 12
 	Square, 5 x 5	Kvadratas, 5 × 5
@@ -2254,7 +2254,7 @@
 	Water Paper	Vandens popierius
 	Move	Perkelti
 	Pencil	Pieštukas
-	Clone Stamp	Klonavimo spaudas
+	Clone Stamp	Klonavimo antspaudas
 	Dodge	Šviesinimas
 	Burn	Tamsinimas
 	Quick Selection	Greitasis žymėjimas
@@ -2735,7 +2735,7 @@ cameraData	Lens	Objektyvas
 	Background Eraser	Fono trintukas
 	Healing Brush	Atkūrimo teptukas
 	Spot Healing Brush	Dėmių atkūrimo teptukas
-	Smudge	Išsklaidymas pirštu
+	Smudge	Ištepimas
 	Sponge	Kempinė
 	Amount:	Kiekis:
 	Protect:	Apsaugoti:
@@ -5020,7 +5020,7 @@ shape	Appearance	Išvaizda
 	Sample	Mėginys
 	Sample all layers	Imti mėginį iš visų sluoksnių
 	Sample content from all visible layers	Imti turinio mėginį iš visų matomų sluoksnių
-	Sampling	Mėginio ėmimas
+	Sampling	Spalvos ėmimas
 	Save and Close	Išsaugoti ir užverti
 	Save as JPEG	Įrašyti kaip JPEG
 	Save as PSD	Įrašyti kaip PSD
