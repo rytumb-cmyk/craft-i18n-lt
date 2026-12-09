@@ -293,7 +293,7 @@
 	Select Data Points…	Pasirinkti duomenų taškus…
 	Record Measurements	Įrašyti matavimus
 	Ruler Tool	Liniuotė
-	Count Tool	Skaičiavimas
+	Count Tool	Skaičiavimo įrankis
 	Place Scale Marker…	Įdėti mastelio žymeklį…
 	Custom…	Pasirinktinis…
 	New	Naujas
@@ -1637,7 +1637,7 @@
 	Bevel & Emboss	Nuožulna ir reljefas
 	Blend Mode	Maišymo režimas
 	Blues	Mėlyni atspalviai
-	Blur Tool	Suliejimas
+	Blur Tool	Suliejimo įrankis
 	Bold	Pusjuodis
 	Brush	Teptukas
 	Block	Blokas
@@ -1645,7 +1645,7 @@
 	Brush Tip Shape	Teptuko galiuko forma
 	Brush Tool	Teptukas
 	Build-up	Dažų kaupimas
-	Burn Tool	Tamsinimas
+	Burn Tool	Tamsinimo įrankis
 	Centimeters	Centimetrai
 	Choke	Suspaudimas
 	Classic	Klasikinis
@@ -1677,7 +1677,7 @@
 	Document Dimensions	Dokumento matmenys
 	Document Profile	Dokumento profilis
 	Document Sizes	Dokumento dydžiai
-	Dodge Tool	Šviesinimas
+	Dodge Tool	Šviesinimo įrankis
 	Down	Žemyn
 	Drag to draw a gradient	Vilkite, kad nubrėžtumėte gradientą
 	Drag to move the active layer	Vilkite, kad perkeltumėte aktyvų sluoksnį
@@ -1704,9 +1704,9 @@
 	General	Bendrieji
 	GitHub	GitHub
 	Gradient Overlay	Gradiento perdanga
-	Gradient Tool	Gradientas
+	Gradient Tool	Gradiento įrankis
 	Greens	Žali atspalviai
-	Hand Tool	Perstūmimas ranka
+	Hand Tool	Vaizdo slinkimo įrankis
 	Hard	Kietas
 	Hard Mix	Ryškusis maišymas
 	Healing Brush Tool	Atkūrimo teptukas
@@ -1820,7 +1820,7 @@
 	SemiBold	Pusjuodis
 	Shadows up to:	Tamsios sritys iki:
 	Shape Dynamics	Formos dinamika
-	Sharpen Tool	Aštrinimas
+	Sharpen Tool	Ryškinimo įrankis
 	Show Extras Options	Rodyti papildomas parinktis
 	Slice Select Tool	Pjūvio pasirinkimas
 	Slice Tool	Pjūvis
@@ -2520,8 +2520,8 @@ fontWeight	Bold	Pusjuodis
 fontWeight	ExtraBold	Labai pusjuodis
 fontWeight	Black	Juoda
 fontWeight	Italic	Kursyvas
-	Pattern Stamp Tool	Rašto antspaudas
-	Pattern Stamp	Rašto spaudas
+	Pattern Stamp Tool	Rašto antspaudo įrankis
+	Pattern Stamp	Rašto antspaudas
 	Impressionist	Impresionistinis
 	Rotate View	Pasukti vaizdą
 	Rotate View Tool	Vaizdo pasukimas
@@ -4733,7 +4733,7 @@ shape	Appearance	Išvaizda
 	art history brush	meno istorijos teptukas
 	blur tool	suliejimo įrankis
 	brush tool	teptuko įrankis
-	burn tool	patamsinimo įrankis
+	burn tool	tamsinimo įrankis
 	couldn't read the file	nepavyko perskaityti failo
 	dodge tool	šviesinimo įrankis
 	gradient tool	gradiento įrankis
