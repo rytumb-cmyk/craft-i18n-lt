@@ -537,7 +537,7 @@
 	Smooth…	Glotninti…
 	Expand…	Išplėsti…
 	Contract…	Sutraukti…
-	Feather…	Išplaukimas…
+	Feather…	Minkštinti kraštus…
 	Grow	Išplėsti žymėjimą
 	Transform Selection	Transformuoti žymėjimą
 	Edit in Quick Mask Mode	Redaguoti greitosios kaukės režimu
@@ -1134,7 +1134,7 @@
 	Factor:	Koeficientas:
 	Faux Bold	Dirbtinis pusjuodis
 	Faux Italic	Dirbtinis kursyvas
-	Feather	Išplaukimas
+	Feather	Kraštų minkštinimas
 	Fewer Points	Mažiau taškų
 	File Settings	Failo nustatymai
 	Fill	Užpildyti
@@ -1502,7 +1502,7 @@
 	Create warped text	Kurti išlenktą tekstą
 	Shadows	Šešėliai
 	Shape:	Figūra:
-	Sharpening	Aštrinimas
+	Sharpening	Ryškinimas
 	Shift	Shift
 	Shortcut removed.	Spartusis klavišas pašalintas.
 	Show All Menu Items	Rodyti visus meniu elementus
@@ -2014,7 +2014,7 @@
 	Screen resolution	Ekrano raiška
 	Scrubby slider acceleration	Dinaminio slankiklio spartinimas
 	Sessions only	Tik sesijoms
-	Sharpen for	Aštrinti pagal
+	Sharpen for	Ryškinimo paskirtis
 	Show channels in color	Rodyti kanalus spalvotai
 	Show crosshair in brush tip	Teptuko galiuke rodyti kryželį
 	Show extension panels	Rodyti plėtinių skydelius
@@ -3292,7 +3292,7 @@ layerLabel	No Color	Be spalvos
 	Intensity	Intensyvumas
 	Sensitivity	Jautrumas
 	Softness	Minkštumas
-	Feather Radius	Perėjimo spindulys
+	Feather Radius	Kraštų minkštinimo spindulys
 	Library	Biblioteka
 	Layer Properties	Sluoksnio savybės
 	Groups	Grupės
@@ -3492,7 +3492,7 @@ layerLabel	No Color	Be spalvos
 	Transition	Perėjimas
 	Radius X	X spindulys
 	Radius Y	Y spindulys
-	Pins	Žymekliai
+	Pins	Valdymo taškai
 	Blur Angle	Suliejimo kampas
 	Speed	Greitis
 	Taper	Smailėjimas
@@ -3515,7 +3515,7 @@ layerLabel	No Color	Be spalvos
 	Brush Detail	Šerelių detalumas
 	Highlight Area	Šviesių sričių plotas
 	Glow Size	Švytėjimo dydis
-	Glow Brightness	Švytėjimo ryškumas
+	Glow Brightness	Švytėjimo šviesumas
 	Brush Type	Teptuko tipas
 	Stroke Size	Brūkšnio dydis
 	Stroke Detail	Brūkšnio detalumas
@@ -4355,7 +4355,7 @@ cameraRaw	Dehaze	Pašalinti miglą
 cameraRaw	Detail	Detalės
 cameraRaw	Effects	Efektai
 cameraRaw	Exposure	Ekspozicija
-cameraRaw	Feather	Sušvelninimas
+cameraRaw	Feather	Kraštų minkštinimas
 cameraRaw	Highlights	Šviesios sritys
 cameraRaw	Midpoint	Vidurio taškas
 cameraRaw	Midtones	Vidutiniai tonai
