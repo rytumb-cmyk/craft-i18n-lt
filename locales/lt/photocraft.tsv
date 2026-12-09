@@ -5802,12 +5802,12 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Atn
 	Moved {files} to the trash	Perkelta į šiukšlinę: {files}
 	it was not opened from a file	Jis nebuvo atvertas iš failo
 	this system has no trash	Šioje sistemoje nėra šiukšlinės
-	Kept {name}: it could not be moved to the trash ({error})	Palikta {name}: nepavyko perkelti į šiukšlinę ({error})
+	Kept {name}: it could not be moved to the trash ({error})	Failas „{name}“ paliktas: nepavyko perkelti į šiukšlinę ({error})
 	Save Images failed: {error}	Nepavyko išsaugoti vaizdų: {error}
-	A Save Images is still running	Vis dar vykdomas vaizdų išsaugojimas
-	Saving {count} images	Išsaugoma vaizdų: {count}
+	A Save Images is still running	Vaizdų išsaugojimas vis dar vyksta
+	Saving {count} images	Išsaugoma {count} vaizdų
 	Saved with notes	Išsaugota su pastabomis
 	Save Images stopped. Images saved: {written} of {count}	Vaizdų išsaugojimas sustabdytas. Išsaugota vaizdų: {written} iš {count}
 	Images saved: {written}	Išsaugota vaizdų: {written}
 	Images saved: {written} of {count}. Could not be saved: {failed}	Išsaugota vaizdų: {written} iš {count}. Nepavyko išsaugoti: {failed}
-	Save Images stopped; the images saved before are kept	Vaizdų išsaugojimas sustabdytas; anksčiau išsaugoti vaizdai palikti
+	Save Images stopped; the images saved before are kept	Vaizdų išsaugojimas sustabdytas; iki tol išsaugoti vaizdai palikti
