@@ -4735,11 +4735,7 @@
 	Zooming in with Before/After side by side decodes the original once: the Before side used to decode its own copy
 	日本語
 	繁體中文（台灣）
-	after the last `/` or `\\`, in any letter case, checked against the size when the library has one. Several files
-	Characters not allowed in file names (/ \\ : * ? " < > |) become -; an existing name gets -1, -2….
 @msg	Could not check for updates:\n{error}
-	outside the chosen folder (issue #2571). `..` and `.` parts and a leading `/` are dropped, and `\\` and `:` become
-	Zoomed in, the "Before" label (\\ key or the Before view) now sits at the canvas' corner instead of leaving the
 	2026-12-02
 	Setting for how face regions in files are drawn
 	Settings ▸ Import has a new "Face regions in files are drawn on" choice. Some applications draw their face boxes on
