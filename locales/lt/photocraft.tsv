@@ -153,7 +153,7 @@
 	No Spelling Suggestions	Rašybos pasiūlymų nėra
 	Fill…	Užpildyti…
 	Stroke…	Kontūras…
-	Content-Aware Fill…	Turinį atpažįstantis užpildymas…
+	Content-Aware Fill…	Užpildymas pagal turinį…
 	Delete and Fill Selection	Pašalinti ir užpildyti pažymėtą sritį
 	Content-Aware Scale	Mastelio keitimas pagal turinį
 	Puppet Warp	Lėlės deformavimas
@@ -2485,8 +2485,8 @@ cameraRaw	Amount	Kiekis
 	Rolling Slope - Descending	Tolygus nuolydis – žemėjantis
 	Rounded Steps	Suapvalinti laipteliai
 	Sawtooth 1	Dantyta linija 1
-	Red Eye Tool	Raudonų akių šalinimas
-	Red Eye	Raudonų akių šalinimas
+	Red Eye Tool	Raudonų akių koregavimo įrankis
+	Red Eye	Raudonų akių koregavimas
 	Pupil Size	Vyzdžio dydis
 	Darken Amount	Tamsinimo stiprumas
 	Click a red pupil to neutralize it	Spustelėkite raudoną vyzdį, kad pašalintumėte raudonų akių efektą
@@ -2829,7 +2829,7 @@ curves	Smooth	Glotnus
 	Art History Brush	Meno istorijos teptukas
 	Spot Healing	Dėmių atkūrimas
 	Patch	Lopas
-	Content-Aware Move	Perkėlimas atsižvelgiant į turinį
+	Content-Aware Move	Perkėlimas pagal turinį
 	Perspective Crop	Perspektyvos apkirpimas
 	Dodge/Burn	Šviesinimas / tamsinimas
 	Dynamics	Dinamika
@@ -3178,7 +3178,7 @@ cameraRaw	Luminance Detail	Šviesio detalės
 cameraRaw	Color Detail	Spalvų detalės
 cameraRaw	Roughness	Šiurkštumas
 cameraRaw	Whites	Baltos sritys
-	Content-Aware Move Tool	Perkėlimas atsižvelgiant į turinį
+	Content-Aware Move Tool	Perkėlimo pagal turinį įrankis
 layerLabel	No Color	Be spalvos
 	Preferences…	Nuostatos…
 	Actual Pixels	Tikrieji pikseliai
@@ -3780,7 +3780,7 @@ layerLabel	No Color	Be spalvos
 	Color Settings	Spalvų nustatymai
 	Color Table	Spalvų lentelė
 	Conditional Mode Change	Sąlyginis režimo pakeitimas
-	Content-Aware Fill	Užpildymas atsižvelgiant į turinį
+	Content-Aware Fill	Užpildymas pagal turinį
 	Convert to Linked	Konvertuoti į susietą objektą
 	Convert to Profile	Konvertuoti į profilį
 	Crystallize	Kristalizavimas
@@ -5165,7 +5165,7 @@ shape	Appearance	Išvaizda
 	Click to restore the current color	Spustelėkite, kad atkurtumėte dabartinę spalvą
 	Click to sample the foreground color  ·  {key}-click for background	Spustelėkite, kad paimtumėte priekinio plano spalvą · {key}+spustelėjimas – fono spalvai
 	Consolidate All to Here	Sutraukti visus čia
-	Content-aware fill	Turinį atitinkantis užpildymas
+	Content-aware fill	Užpildymas pagal turinį
 	Could not transform because the layer is locked.	Nepavyko transformuoti, nes sluoksnis užrakintas.
 	DDS Import	DDS importavimas
 	Determines if pixel data outside the crop box is retained or deleted	Nurodo, ar už apkirpimo srities esantys pikselių duomenys išsaugomi, ar ištrinami
