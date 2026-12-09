@@ -91,7 +91,7 @@
 	Artboards to PDF…	Eksportuoti darbo sritis į PDF…
 	Layers to Files…	Eksportuoti sluoksnius į failus…
 	Layer Comps to Files…	Eksportuoti sluoksnių kompozicijas į failus…
-	Color Lookup Tables…	Spalvų lentelės…
+	Color Lookup Tables…	Spalvų paieškos lentelės…
 	Data Sets as Files…	Duomenų rinkiniai kaip failai…
 	Paths to Illustrator…	Eksportuoti kontūrus į „Illustrator“…
 	Render Video…	Atvaizduoti vaizdo įrašą…
@@ -256,15 +256,15 @@
 	Black & White…	Nespalvotas…
 	Photo Filter…	Nuotraukos filtras…
 	Channel Mixer…	Kanalų maišytuvas…
-	Color Lookup…	Spalvų lentelė…
+	Color Lookup…	Spalvų paieškos lentelė…
 	Invert	Invertuoti
 	Posterize…	Posterizacija…
 	Threshold…	Slenkstis…
-	Gradient Map…	Gradiento atvaizdavimas…
+	Gradient Map…	Gradiento žemėlapis…
 	Selective Color…	Atrankinė spalva…
 	Shadows/Highlights…	Šešėliai / šviesios sritys…
 	HDR Toning…	HDR tonavimas…
-	Desaturate	Pašalinti sodrumą
+	Desaturate	Sumažinti sodrumą
 	Match Color…	Suderinti spalvas…
 	Replace Color…	Pakeisti spalvą…
 	Equalize	Sulyginti
@@ -604,10 +604,10 @@
 	Lighting Effects…	Apšvietimo efektai…
 	Picture Frame…	Nuotraukos rėmelis…
 	Tree…	Medis…
-	Sharpen	Aštrinti
-	Sharpen Edges	Aštrinti kraštus
-	Sharpen More	Aštrinti labiau
-	Smart Sharpen…	Išmanusis aštrinimas…
+	Sharpen	Ryškinti
+	Sharpen Edges	Ryškinti kraštus
+	Sharpen More	Ryškinti labiau
+	Smart Sharpen…	Išmanusis ryškinimas…
 	Unsharp Mask…	Kontūrų ryškinimas…
 	High Pass…	Aukštųjų dažnių filtras…
 	Stylize	Stilizuoti
@@ -974,7 +974,7 @@
 	Color Balance	Spalvų balansas
 	Color Detail	Spalvų detalės
 	Color Grading	Spalvų tonavimas
-	Color Lookup	Spalvų paieška
+	Color Lookup	Spalvų paieškos lentelė
 	Color Management	Spalvų valdymas
 	Color Mixer	Spalvų maišytuvas
 	Color Mode	Spalvų režimas
@@ -1178,7 +1178,7 @@
 	Gamma:	Gama:
 	Global	Bendras
 	Glow Color	Švytėjimo spalva
-	Gradient Map	Gradiento atvaizdavimas
+	Gradient Map	Gradiento žemėlapis
 	Grain	Grūdėtumas
 	Gray	Pilka
 	Gray Gamma 2.2	Pilkos spalvos gama 2,2
@@ -1468,7 +1468,7 @@
 	Sampling: Background Swatch	Spalvos ėmimas: fono spalva
 	Sampling: Continuous	Spalvos ėmimas: nuolat
 	Sampling: Once	Spalvos ėmimas: vieną kartą
-	Saturate	Didinti sodrumą
+	Saturate	Padidinti sodrumą
 	Saturation	Sodrumas
 	Saturation Jitter	Sodrumo sklaida
 	Save HTML and Images	Išsaugoti HTML ir vaizdus
@@ -3483,7 +3483,7 @@ layerLabel	No Color	Be spalvos
 	Ambience	Aplinkos šviesa
 	White Is High	Balta yra didelė reikšmė
 	Reduce Color Noise	Mažinti spalvų triukšmą
-	Sharpen Details	Aštrinti detales
+	Sharpen Details	Ryškinti detales
 	Remove Jpeg Artifact	Pašalinti JPEG artefaktus
 	Blade Curvature	Diafragmos menčių kreivumas
 	Depth Map	Gylio žemėlapis
@@ -3776,7 +3776,7 @@ layerLabel	No Color	Be spalvos
 	Clone	Klonavimas
 	Color Decontaminate	Spalvų užterštumo šalinimas
 	Color Halftone	Spalvotas pustonis
-	Color Lookup Tables	Spalvų peržiūros lentelės
+	Color Lookup Tables	Spalvų paieškos lentelės
 	Color Settings	Spalvų nustatymai
 	Color Table	Spalvų lentelė
 	Conditional Mode Change	Sąlyginis režimo pakeitimas
@@ -3887,7 +3887,7 @@ layerLabel	No Color	Be spalvos
 	Shape Blur	Figūros suliejimas
 	Shear	Pakreipimas
 	Smart Blur	Išmanusis suliejimas
-	Smart Sharpen	Išmanusis aštrinimas
+	Smart Sharpen	Išmanusis ryškinimas
 	Smudge Stick	Ištepimo įrankis
 	Solid Color	Vientisa spalva
 	Spherize	Sferizavimas
@@ -3934,7 +3934,7 @@ layerLabel	No Color	Be spalvos
 	Warming L B A	Warming L B A
 	Warming81	Warming81
 	Warming85	Warming85
-@id	filter.sharpen.sharpen	Aštrinti
+@id	filter.sharpen.sharpen	Ryškinti
 	Good	Geras
 	Best	Geriausias
 	Adjustment Properties	Koregavimo savybės
