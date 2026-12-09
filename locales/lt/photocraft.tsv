@@ -11,9 +11,8 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 #
-# Perkelta iš ankstesnio PhotoCraft lietuviško vertimo; atnaujinta ir tikrinta 0.24.0-rc.1 versijai.
+# Perkelta iš ankstesnio PhotoCraft lietuviško vertimo; atnaujinta ir tikrinta 0.24.5 versijai.
 
-@id	language.name	Lietuvių
 	Mask Options…	Kaukės parinktys…
 	Layer Mask Display Options…	Sluoksnio kaukės rodymo parinktys…
 	Channel Color	Kanalo spalva
@@ -23,12 +22,9 @@
 	Paper Width	Popieriaus plotis
 	Paper Height	Popieriaus aukštis
 	Columns	Stulpeliai
-	Rows	Eilutės
-	Number	Skaičius
 	Margin	Paraštė
 	Top:	Viršus:
 	Left:	Kairė:
-	Bottom:	Apačia:
 	Right:	Dešinė:
 	Target:	Paskirtis:
 	Selected Artboards	Pasirinktos darbo sritys
@@ -39,7 +35,6 @@
 	5 Columns, 3 Rows	5 stulpeliai, 3 eilutės
 	8 Columns	8 stulpeliai
 	12 Columns	12 stulpelių
-	File	Failas
 	Edit	Redagavimas
 	Image	Vaizdas
 	Layer	Sluoksnis
@@ -52,28 +47,20 @@
 	Bottom Left	Apačioje kairėje
 	Bottom Right	Apačioje dešinėje
 	Filter	Filtrai
-	View	Rodinys
 	Window	Langas
-	Help	Žinynas
 	(coming soon)	(netrukus)
 	New…	Naujas…
 	New from Clipboard	Naujas iš iškarpinės
-	Open…	Atverti…
 	Open As…	Atverti kaip…
 	Open EXR Parts…	Atverti EXR dalis…
 	Add beauty precomp from the AOVs	Pridėti „beauty“ išankstinę kompoziciją iš AOV
-	Both	Abu
-	Left	Kairė
-	Right	Dešinė
 	Open Recent	Neseniai atverti
 	Clear Recent Files	Išvalyti neseniai naudotų failų sąrašą
 	Clear Recent File List	Išvalyti neseniai naudotų failų sąrašą
 	Remove from Recent	Pašalinti iš neseniai naudotų
 	Remove {name} from Recent	Pašalinti „{name}“ iš neseniai naudotų
-	Close	Užverti
 	Minimize	Sumažinti langą
 	Maximize	Išdidinti langą
-	Restore	Atkurti
 	Close All	Užverti visus
 	Close Others	Užverti kitus
 	Save	Išsaugoti
@@ -82,7 +69,6 @@
 	{name} can't keep everything in this document	{name} negali išsaugoti viso šio dokumento turinio
 	Choose a format that keeps it, such as Photoshop (PSD), or save a copy.	Pasirinkite visą turinį išsaugantį formatą, pvz., „Photoshop“ (PSD), arba išsaugokite kopiją.
 	Revert	Grąžinti pradinę būseną
-	Export	Eksportuoti
 	Quick Export as PNG	Greitai eksportuoti kaip PNG
 	Export As…	Eksportuoti kaip…
 	Export Preferences…	Eksportuoti parenkant nuostatas…
@@ -110,14 +96,11 @@
 	Lens Correction…	Objektyvo korekcija…
 	Merge to HDR Pro…	Sujungti į HDR Pro…
 	Photomerge…	Nuotraukų sujungimas…
-	Scripts	Scenarijai
 	Image Processor…	Vaizdų apdorojimo įrankis…
 	Delete All Empty Layers	Ištrinti visus tuščius sluoksnius
 	Flatten All Layer Effects	Sujungti visų sluoksnių efektus
 	Flatten All Masks	Sujungti visas kaukes
 	Script Events Manager…	Scenarijų įvykių tvarkytuvė…
-	Import	Importuoti
-	Browse…	Naršyti…
 	Source Files	Šaltinio failai
 	Use:	Naudojimas:
 	Files	Failai
@@ -125,19 +108,14 @@
 	Sort By Name	Rūšiuoti pagal pavadinimą
 	Attempt to Automatically Align Source Images	Bandyti automatiškai sulygiuoti šaltinio vaizdus
 	Create Smart Object after Loading Layers	Įkėlus sluoksnius sukurti išmanųjį objektą
-	Reveal in Finder	Rodyti „Finder“
 	Show in Explorer	Rodyti „Explorer“
 	Show in Folder	Rodyti aplanke
 	File Info…	Failo informacija…
-	Print…	Spausdinti…
 	Print One Copy	Spausdinti vieną kopiją
 	Exit	Išeiti
-	Undo	Anuliuoti
 	Redo	Perdaryti
 	Toggle Last State	Įjungti / išjungti paskutinį keitimą
 	Fade…	Susilpninti…
-	Cut	Iškirpti
-	Copy	Kopijuoti
 	Copy Merged	Kopijuoti sujungtus
 	Paste	Įklijuoti
 	Paste Special	Specialusis įklijavimas
@@ -145,7 +123,6 @@
 	Paste Into	Įklijuoti į
 	Paste Outside	Įklijuoti išorėje
 	Paste Lorem Ipsum	Įterpti „Lorem Ipsum“ tekstą
-	Clear	Išvalyti
 	Search…	Ieškoti…
 	Check Spelling…	Tikrinti rašybą…
 	Find and Replace Text…	Rasti ir pakeisti tekstą…
@@ -164,15 +141,12 @@
 	Again	Pakartoti
 	Transform Again on a Copy	Pakartoti transformaciją kopijoje
 	Scale	Mastelis
-	Rotate	Pasukti
 	Set horizontal skew	Nustatyti horizontalųjį pakreipimą
 	Set vertical skew	Nustatyti vertikalųjį pakreipimą
 	Skew	Pakreipimas
 	Distort	Iškreipti
 	Perspective	Perspektyva
 	Warp	Deformuoti
-	Flip Horizontal	Apversti horizontaliai
-	Flip Vertical	Apversti vertikaliai
 	Rotate 180°	Pasukti 180°
 	Rotate 90° Clockwise	Pasukti 90° pagal laikrodžio rodyklę
 	Rotate 90° Counter Clockwise	Pasukti 90° prieš laikrodžio rodyklę
@@ -186,10 +160,8 @@
 	Define Pattern…	Sukurti raštą…
 	Define Custom Shape…	Sukurti pasirinktinę figūrą…
 	Purge	Išvalyti talpyklą
-	Clipboard	Iškarpinė
 	Histories	Istorijos
 	Video Cache	Vaizdo įrašo podėlis
-	All	Visi
 	Presets	Išankstinės nuostatos
 	Preset Manager…	Išankstinių nuostatų tvarkytuvė…
 	Migrate Presets	Perkelti išankstines nuostatas
@@ -200,14 +172,12 @@
 	Keyboard Shortcuts…	Spartieji klavišai…
 	Menus…	Meniu…
 	Toolbar…	Įrankių juosta…
-	Preferences	Nuostatos
 	General…	Bendrosios nuostatos…
 	Interface…	Sąsaja…
 	Workspace…	Darbo sritis…
 	Tools…	Įrankiai…
 	History Log…	Žurnalas…
 	File Handling…	Failų tvarkymas…
-	Export…	Eksportuoti…
 	Performance…	Našumas…
 	Scratch Disks…	Laikinieji diskai…
 	Cursors…	Žymekliai…
@@ -257,7 +227,6 @@
 	Photo Filter…	Nuotraukos filtras…
 	Channel Mixer…	Kanalų maišytuvas…
 	Color Lookup…	Spalvų paieškos lentelė…
-	Invert	Invertuoti
 	Posterize…	Posterizacija…
 	Threshold…	Slenkstis…
 	Gradient Map…	Gradiento žemėlapis…
@@ -279,7 +248,6 @@
 	Crop	Apkirpti
 	Trim…	Apkarpyti…
 	Reveal All	Rodyti viską
-	Duplicate…	Dubliuoti…
 	Apply Image…	Taikyti vaizdą…
 	Calculations…	Skaičiavimai…
 	Variables	Kintamieji
@@ -447,7 +415,6 @@
 	Exclude Overlapping Shapes	Pašalinti persidengiančias figūras
 	Merge Shape Components	Sujungti figūros komponentus
 	Path operations	Kontūro operacijos
-	Align	Lygiuoti
 	Align Edges	Lygiuoti pagal pikselių kraštus
 	Top Edges	Viršutiniai kraštai
 	Vertical Centers	Vertikalieji centrai
@@ -455,9 +422,6 @@
 	Left Edges	Kairieji kraštai
 	Horizontal Centers	Horizontalieji centrai
 	Right Edges	Dešinieji kraštai
-	Distribute	Paskirstyti
-	Vertically	Vertikaliai
-	Horizontally	Horizontaliai
 	Layer Edges	Sluoksnio kraštai
 	Isolate Layers	Atskirti sluoksnius
 	Layer Content Options…	Sluoksnio turinio parinktys…
@@ -465,13 +429,11 @@
 	Deselect Layers	Panaikinti sluoksnių žymėjimą
 	Find Layers	Rasti sluoksnius
 	Layer Comps	Sluoksnių kompozicijos
-	Layers	Sluoksniai
 	All Layers	Visi sluoksniai
 	Hidden Layers	Paslėpti sluoksniai
 	Mask All Objects	Maskuoti visus objektus
 	Subject	Objektas
 	Sky	Dangus
-	Panels	Skydeliai
 	Character Panel	Simbolių skydelis
 	Paragraph Panel	Pastraipos skydelis
 	Character Styles Panel	Simbolių stilių skydelis
@@ -511,7 +473,6 @@
 	Replace All Missing Fonts	Pakeisti visus trūkstamus šriftus
 	Resolve Missing Fonts…	Išspręsti trūkstamų šriftų problemą…
 	Font Preview Size	Šrifto peržiūros dydis
-	None	Nėra
 	Small	Mažas
 	Medium	Vidutinis
 	Large	Didelis
@@ -530,7 +491,6 @@
 	Smart Radius	Išmanusis spindulys
 	Shift Edge	Pastumti kraštą
 	Decontaminate	Pašalinti spalvų priemaišas
-	Output	Išvestis
 	Refine Edge	Patikslinti kraštą
 	Modify	Keisti
 	Border…	Kraštinė…
@@ -667,7 +627,6 @@
 	Pixel Aspect Ratio	Kraštinių santykis
 	Pixel Aspect Ratio Correction	Kraštinių santykio korekcija
 	Custom Pixel Aspect Ratio…	Pasirinktinis kraštinių santykis…
-	Square	Kvadratas
 	D1/DV NTSC (0.91)	D1/DV NTSC (0.91)
 	D1/DV NTSC Widescreen (1.21)	D1/DV NTSC plačiaekranis (1.21)
 	D1/DV PAL (1.09)	D1/DV PAL (1.09)
@@ -681,7 +640,6 @@
 	Full Screen Mode With Menu Bar	Viso ekrano režimas su meniu juosta
 	Full Screen Mode	Viso ekrano režimas
 	Cycle Screen Mode	Perjungti ekrano režimą
-	Show	Rodyti
 	Extras	Papildomi elementai
 	Selection Edges	Žymėjimo kraštai
 	Target Path	Paskirties kontūras
@@ -743,7 +701,6 @@
 	Reset All Tools	Atkurti visų įrankių nustatymus
 	Reset all tools to their default settings?	Atkurti visų įrankių numatytuosius nustatymus?
 	Lock Workspace	Užrakinti darbo sritį
-	Theme	Tema
 	Pro Theme	Profesionali tema
 	Pro Medium Gray Theme	Profesionali vidutiniškai pilka tema
 	Pro Light Gray Theme	Profesionali šviesiai pilka tema
@@ -767,14 +724,12 @@
 	Next Theme	Kita tema
 	Sync with System	Sinchronizuoti su sistema
 	Next Mode	Kitas išvaizdos režimas
-	Actions	Veiksmai
 	Brush Settings	Teptuko nustatymai
 	Brushes	Teptukai
 	Channels	Kanalai
 	Character	Simbolis
 	Character Styles	Simbolių stiliai
 	Clone Source	Klonavimo šaltinis
-	Color	Spalva
 	Glyphs	Glifai
 	Gradients	Gradientai
 	Histogram	Histograma
@@ -783,7 +738,6 @@
 	Measurement Log	Matavimų žurnalas
 	Modifier Keys	Modifikavimo klavišai
 	Navigator	Navigatorius
-	Options	Parinktys
 	Paragraph	Pastraipa
 	Paragraph Styles	Pastraipų stiliai
 	Paths	Kontūrai
@@ -794,7 +748,6 @@
 	Swatches	Spalvų pavyzdžiai
 	Timeline	Laiko juosta
 	Tool Presets	Įrankių išankstinės nuostatos
-	Tools	Įrankiai
 	About PhotoCraft	Apie „PhotoCraft“
 	PhotoCraft Website	„PhotoCraft“ svetainė
 	PhotoCraft on GitHub	„PhotoCraft“ „GitHub“
@@ -802,7 +755,6 @@
 	Join the ArtCraft Discord…	Prisijungti prie „ArtCraft“ „Discord“…
 	Report an Issue…	Pranešti apie problemą…
 	WIA Support…	WIA palaikymas…
-	Apply	Taikyti
 	HSB/HSL	HSB / HSL
 	Invert…	Invertuoti…
 	Load Files into Stack…	Įkelti failus į krūvą…
@@ -818,7 +770,6 @@
 	Refine Strokes	Patikslinti potėpius
 	Edits	Redagavimai
 @plural	{n} item|{n} items	{n} elementas|{n} elementai|{n} elementų
-	Auto	Automatiškai
 	(print to the printer)	(spausdinti spausdintuvu)
 	+ Add variable	+ Pridėti kintamąjį
 	Add Variable	Pridėti kintamąjį
@@ -829,7 +780,6 @@
 	Action	Veiksmas
 	Adaptive	Adaptyvus
 	Adaptive Wide Angle isn't open	„Adaptive Wide Angle“ filtras neatvertas
-	Add	Pridėti
 	Add Layer Mask	Pridėti sluoksnio kaukę
 	Add Stop	Pridėti stabdiklį
 	Add a layer style	Pridėti sluoksnio stilių
@@ -861,12 +811,10 @@
 	Always use pressure for size	Dydžiui visada naudoti spaudimą
 	Amount	Kiekis
 	Anchor:	Atraminis taškas:
-	Angle	Kampas
 	Angle Gradient	Kampinis gradientas
 	Angle Jitter	Kampo kitimas
 	Answer the unsaved-changes prompt first	Pirmiausia atsakykite į neišsaugotų pakeitimų užklausą
 	Anti-alias	Glotninti kraštus
-	Appearance	Išvaizda
 	Appearance (Layer Style)	Išvaizda (sluoksnio stilius)
 	Apply Layer Mask	Pritaikyti sluoksnio kaukę
 	Add Mask to Selection	Pridėti kaukę prie pažymėtos srities
@@ -884,7 +832,6 @@
 	Automatically level near-horizontal line segments	Automatiškai ištiesinti beveik horizontalius linijų segmentus
 	Automatically straighten and level	Automatiškai ištiesinti ir išlyginti
 	Automatically straighten near-vertical line segments	Automatiškai ištiesinti beveik vertikalius linijų segmentus
-	Background	Fonas
 	Background Color	Fono spalva
 	Background Contents	Fono turinys
 	Custom background color	Pasirinktinė fono spalva
@@ -907,17 +854,14 @@
 	Bicubic Smoother (enlargement)	Glotnesnė bikubinė interpoliacija (didinant)
 	Bicubic Sharper (reduction)	Ryškesnė bikubinė interpoliacija (mažinant)
 	Bilinear	Dvilinijinė interpoliacija
-	Black	Juoda
 	Black & White	Nespalvotas
 	Black Point Compensation	Juodojo taško kompensavimas
 	Black, White	Juoda, balta
 	Blacks	Juodi tonai
 	Blending	Maišymas
 	Blending Options	Maišymo parinktys
-	Blue	Mėlyna
 	Blue, Red, Yellow	Mėlyna, raudona, geltona
 	Both Axes	Abi ašys
-	Bottom	Apačia
 	Brightness	Šviesumas
 	Brightness Jitter	Šviesumo sklaida
 	Brightness/Contrast	Šviesumas / kontrastas
@@ -927,7 +871,6 @@
 	Brush Tool Options	Teptuko įrankio parinktys
 	Cache Level:	Podėlio lygis:
 	Camera Raw isn't open	Camera Raw neatidarytas
-	Cancel	Atšaukti
 	Reset	Atkurti
 	Cancel (Esc)	Atšaukti (Esc)
 	Manage submitted jobs in the system print queue	Tvarkyti pateiktas užduotis sistemos spausdinimo eilėje
@@ -952,7 +895,6 @@
 	Check All Layers	Tikrinti visus sluoksnius
 	Check Spelling	Tikrinti rašybą
 	Clarity	Aiškumas
-	Clear All	Išvalyti viską
 	Clear Override	Panaikinti nepaisymą
 	Clear Samples	Išvalyti mėginius
 	Click sets foreground · right-click sets background	Spustelėkite, kad nustatytumėte priekinio plano spalvą; spustelėkite dešiniuoju pelės mygtuku – fono spalvą
@@ -980,7 +922,6 @@
 	Color Mode	Spalvų režimas
 	Color Priority	Spalvų prioritetas
 	Color Range preview	Spalvų diapazono peržiūra
-	Color:	Spalva:
 	Colorize	Spalvinti
 	Colors	Spalvos
 	Commit Perspective Warp ({key})	Patvirtinti perspektyvos deformavimą ({key})
@@ -1037,14 +978,12 @@
 	Current Tool Only	Tik dabartinis įrankis
 	Curve	Kreivė
 	Curves	Kreivės
-	Custom	Pasirinktinis
 	Custom Shapes	Pasirinktinės figūros
 	Cyan	Žydra
 	Cyan  ·  Red	Žydra · raudona
 	Darken	Tamsinti
 	Darks	Tamsūs tonai
 	Data Sets	Duomenų rinkiniai
-	Default	Numatytasis
 	Default colours (D)	Numatytosios spalvos (D)
 	Default printer	Numatytasis spausdintuvas
 	Default restored.	Numatytieji nustatymai atkurti.
@@ -1081,7 +1020,6 @@
 	Density:	Tankis:
 	Depth	Gylis
 	Depth Jitter	Gylio sklaida
-	Description	Aprašas
 	Deselect All	Panaikinti visą žymėjimą
 	Detail	Detalumas
 	Diamond Gradient	Rombo formos gradientas
@@ -1090,14 +1028,11 @@
 	Discard the embedded profile (don't color manage)	Pašalinti įterptą profilį (nevaldyti spalvų)
 	Discontiguous	Negretimas
 	Discord	Discord
-	Dismiss	Atmesti
 	Display P3	Display P3
 	Display Text	Rodyti tekstą
 	Dither	Drebinimas
 	Divide…	Padalyti…
-	Document	Dokumentas
 	Don't Save	Neišsaugoti
-	Done	Atlikta
 	Dots	Taškai
 	Drag a rectangle around the object	Apibrėžkite objektą vilkdami stačiakampį
 	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	Vilkite vaizdu, kad pridėtumėte apribojimą; laikykite „Shift“, kad apribotumėte horizontaliai arba vertikaliai; spustelėkite apribojimą dešiniuoju pelės mygtuku, kad jį pakeistumėte arba pašalintumėte.
@@ -1147,7 +1082,6 @@
 	Filter:	Filtras:
 	Finger Painting	Piešimas pirštu
 	Fisheye	Žuvies akis
-	Fit	Pritaikyti
 	Fit Screen	Talpinti ekrane
 	Fill Screen	Užpildyti ekraną
 	Fit in View	Talpinti rodinyje
@@ -1162,13 +1096,9 @@
 	Flow	Dažų srautas
 	Flow Jitter	Srauto kitimas
 	Focal Length	Židinio nuotolis
-	Font	Šriftas
-	Font Size:	Šrifto dydis:
-	Font size	Šrifto dydis
 	Foreground	Priekinis planas
 	Foreground to Background	Iš priekinio plano į foną
 	Foreground/Background Jitter	Priekinio plano ir fono spalvų sklaida
-	Format	Formatas
 	Frame from Layers…	Kadras iš sluoksnių…
 	Free	Laisvas
 	Full Spherical	Visiškai sferinis
@@ -1180,20 +1110,15 @@
 	Glow Color	Švytėjimo spalva
 	Gradient Map	Gradiento žemėlapis
 	Grain	Grūdėtumas
-	Gray	Pilka
 	Gray Gamma 2.2	Pilkos spalvos gama 2,2
-	Green	Žalia
 	Group	Grupė
 	Hardness	Kietumas
 	Heart	Širdis
-	Height	Aukštis
-	Height:	Aukštis:
 	Hide Auto Slices	Slėpti automatinius pjūvius
 	Hide Properties	Slėpti ypatybes
 	Highlight Compression	Šviesių sričių suspaudimas
 	Highlight Priority	Šviesių sričių prioritetas
 	Highlights	Šviesios sritys
-	Home	Pradžia
 	Horizontal scale	Horizontalus mastelis
 	Hue	Atspalvis
 	Hue Jitter	Atspalvio sklaida
@@ -1222,7 +1147,6 @@
 	Intersect with selection  ({key})	Sankirta su žymėjimu ({key})
 	Invert All	Invertuoti viską
 	Invert has no settings.	Invertavimo nustatymų nėra.
-	Italic	Kursyvas
 	Join us on Discord	Prisijunkite prie mūsų „Discord“
 	Justify all	Išlyginti visas eilutes
 	Justify last centered	Išlyginti, paskutinę eilutę centruoti
@@ -1235,7 +1159,6 @@
 	Label Size	Etikečių dydis
 	Labels	Etiketės
 	Lanczos (sharp)	Lanczos (ryškus)
-	Landscape	Gulsčias
 	Last Document State	Paskutinė dokumento būsena
 	Layout	Išdėstymas
 	Leading	Eilučių žingsnis
@@ -1281,9 +1204,7 @@
 	Median:	Mediana:
 	Menus	Meniu
 	Mesh Size	Tinklelio dydis
-	Metadata	Metaduomenys
 	Metrics	Metrikos
-	Midpoint	Vidurio taškas
 	Midtones	Vidutiniai tonai
 	Midtones from:	Vidutiniai tonai nuo:
 	Midtones to:	Vidutiniai tonai iki:
@@ -1296,8 +1217,6 @@
 	Move effect layer down	Perkelti efektų sluoksnį žemyn
 	Move effect layer up	Perkelti efektų sluoksnį aukštyn
 	Move to	Perkelti į
-	Name	Pavadinimas
-	Name:	Pavadinimas:
 	Nearest Neighbor	Artimiausias kaimynas
 	Nearest Neighbor (hard edges)	Artimiausias kaimynas (aštrūs kraštai)
 	New Size	Naujas dydis
@@ -1320,12 +1239,9 @@
 	Noise Reduction	Triukšmo slopinimas
 	Normal	Įprastas
 	Not in Dictionary:	Žodyne nėra:
-	OK	Gerai
 	Offset	Poslinkis
 	Only Web Colors	Tik žiniatinklio spalvos
-	Opacity	Nepermatomumas
 	Opacity Jitter	Nepermatomumo kitimas
-	Opacity:	Nepermatomumas:
 	Open a document to define variables.	Norėdami apibrėžti kintamuosius, atverkite dokumentą.
 	Open a document to select a colour range.	Atverkite dokumentą, kad galėtumėte pasirinkti spalvų diapazoną.
 	Open a document to use the timeline.	Norėdami naudoti laiko juostą, atverkite dokumentą.
@@ -1371,8 +1287,6 @@
 	Pixels:	Pikseliai:
 	Play	Leisti
 	Play selection	Atkurti pažymėtą seką
-	Portrait	Stačias
-	Position	Padėtis
 	Position and Size	Padėtis ir dydis
 	Posterize	Posterizacija
 	Preserve Details	Išsaugoti detales
@@ -1386,10 +1300,8 @@
 	Pressure for Opacity	Spaudimas nepermatomumui valdyti
 	Pressure for Size	Spaudimas dydžiui valdyti
 	Prevent auto-nesting in and out of Artboards and Frames	Neleisti automatiškai įdėti į darbo sritis ir kadrus arba iš jų išimti
-	Preview	Peržiūra
 	Previous frame	Ankstesnis kadras
 	Previous note	Ankstesnė pastaba
-	Print	Spausdinti
 	Printer	Spausdintuvas
 	Printer Manages Colors	Spausdintuvas valdo spalvas
 	Printer Setup	Spausdintuvo sąranka
@@ -1403,7 +1315,6 @@
 	Pulled String Mode	Virvelės tempimo režimas
 	Puppet Warp is not active	Deformavimo valdymo taškais režimas neaktyvus
 	Purity	Grynumas
-	Quality	Kokybė
 	Quick Actions	Greitieji veiksmai
 	Quick Export As PNG	Greitai eksportuoti kaip PNG
 	Radial Gradient	Spindulinis gradientas
@@ -1414,7 +1325,6 @@
 	Recently Used	Neseniai naudoti
 	Reconstruct	Atkurti
 	Record ● a sequence of edits, then play ▶ it on any document.	Įrašykite ● redagavimo veiksmų seką, tada paleiskite ▶ ją bet kuriame dokumente.
-	Red	Raudona
 	Redefine style by current selection	Iš naujo apibrėžti stilių pagal dabartinį žymėjimą
 	Refine	Patikslinti
 	Reflected Gradient	Atspindėtas gradientas
@@ -1422,14 +1332,12 @@
 	Regular	Įprastas
 	Relative	Santykinis
 	Relative Colorimetric	Santykinis kolorimetrinis
-	Remove	Pašalinti
 	Remove All Pins	Pašalinti visus valdymo taškus
 	Remove Background	Pašalinti foną
 	Remove Planes	Pašalinti plokštumas
 	Remove Tool	Pašalinimo įrankis
 	Remove stop	Pašalinti stabdiklį
 	Remove variable	Pašalinti kintamąjį
-	Rename	Pervadinti
 	Rename Group…	Pervadinti grupę…
 	Rename Layer…	Pervadinti sluoksnį…
 	Rename Tool Preset…	Pervadinti įrankio išankstinę nuostatą…
@@ -1450,15 +1358,11 @@
 	Reset Section	Atkurti skyriaus nustatymus
 	Reset Transform	Atkurti transformaciją
 	Reset to defaults	Atkurti numatytuosius nustatymus
-	Resolution	Raiška
-	Resolution:	Raiška:
 	Restore All	Atkurti viską
 	Restore Defaults	Atkurti numatytuosius nustatymus
 	Restrictive (Web)	Ribotas (žiniatinkliui)
 	Right align text	Lygiuoti tekstą dešinėje
 	Rigid	Standus
-	Rotate:	Pasukimas:
-	Rotation	Pasukimas
 	Roughness	Šiurkštumas
 	Roundness	Apvalumas
 	Roundness Jitter	Apvalumo kitimas
@@ -1478,11 +1382,9 @@
 	Scale to Fit Media	Pritaikyti mastelį prie laikmenos
 	Scatter	Išbarstymo kiekis
 	Scratch disks	Laikinieji diskai
-	Search	Ieškoti
 	Search commands	Ieškoti komandų
 	Search commands, tools and panels…	Ieškoti komandų, įrankių ir skydelių…
 	Search fonts	Ieškoti šriftų
-	Select All	Pažymėti viską
 	Select Subject	Pažymėti objektą
 	Select a type layer or click into text to insert glyphs	Norėdami įterpti glifus, pasirinkite teksto sluoksnį arba spustelėkite tekstą
 	Select text to apply a character style	Pažymėkite tekstą, kad pritaikytumėte simbolių stilių
@@ -1513,10 +1415,8 @@
 	Show Overlay	Rodyti perdangą
 	Show Transform Controls	Rodyti transformavimo valdiklius
 	Show or hide the Notes panel	Rodyti arba slėpti pastabų skydelį
-	Show:	Rodyti:
 	Sides	Kraštinės
 	Sides:	Kraštinės:
-	Size	Dydis
 	Size Jitter	Dydžio kitimas
 	Size:	Dydis:
 	Slice Options…	Pjūvio parinktys…
@@ -1538,9 +1438,7 @@
 	Stroke	Kontūras
 	Stroke Catch-up	Brūkšnio atsekimas
 	Stroke:	Brūkšnys:
-	Location	Vieta
 	Location:	Vieta:
-	Style	Stilius
 	Style Options	Stiliaus parinktys
 	Style Options…	Stiliaus parinktys…
 	Style: Normal	Stilius: įprastas
@@ -1568,7 +1466,6 @@
 	Tolerance:	Paklaida:
 	Tone:	Tonas:
 	Toolbar	Įrankių juosta
-	Top	Viršus
 	Total:	Iš viso:
 	Tracking	Raidžių intervalas
 	Tracking (1/1000 em)	Tarpai tarp raidžių (1/1000 em)
@@ -1599,15 +1496,9 @@
 	White	Balta
 	White Balance: As Shot	Baltos spalvos balansas: kaip nufotografuota
 	Whites	Balti tonai
-	Width	Plotis
 	Slant	Pasvirimas
-	Width:	Plotis:
 	Work Path	Darbinis kontūras
-	Yellow	Geltona
 	Yellow  ·  Blue	Geltona · mėlyna
-	Zoom	Mastelis
-	Zoom in	Priartinti
-	Zoom out	Nutolinti
 	command or shortcut	komanda arba spartusis klavišas
 	current	Dabartinis
 	image file path	vaizdo failo kelias
@@ -1624,8 +1515,6 @@
 	Save Preset…	Išsaugoti išankstinę nuostatą…
 	Preset Name	Išankstinės nuostatos pavadinimas
 	No saved presets yet.	Išankstinių nuostatų dar nėra.
-	Error	Klaida
-	Command	Komanda
 	Adjustment layers have nothing to transform	Koregavimo sluoksniuose nėra ko transformuoti
 	Altitude	Aukštis
 	Android 1080p	Android 1080p
@@ -1638,7 +1527,6 @@
 	Blend Mode	Maišymo režimas
 	Blues	Mėlyni atspalviai
 	Blur Tool	Suliejimo įrankis
-	Bold	Pusjuodis
 	Brush	Teptukas
 	Block	Blokas
 	Brush Pose	Teptuko padėtis
@@ -1670,10 +1558,8 @@
 	Cyans	Žalsvai mėlyni atspalviai
 	Default PhotoCraft Size	Numatytasis „PhotoCraft“ dydis
 	Delete Workspace	Ištrinti darbo sritį
-	Diamond	Rombas
 	Dimensions:	Matmenys:
 	Direction	Kryptis
-	Distance	Atstumas
 	Document Dimensions	Dokumento matmenys
 	Document Profile	Dokumento profilis
 	Document Sizes	Dokumento dydžiai
@@ -1692,7 +1578,6 @@
 	Single Row Marquee Tool	Vienos eilutės žymėjimo įrankis
 	Single Column Marquee Tool	Vieno stulpelio žymėjimo įrankis
 	Emboss	Reljefas
-	Eraser	Trintukas
 	Eraser Tool	Trintukas
 	ExtraBold	Ypač paryškintas
 	ExtraLight	Ypač plonas
@@ -1700,8 +1585,6 @@
 	Fade	Išblukimas
 	Fill Opacity	Užpildo nepermatomumas
 	Film & Video	Kinas ir vaizdo įrašai
-	From	Nuo
-	General	Bendrieji
 	GitHub	GitHub
 	Gradient Overlay	Gradiento perdanga
 	Gradient Tool	Gradiento įrankis
@@ -1757,9 +1640,6 @@
 	New Workspace	Nauja darbo sritis
 	Note Tool	Pastabos
 	Object Selection Tool	Objekto žymėjimo įrankis
-	Off	Išjungta
-	Open	Atverti
-	Orange	Oranžinė
 	Original Ratio	Pradinis proporcijų santykis
 	Out Of Gamut	Už spalvų aprėpties ribų
 	Outer Bevel	Išorinis nuožulnus kraštas
@@ -1778,7 +1658,6 @@
 	Pen Tilt	Rašiklio pakreipimas
 	Pen Tool	Rašiklis
 	Convert Point Tool	Taško konvertavimo įrankis
-	Photo	Nuotrauka
 	PhotoCraft website	„PhotoCraft“ svetainė
 	Picas	Pikos
 	Pillow Emboss	Pagalvinis reljefas
@@ -1791,13 +1670,11 @@
 	Portrait, 5 x 7	Portretas, 5 × 7
 	PostScript (72 points/inch)	PostScript (72 taškai colyje)
 	Postcard	Atvirukas
-	Poster	Plakatas
 	Pro (Dark)	Pro (tamsus)
 	Pro (Light)	Profesionali (šviesi)
 	Pro (Light Gray)	Profesionali (šviesiai pilka)
 	Pro (Medium Gray)	Pro (vidutiniškai pilkas)
 	Protect Texture	Apsaugoti tekstūrą
-	Purple	Violetinė
 	Quick Mask	Greitoji kaukė
 	Quick Selection Tool	Greitojo žymėjimo įrankis
 	Radial	Radialinis
@@ -1828,7 +1705,6 @@
 	Smudge Tool	Ištepimo įrankis
 	Soft	Minkštas
 	Soften	Sušvelninti
-	Source	Šaltinis
 	Source: set	Šaltinis: nustatytas
 	Sponge Tool	Kempinė
 	Spot Healing Brush Tool	Taškinio atkūrimo teptukas
@@ -1882,7 +1758,6 @@
 	Adobe rgb	Adobe RGB
 	Allow agent control	Leisti valdymą agentui
 	Allow scripts to connect	Leisti scenarijams prisijungti
-	Always	Visada
 	Always create smart objects when placing	Įdedant visada kurti išmaniuosius objektus
 	Animated zoom	Animuotas mastelio keitimas
 	Apply auto tone	Taikyti automatinį tonų koregavimą
@@ -1917,8 +1792,6 @@
 	Cursors	Žymekliai
 	Custom dark	Pasirinktinė tamsi tema
 	Custom light	Pasirinktinė šviesi tema
-	Dark	Tamsi
-	Dark gray	Tamsiai pilka
 	Dashed lines	Brūkšninės linijos
 	Destination	Paskirties vieta
 	Detailed	Išsamus
@@ -1965,11 +1838,8 @@
 	Interface	Sąsaja
 	Jpeg quality	JPEG kokybė
 	Jpg	JPG
-	Language	Kalba
 	Large tabs	Dideli skirtukai
 	Legacy compositing	Senasis komponavimo būdas
-	Light gray	Šviesiai pilka
-	Line	Linija
 	Lines	Linijos
 	Lossless	Be nuostolių
 	Lowercase extension	Plėtinys mažosiomis raidėmis
@@ -1980,7 +1850,6 @@
 	Missing glyph protection	Trūkstamų glifų apsauga
 	Modern	Modernus
 	Nearest neighbor	Artimiausias kaimynas
-	Never	Niekada
 	Normal tip	Įprastas galiukas
 	Open as smart object	Atverti kaip išmanųjį objektą
 	Open in camera raw	Atverti „Camera Raw“
@@ -2033,7 +1902,6 @@
 	Smart quotes	Tipografinės kabutės
 	Snap vector tools and transforms to pixel grid	Pririšti vektorinius įrankius ir transformacijas prie pikselių tinklelio
 	Srgb	sRGB
-	Standard	Standartinis
 	Studio	Studija
 	Studio light	Šviesi studijos tema
 	Adwaita	Adwaita
@@ -2081,7 +1949,6 @@
 	Angle:	Kampas:
 	Blend If	Maišyti, jei
 	Close Tab Group	Užverti skirtukų grupę
-	Collapse	Suskleisti
 	Collapse All Groups	Suskleisti visas grupes
 	Collapse Panel Group	Suskleisti skydelių grupę
 	Collapse group  ({key}-click: all groups)	Suskleisti grupę ({key}+spustelėjimas – visas grupes)
@@ -2090,7 +1957,6 @@
 	Update the current brush with these settings	Atnaujinti dabartinį teptuką pagal šiuos nustatymus
 	Delete brush	Ištrinti teptuką
 	Drag the arrow to set the angle, the dots to set the roundness	Vilkite rodyklę kampui nustatyti, o taškus – apvalumui nustatyti
-	Expand	Išskleisti
 	Expand Panel Group	Išskleisti skydelių grupę
 	Expand group  ({key}-click: all groups)	Išskleisti grupę ({key}+spustelėjimas – visas grupes)
 	Fade steps	Išnykimo žingsniai
@@ -2106,7 +1972,6 @@
 	Search Brushes	Ieškoti teptukų
 	Show the layer's effects  ({key}-click: all layers)	Rodyti sluoksnio efektus ({key}+spustelėjimas – visuose sluoksniuose)
 	Brush picker	Teptuko parinkiklis
-	Erase	Trinti
 	Right click with painting tools	Dešiniuoju pelės klavišu spustelėti naudojant piešimo įrankius
 	System Info…	Sistemos informacija…
 	System Info	Sistemos informacija
@@ -2250,10 +2115,8 @@
 	Photocopy	Fotokopija
 	Plaster	Gipsas
 	Reticulation	Retikuliacija
-	Stamp	Antspaudas
 	Torn Edges	Nelygūs kraštai
 	Water Paper	Vandens popierius
-	Move	Perkelti
 	Pencil	Pieštukas
 	Clone Stamp	Klonavimo antspaudas
 	Dodge	Šviesinimas
@@ -2265,7 +2128,6 @@
 	Layer Comp	Sluoksnio kompozicija
 	Alpha	Alfa
 	Make	Gamintojas
-	Model	Modelis
 	F	F
 	Artist	Autorius
 	Spot Color	Baltos spalvos balanso pipetė
@@ -2288,7 +2150,6 @@
 	Apply Layer Comp	Taikyti sluoksnio kompoziciją
 	Update Layer Comp	Atnaujinti sluoksnio kompoziciją
 	Method	Metodas
-	Author	Autorius
 	Software	Programinė įranga
 	Pencil Tool	Pieštukas
 	Pixel	Pikselis
@@ -2317,7 +2178,6 @@
 	Squeeze	Suspausti
 	Mask	Kaukė
 	Channel	Kanalas
-	Rectangle	Stačiakampis
 	New Channel	Naujas kanalas
 	Save Selection	Išsaugoti žymėjimą
 	Load Selection	Įkelti žymėjimą
@@ -2334,9 +2194,7 @@
 	GPU acceleration resumed.	GPU spartinimas vėl veikia.
 	Keep Using CPU	Toliau naudoti CPU
 	Retry GPU	Bandyti GPU dar kartą
-	Advanced	Išplėstiniai
 	GPU Backend	GPU posistemė
-	Details	Išsami informacija
 	Rendering mode	Atvaizdavimo režimas
 	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Laso užšaldymas: vilkite, kad užšaldytumėte sritį; vilkite laikydami Alt, kad ją atšildytumėte (L)
 	Shadow Clipping Warning (U)	Šešėlių nukirpimo įspėjimas (U)
@@ -2400,33 +2258,17 @@ cameraRaw	Amount	Kiekis
 	Magnetic Lasso Tool	Magnetinio laso įrankis
 	Frequency	Dažnis
 	Use tablet pressure to change pen width	Naudoti planšetės spaudimo jautrumą rašiklio pločiui keisti
-	About	Apie programą
-	Contributors	Bendraautoriai
-	Models	Modeliai
-	Sort	Rūšiuoti
-	Username	Naudotojo vardas
-	Display name	Rodomas vardas
 	Real name	Tikrasis vardas
-	Reverse the order	Apversti tvarką
 	Grab bag	Įvairūs
-	Table	Lentelė
 	Name (A–Z)	Pavadinimas (A–Z)
 	Merged PRs	Sujungtos PR užklausos
-	Commits	Pakeitimų įrašai
-	Lines added	Pridėtos eilutės
 	Lines deleted	Ištrintos eilutės
-	Line delta	Eilučių pokytis
-	Binary assets added	Pridėti dvejetainiai ištekliai
-	Binary assets removed	Pašalinti dvejetainiai ištekliai
 	First commit	Pirmasis pakeitimo įrašas
 	First	Pirmasis
 	Last commit	Paskutinis pakeitimas
-	Last	Paskutinis
 	Contributors: {contributors} · Commits: {commits}	Bendraautoriai: {contributors} · pakeitimų įrašai: {commits}
 	No contributor data was built into this copy.	Šioje programos kopijoje nėra bendraautorių duomenų.
 	No model credits were built into this copy.	Šioje programos kopijoje modelių kreditai neįtraukti.
-	Company	Įmonė
-	Version	Versija
 	% of all commits	% visų pakeitimų įrašų
 	Lines +/−	Eilučių +/−
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: PR užklausų: {prs}, pakeitimų įrašų: {commits}, eilučių +{added} / −{deleted} (Δ {delta}), dvejetainių išteklių +{binAdded} / −{binDeleted}, {first} – {last}
@@ -2656,8 +2498,6 @@ cameraData	Lens	Objektyvas
 	Move Panel	Perkelti skydelį
 	Group with	Grupuoti su
 	Panel menu	Skydelio meniu
-	Resize panel window	Keisti skydelio lango dydį
-	Resize panels	Keisti skydelių dydį
 	Use Classic Mode	Naudoti klasikinį režimą
 	Auto Center Preview	Automatiškai centruoti peržiūrą
 	Next Document	Kitas dokumentas
@@ -2730,7 +2570,6 @@ cameraData	Lens	Objektyvas
 	Dissolve is approximated: it blends without Photoshop's dither.	„Tirpimo“ režimas atkuriamas apytiksliai: spalvos suliejamos nenaudojant „Photoshop“ pustonių rastravimo.
 	Loading fonts…	Įkeliami šriftai…
 	Response curve	Atsako kreivė
-	Tool	Įrankis
 	Simulate Pressure	Imituoti spaudimą
 	Stroke Path…	Brėžti kontūrą…
 	Background Eraser	Fono trintukas
@@ -2806,8 +2645,6 @@ curves	Smooth	Glotnus
 	Light Red	Šviesiai raudona
 	Medium Blue	Vidutiniškai mėlyna
 	Light Gray	Šviesiai pilka
-	No	Ne
-	Yes	Taip
 @id	select.all	Pažymėti viską
 	Delete Smart Filters	Pašalinti išmaniuosius filtrus
 	Enable Smart Filters	Įjungti išmaniuosius filtrus
@@ -2862,7 +2699,6 @@ curves	Smooth	Glotnus
 	ISO	ISO
 	Focal Length35mm	Židinio nuotolis 35 mm
 	Aspect Ratio	Kraštinių santykis
-	Time	Laikas
 	Enter description…	Įveskite aprašą…
 	ColorSync	ColorSync
 	ProPhoto	ProPhoto
@@ -2998,14 +2834,11 @@ curves	Smooth	Glotnus
 	Interpolation	Interpoliavimas
 	Caption	Antraštė
 	Caption Credits	Antraštės autorystė
-	Keywords	Raktažodžiai
 	Copyright Info URL	Autorių teisių informacijos URL
 	Copyright Status	Autorių teisių būsena
 	Copyright Notice	Autorių teisių pranešimas
-	Document Title	Dokumento pavadinimas
 	Copyrighted	Saugoma autorių teisių
 	Public Domain	Viešasis domenas
-	Unknown	Nežinoma
 	Credit	Kreditas
 	Transmission Reference	Perdavimo nuoroda
 	Urgency	Skubumas
@@ -3047,10 +2880,8 @@ curves	Smooth	Glotnus
 	Create Multiple Picture Packages	Sukurti kelis nuotraukų rinkinius
 	Picture Package…	Nuotraukų rinkinys…
 	Web Photo Gallery…	Nuotraukų galerija žiniatinkliui…
-	Choose…	Pasirinkti…
 	Select Folder…	Pasirinkti aplanką…
 	"Override Action ""Save"" Commands"	Nepaisyti veiksmo „Save“ komandų
-	Compatibility	Suderinamumas
 	Mac OS	Mac OS
 	Unix	Unix
 	Include ICC Profile	Įtraukti ICC profilį
@@ -3111,7 +2942,6 @@ curves	Smooth	Glotnus
 	Rotate Auto	Automatinis pasukimas
 	Rotate Fixed	Fiksuotas pasukimas
 	Select Plane	Pasirinkti plokštumą
-	Measure	Matuoti
 	Heal	Taisyti
 	Heal Off	Taisymas išjungtas
 	Heal On	Taisymas įjungtas
@@ -3120,7 +2950,6 @@ curves	Smooth	Glotnus
 	Brush Size	Teptuko dydis
 	Heal Color	Taisyti spalvą
 	Result	Rezultatas
-	Duplicate	Dubliuoti
 	Fast	Greitas
 	Accurate	Tikslus
 	Add to	Pridėti prie
@@ -3181,7 +3010,6 @@ cameraRaw	Roughness	Šiurkštumas
 cameraRaw	Whites	Baltos sritys
 	Content-Aware Move Tool	Perkėlimo pagal turinį įrankis
 layerLabel	No Color	Be spalvos
-	Preferences…	Nuostatos…
 	Actual Pixels	Tikrieji pikseliai
 	Clipping Mask	Apkirpimo kaukė
 	Tool Options	Įrankio parinktys
@@ -3191,10 +3019,8 @@ layerLabel	No Color	Be spalvos
 	Preview Image	Peržiūros vaizdas
 	Save As	Įrašyti kaip
 	Remove All	Pašalinti viską
-	Unlock	Atrakinti
 	Enable	Įjungti
 	Disable	Išjungti
-	On	Įjungta
 	Clear Selection	Panaikinti pasirinkimą
 	Invert Selection	Invertuoti pažymėtą sritį
 	Select Inverse	Invertuoti žymėjimą
@@ -3214,12 +3040,9 @@ layerLabel	No Color	Be spalvos
 	Adjustment Layers	Koregavimo sluoksniai
 	Text Layer	Teksto sluoksnis
 	Documents	Dokumentai
-	File Name	Failo pavadinimas
 	File Format	Failo formatas
-	Compression	Glaudinimas
 	Artboards	Darbo sritys
 	Snap to Grid	Prikabinti prie tinklelio
-	Full Screen	Visas ekranas
 	Fullscreen	Visas ekranas
 	Workspaces	Darbo sritys
 	Show All	Rodyti viską
@@ -3257,12 +3080,9 @@ layerLabel	No Color	Be spalvos
 	Save Changes	Įrašyti pakeitimus
 	Rendering…	Atvaizduojama…
 	Importing…	Importuojama…
-	Ready	Parengta
 	Failed	Nepavyko
-	Warning	Įspėjimas
 	Information	Informacija
 	Retry	Bandyti dar kartą
-	Continue	Tęsti
 	Skip	Praleisti
 	Resume	Tęsti
 	Reset All	Atkurti viską
@@ -3272,26 +3092,20 @@ layerLabel	No Color	Be spalvos
 	Finish	Baigti
 	Back	Atgal
 	Next	Toliau
-	Previous	Ankstesnis
-	More	Daugiau
 	Less	Mažiau
 	Manual	Rankinis
 	Disabled	Išjungta
-	Locked	Užrakinta
 	Unlocked	Atrakinta
 	Delete…	Naikinti…
 	Create…	Kurti…
-	Edit…	Redaguoti…
 	Change…	Keisti…
 	Transformation	Transformavimas
 	Scaling	Mastelio keitimas
 	Canvas Size	Drobės dydis
-	Percentage	Procentai
 	Degrees	Laipsniai
 	Middle	Vidurys
 	Diameter	Skersmuo
 	Intensity	Intensyvumas
-	Sensitivity	Jautrumas
 	Softness	Minkštumas
 	Feather Radius	Kraštų minkštinimo spindulys
 	Library	Biblioteka
@@ -3318,20 +3132,15 @@ layerLabel	No Color	Be spalvos
 	Live Preview	Peržiūra realiuoju laiku
 	Before	Prieš
 	After	Po
-	Compare	Palyginti
 	File Size	Failo dydis
 	Filename	Failo pavadinimas
-	Folder	Aplankas
 	Open Folder	Atidaryti aplanką
 	Choose Folder	Pasirinkti aplanką
 	Browse	Naršyti
 	Find	Rasti
-	Replace	Pakeisti
-	Date	Data
 	Learn More	Sužinoti daugiau
 	Report a Bug	Pranešti apie klaidą
 	Updates	Naujinimai
-	Update	Atnaujinti
 	Restart Required	Reikia paleisti iš naujo
 	Restart	Paleisti iš naujo
 	Quit	Baigti darbą
@@ -3343,7 +3152,6 @@ layerLabel	No Color	Be spalvos
 	Export Image	Eksportuoti vaizdą
 	Import Image	Importuoti vaizdą
 	Export As	Eksportuoti kaip
-	Export to	Eksportuoti į
 	Export Options	Eksportavimo parinktys
 	Import Options	Importavimo parinktys
 	No Selection	Nieko nepažymėta
@@ -3410,7 +3218,6 @@ layerLabel	No Color	Be spalvos
 	Randomize Shapes	Atsitiktinai keisti formas
 	Frame	Rėmelis
 	Arrangement	Išdėstymas
-	Thickness	Storis
 	Vine Color	Vijoklio spalva
 	Flower Color	Gėlių spalva
 	Leaf Color	Lapų spalva
@@ -3428,8 +3235,6 @@ layerLabel	No Color	Be spalvos
 	Date and Time	Data ir laikas
 	Scale Units	Mastelio vienetai
 	Scale Factor	Mastelio koeficientas
-	Area	Plotas
-	Perimeter	Perimetras
 	Circularity	Apskritumas
 	Gray Value (Minimum)	Pilkos spalvos reikšmė (mažiausia)
 	Gray Value (Maximum)	Pilkos spalvos reikšmė (didžiausia)
@@ -3506,7 +3311,6 @@ layerLabel	No Color	Be spalvos
 	Row Order	Eilučių tvarka
 	Eliminate	Pašalinti
 	Create By	Sukurti pagal
-	List	Sąrašas
 	Pencil Width	Pieštuko plotis
 	Stroke Pressure	Potėpio stiprumas
 	Paper Brightness	Popieriaus šviesumas
@@ -3572,7 +3376,6 @@ layerLabel	No Color	Be spalvos
 	Brush Strokes	Teptuko potėpiai
 	Burlap	Džiutas
 	Candle Light	Žvakės šviesa
-	Circle	Apskritimas
 	Clumped	Sulipę
 	Coarse Dots	Stambūs taškai
 	Colored Pencil	Spalvotas pieštukas
@@ -3592,7 +3395,6 @@ layerLabel	No Color	Be spalvos
 	Deep Emerald	Sodri smaragdinė
 	Deep Red	Sodri raudona
 	Deep Yellow	Sodri geltona
-	Dot	Taškas
 	Double Line	Dviguba linija
 	Draft	Juodraštis
 	Dry Brush	Sausas teptukas
@@ -3641,7 +3443,6 @@ layerLabel	No Color	Be spalvos
 	Odd Fields	Nelyginiai laukai
 	One Flame Along Path	Viena liepsna išilgai kelio
 	Out From Center	Nuo centro į išorę
-	Oval	Ovalas
 	Overlay Edge	Krašto perdanga
 	Palette Knife	Paletės peilis
 	Parallel	Lygiagretus
@@ -3727,7 +3528,6 @@ layerLabel	No Color	Be spalvos
 	Squareness	Kvadratiškumas
 	Stagger	Pastumti pakaitomis
 	Stained Glass	Vitražas
-	Star	Žvaigždė
 	Stars	Žvaigždės
 	Stippled	Taškuotas
 	Stretch	Ištempti
@@ -3979,7 +3779,6 @@ layerLabel	No Color	Be spalvos
 	Color Indicates Selected Areas	Spalva žymi pažymėtas sritis
 	✓ Color Indicates Masked Areas	✓ Spalva žymi užmaskuotas sritis
 	✓ Color Indicates Selected Areas	✓ Spalva žymi pažymėtas sritis
-	Up	Aukštyn
 	To	Į
 	Shallow	Negilus
 	Deep	Gilus
@@ -4026,8 +3825,6 @@ layerLabel	No Color	Be spalvos
 	Couldn't open {name}: {error}	Nepavyko atidaryti {name}: {error}
 	Toggle the Brush Settings panel	Rodyti arba slėpti teptuko nustatymų skydelį
 	New Brush Preset	Nauja teptuko išankstinė nuostata
-	Grid view	Tinklelio rodinys
-	List view	Sąrašo rodinys
 	{verb} {mask} {layer}	{verb} {mask} {layer}
 	Unlink	Atsieti
 	Link	Susieti
@@ -4084,7 +3881,6 @@ layerLabel	No Color	Be spalvos
 @plural	Imported {n} gradient from {file}|Imported {n} gradients from {file}	Importuotas {n} perėjimas iš {file}|Importuoti {n} perėjimai iš {file}|Importuota {n} perėjimų iš {file}
 @plural	Imported {n} pattern from {file}|Imported {n} patterns from {file}	Importuotas {n} raštas iš {file}|Importuoti {n} raštai iš {file}|Importuota {n} raštų iš {file}
 	Data Set: {name}  ({index}/{total})	Duomenų rinkinys: {name} ({index}/{total})
-	(none)	(nėra)
 navigator	Zoom	Mastelis
 	Apply {option}: {state}	Taikyti {option}: {state}
 	on	įjungta
@@ -4138,7 +3934,6 @@ navigator	Zoom	Mastelis
 	Don't also tick Mirror Image in Print Settings…: the two flips cancel out.	Taip pat nežymėkite „Veidrodinis vaizdas“ skiltyje Spausdinimo nustatymai… – abu apvertimai vienas kitą panaikina.
 	Print Settings…	Spausdinimo nustatymai…
 	Remember to turn off the printer's own colour management in Print Settings…	Nepamirškite išjungti paties spausdintuvo spalvų valdymo skiltyje Spausdinimo nustatymai…
-	Sent to {printer}	Išsiųsta į {printer}
 	set in Print Settings…	nustatyti spausdinimo parinktyse…
 	ICO is limited to 256 × 256 pixels	ICO dydis negali viršyti 256 × 256 pikselių
 	Show Favorite Fonts	Rodyti mėgstamiausius šriftus
@@ -4227,7 +4022,6 @@ navigator	Zoom	Mastelis
 	Bloat	Išpūtimo įrankis
 	Bpc	Bpc
 	Coated-cmyk	Coated-cmyk
-	Convert	Konvertuoti
 	Currency	Valiutų simboliai
 	Cyrillic	Kirilica
 	Default Photoshop Size	Numatytasis „Photoshop“ dydis
@@ -4323,7 +4117,6 @@ navigator	Zoom	Mastelis
 	Erase with Brush or Pencil (hold)	Trinti teptuku arba pieštuku (laikyti nuspaudus)
 	Author Title	Autoriaus pareigos
 	Copyright Url	Autorių teisių URL
-	Title	Pavadinimas
 	Working-cmyk	Darbinė CMYK spalvų erdvė
 	Simulate Paper	Imituoti popierių
 	Warming Filter (85)	Šiltų tonų filtras (85)
@@ -4334,7 +4127,6 @@ navigator	Zoom	Mastelis
 	W:	W:
 	A:	A:
 	Pattern Fill…	Rašto užpildas…
-	Any	Bet kuris
 	Cmyk	CMYK
 	Dont Enlarge	Nedidinti
 	Change Find	Rasti ir pakeisti
@@ -4715,7 +4507,6 @@ shape	Appearance	Išvaizda
 	Images in subfolders will start on a new Contact Sheet	Vaizdai poaplankiuose bus pateikiami naujame kontaktiniame lape
 	Flatten All Layers	Suplokštinti visus sluoksnius
 	Bit Depth	Spalvų gylis
-	Thumbnails	Miniatiūros
 	Place	Išdėstymas
 	across first	Pirmiausia horizontaliai
 	down first	Pirmiausia vertikaliai
