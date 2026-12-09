@@ -71,8 +71,8 @@
 	Remove from Recent	Pašalinti iš neseniai naudotų
 	Remove {name} from Recent	Pašalinti „{name}“ iš neseniai naudotų
 	Close	Užverti
-	Minimize	Sumažinti
-	Maximize	Išdidinti
+	Minimize	Sumažinti langą
+	Maximize	Išdidinti langą
 	Restore	Atkurti
 	Close All	Užverti visus
 	Close Others	Užverti kitus
@@ -260,7 +260,7 @@
 	Invert	Invertuoti
 	Posterize…	Posterizacija…
 	Threshold…	Slenkstis…
-	Gradient Map…	Gradiento atvaizdis…
+	Gradient Map…	Gradiento atvaizdavimas…
 	Selective Color…	Atrankinė spalva…
 	Shadows/Highlights…	Šešėliai / šviesios sritys…
 	HDR Toning…	HDR tonavimas…
@@ -425,7 +425,7 @@
 	Add Layer Above to Selection	Pridėti aukščiau esantį sluoksnį prie žymėjimo
 	Add Layer Below to Selection	Pridėti žemiau esantį sluoksnį prie žymėjimo
 	Stamp Down	Antspauduoti žemyn
-	Flatten Image	Suploti sluoksnius
+	Flatten Image	Sujungti visus sluoksnius į vieną
 	Matting	Matinio fono šalinimas
 	Color Decontaminate…	Pašalinti spalvų priemaišas…
 	Remove Black Matte	Pašalinti juodą matinį foną
@@ -1178,7 +1178,7 @@
 	Gamma:	Gama:
 	Global	Bendras
 	Glow Color	Švytėjimo spalva
-	Gradient Map	Gradientų atvaizdis
+	Gradient Map	Gradiento atvaizdavimas
 	Grain	Grūdėtumas
 	Gray	Pilka
 	Gray Gamma 2.2	Pilkos spalvos gama 2,2
@@ -1400,7 +1400,7 @@
 	Protect Foreground Color	Apsaugoti priekinio plano spalvą
 	Protect Tones	Apsaugoti tonus
 	Proximity Match	Artumo atitikmuo
-	Pulled String Mode	Įtemptos virvelės režimas
+	Pulled String Mode	Virvelės tempimo režimas
 	Puppet Warp is not active	Lėlės deformavimas neaktyvus
 	Purity	Grynumas
 	Quality	Kokybė
@@ -4769,7 +4769,7 @@ shape	Appearance	Išvaizda
 	Close the Color Picker first.	Pirmiausia uždarykite spalvų parinkiklį.
 	Closed document	Dokumentas užvertas
 	Collage	Koliažas
-	Color samplers	Spalvų mėginių ėmikliai
+	Color samplers	Spalvų mėginių taškai
 	Command Palette	Komandų paletė
 	Commit	Patvirtinti
 	Commit any current edits	Patvirtinkite visus dabartinius pakeitimus
@@ -4842,7 +4842,7 @@ shape	Appearance	Išvaizda
 	BMP	BMP
 	Batch preview	Paketo peržiūra
 	Blend Images Together	Sulieti vaizdus
-	Blur Pins	Suliejimo smeigtukai
+	Blur Pins	Suliejimo valdymo taškai
 	Brush Preset	Teptuko išankstinis nustatymas
 	Brush tips	Teptukų galiukai
 	CPU Rendering	Atvaizdavimas procesoriumi
@@ -5135,7 +5135,7 @@ shape	Appearance	Išvaizda
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} failo nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}|{n} failų nepavyko įkelti: {errors}
 	Set	Rinkinys
 	Set 	Rinkinys
-	Flatten	Suploti sluoksnius
+	Flatten	Sujungti sluoksnius į vieną
 	Scratch Size Limit (MB, 0 = No Limit):	Laikinojo disko dydžio riba (MB, 0 = neribojama):
 	Disks:	Diskai:
 	Share	Bendrinti
@@ -5295,3 +5295,40 @@ smartSvg	Stop syncing this Smart Object	Nebesinchronizuoti šio išmaniojo objek
 smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	SVG redaktorius atidarytas. Išsaugokite SVG, kad atnaujintumėte šį išmanųjį objektą.
 smartSvg	Updates wait while another document or an editing dialog is active.	Atnaujinimai lauks, kol bus aktyvus kitas dokumentas arba redagavimo dialogo langas.
 @plural	{n} mip level|{n} mip levels	{n} mip lygis|{n} mip lygiai|{n} mip lygių
+
+	Sharpen For	Ryškinimo paskirtis
+	Brick Fill	Užpildyti plytų raštu
+	Brightness randomness	Šviesumo sklaida
+	Color randomness	Spalvų sklaida
+	BGR	BGR
+	Batch finished with errors.	Paketas turi klaidų.
+	Batch finished with errors. Check the error log.	Paketas turi klaidų. Patikrinkite klaidų žurnalą.
+	Batch finished, but the error log could not be saved.	Paketinis apdorojimas baigtas, bet nepavyko išsaugoti klaidų žurnalo.
+	Check the error log for details.	Daugiau informacijos rasite klaidų žurnale.
+	Add Pin	Pridėti valdymo tašką
+	Delete Pin	Pašalinti valdymo tašką
+	Select All Pins	Pažymėti visus valdymo taškus
+	Pin menu	Valdymo taško meniu
+	Device Link	DeviceLink
+	Device Link Profile	DeviceLink profilis
+	Load DeviceLink Profile…	Įkelti DeviceLink profilį…
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	DeviceLink profilių taikymas kol kas nepalaikomas: {name} nepritaikytas, sluoksnio LUT išsaugotas.
+	{name} is not a device link profile.	{name} nėra DeviceLink profilis.
+	Color Handling	Spalvų valdymas
+	Output Medium	Išvesties tipas
+	Deep Shadows	Tamsiausi šešėliai
+	Bright Highlights	Šviesiausios sritys
+	Blue Filter	Mėlynasis filtras
+	Infrared Foliage	Infraraudonųjų spindulių augalija
+	As Typed	Kaip įvesta
+	Change/Find	Pakeisti ir rasti kitą
+	Click to delete the color sampler.	Spustelėkite, kad pašalintumėte spalvos mėginio tašką.
+	Click to place a new color sampler.	Spustelėkite, kad pridėtumėte naują spalvos mėginio tašką.
+	Drag to move the color sampler.	Vilkite spalvos mėginio tašką, kad jį perkeltumėte.
+	Drag to move the color sampler; Alt deletes it.	Vilkite spalvos mėginio tašką, kad jį perkeltumėte; Alt jį pašalina.
+	Drag to move the color sampler; Option deletes it.	Vilkite spalvos mėginio tašką, kad jį perkeltumėte; Option jį pašalina.
+	Brush Leash	Teptuko vedimo linija
+	Brush Leash Color	Teptuko vedimo linijos spalva
+	Brush Leash Color:	Teptuko vedimo linijos spalva:
+	Brush Preview Color	Teptuko peržiūros spalva
+	Brush Tip Outline	Teptuko galiuko kontūras
