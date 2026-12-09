@@ -4746,11 +4746,7 @@
 	Zooming in with Before/After side by side decodes the original once: the Before side used to decode its own copy	Priartinant vaizdą palyginimui „Prieš / Po“ greta, originalas iškoduojamas tik kartą: anksčiau „Prieš“ pusė iškoduodavo atskirą kopiją
 	日本語	Japonų
 	繁體中文（台灣）	Tradicinė kinų (Taivanas)
-	after the last `/` or `\\`, in any letter case, checked against the size when the library has one. Several files	po paskutinio `/` arba `\\`, nepaisant raidžių registro, ir, jei bibliotekoje nurodytas dydis, jis taip pat patikrinamas. Jei randami keli tokie failai,
-	Characters not allowed in file names (/ \\ : * ? " < > |) become -; an existing name gets -1, -2….	Failų pavadinimuose neleidžiami simboliai (/ \\ : * ? " < > |) pakeičiami brūkšneliu „-“; jei pavadinimas jau naudojamas, pridedama „-1“, „-2“ ir t. t.
 @msg	Could not check for updates:\n{error}	Nepavyko patikrinti, ar yra naujinimų:\n{error}
-	outside the chosen folder (issue #2571). `..` and `.` parts and a leading `/` are dropped, and `\\` and `:` become	už pasirinkto aplanko ribų (klaida Nr. 2571). Kelio dalys `..` ir `.`, taip pat pradžioje esantis `/` pašalinami, o `\\` ir `:` pakeičiami į
-	Zoomed in, the "Before" label (\\ key or the Before view) now sits at the canvas' corner instead of leaving the	Priartinus vaizdą, žyma „Prieš“ (klavišas `\\` arba rodinys „Prieš“) dabar lieka drobės kampe, užuot išnykusi kartu su
 	2026-12-02	2026-12-02
 	Setting for how face regions in files are drawn	Nustatymas, kaip failuose vaizduojamos veidų sritys
 	Settings ▸ Import has a new "Face regions in files are drawn on" choice. Some applications draw their face boxes on	Nustatymų skiltyje Importavimas atsirado nauja parinktis „Ant ko vaizduojamos veidų sritys“. Kai kurios programos veidų rėmelius piešia ant
