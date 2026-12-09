@@ -5284,3 +5284,14 @@ shape	Appearance	Išvaizda
 # PhotoCraft naujienų skilties pavadinimai.
 	What's new	Kas naujo
 	What's Changed	Kas pasikeitė
+smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded source; format-specific features may change.	AI, PDF ir EPS turinys bus redaguojamas kaip SVG. Išsaugojus pakeičiamas įterptasis šaltinis; konkretaus formato funkcijos gali pasikeisti.
+smartSvg	Choose executable…	Pasirinkti vykdomąjį failą…
+smartSvg	Choose the application used to edit this SVG:	Pasirinkite programą, kuria redaguoti šį SVG:
+smartSvg	Edit SVG Smart Object	Redaguoti SVG išmanųjį objektą
+smartSvg	Other application	Kita programa
+smartSvg	PhotoCraft (internal editor)	PhotoCraft (vidinis redaktorius)
+smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.	Išsaugoti atidarytame SVG faile. Kiekvienas išsaugotas pakeitimas tampa atskiru „PhotoCraft“ atšaukimo žingsniu.
+smartSvg	Stop syncing this Smart Object	Nebesinchronizuoti šio išmaniojo objekto
+smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	SVG redaktorius atidarytas. Išsaugokite SVG, kad atnaujintumėte šį išmanųjį objektą.
+smartSvg	Updates wait while another document or an editing dialog is active.	Atnaujinimai lauks, kol bus aktyvus kitas dokumentas arba redagavimo dialogo langas.
+@plural	{n} mip level|{n} mip levels	{n} mip lygis|{n} mip lygiai|{n} mip lygių
