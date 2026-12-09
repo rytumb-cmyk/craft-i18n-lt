@@ -841,7 +841,7 @@
 	Add disk	Pridėti diską
 	Add space after paragraph	Pridėti tarpą po pastraipos
 	Add space before paragraph	Pridėti tarpą prieš pastraipą
-	Add to Sample	Pridėti prie pavyzdžio
+	Add to Sample	Pridėti mėginį
 	Add to selection  ({key})	Pridėti prie žymėjimo ({key})
 	Adjust for Zoom	Pritaikyti masteliui
 	Adjustment visible	Koregavimas matomas
@@ -1463,8 +1463,8 @@
 	Roundness	Apvalumas
 	Roundness Jitter	Apvalumo kitimas
 	Rulers & Grids	Liniuotės ir tinkleliai
-	Sample All Layers	Naudoti visus sluoksnius
-	Sample:	Pavyzdys:
+	Sample All Layers	Imti mėginius iš visų sluoksnių
+	Sample:	Mėginys:
 	Sampling: Background Swatch	Spalvos ėmimas: fono spalva
 	Sampling: Continuous	Spalvos ėmimas: nuolat
 	Sampling: Once	Spalvos ėmimas: vieną kartą
@@ -1544,7 +1544,7 @@
 	Style Options	Stiliaus parinktys
 	Style Options…	Stiliaus parinktys…
 	Style: Normal	Stilius: įprastas
-	Subtract from Sample	Atimti iš pavyzdžio
+	Subtract from Sample	Pašalinti mėginį
 	Subtract from selection  ({key})	Atimti iš žymėjimo ({key})
 	Suggestions:	Pasiūlymai:
 	Swap colours (X)	Sukeisti spalvas (X)
@@ -2497,7 +2497,7 @@ cameraRaw	Amount	Kiekis
 	Set Neutral Gray Point	Nustatyti neutralų pilką tašką
 	Set White Point	Nustatyti baltąjį tašką
 	Unavailable in this color mode	Nepasiekiama šiuo spalvų režimu
-	Sample: foreground color	Pavyzdys: priekinio plano spalva
+	Sample: foreground color	Mėginys: priekinio plano spalva
 	Selection Preview:	Žymėjimo peržiūra:
 	Black Matte	Juodas matinis fonas
 	White Matte	Baltas matinis fonas
@@ -4286,7 +4286,7 @@ navigator	Zoom	Mastelis
 	violet	violetinė
 	yellow	geltona
 	Export As: {name}	Eksportuoti kaip: {name}
-	Color Sampler Tool	Spalvos mėginių ėmimas
+	Color Sampler Tool	Spalvų mėginių ėmimo įrankis
 	Proof Setup…	Bandomojo atspaudo nustatymai…
 	Toggle Layer Mask Overlay	Rodyti arba slėpti sluoksnio kaukės perdangą
 	Increase Type Size	Padidinti teksto dydį
@@ -4681,11 +4681,11 @@ shape	Appearance	Išvaizda
 @id	colorRange.preview	Spalvų diapazono peržiūra
 @id	colorRange.sampleTools	Mėginių ėmimo įrankiai
 @id	colorRange.eyedropper	Pipetė
-@id	colorRange.addToSample	Pridėti prie pavyzdžio
-@id	colorRange.subtractFromSample	Atimti iš pavyzdžio
-@id	colorRange.sampleForeground	Pavyzdys: priekinio plano spalva
-@id	colorRange.oneSample	{n} pavyzdys
-@id	colorRange.manySamples	{n} pavyzdžiai
+@id	colorRange.addToSample	Pridėti mėginį
+@id	colorRange.subtractFromSample	Pašalinti mėginį
+@id	colorRange.sampleForeground	Mėginys: priekinio plano spalva
+@id	colorRange.oneSample	{n} mėginys
+@id	colorRange.manySamples	{n} mėginiai
 @id	colorRange.withSubtracted	{added}, atimta: {removed}
 @id	colorRange.clearSamples	Išvalyti mėginius
 @id	colorRange.invert	Invertuoti
@@ -4760,7 +4760,7 @@ shape	Appearance	Išvaizda
 	Choose a file type that supports this document's colour mode and bit depth.	Pasirinkite failo tipą, palaikantį šio dokumento spalvų režimą ir bitų gylį.
 	Choose a remix mode	Pasirinkite permaišymo režimą
 	Choose an object and have the adjustment applied to it	Pasirinkite objektą, kuriam bus pritaikytas koregavimas
-	Choose which layers to sample	Pasirinkite, iš kurių sluoksnių imti pavyzdį
+	Choose which layers to sample	Pasirinkite, iš kurių sluoksnių imti spalvų mėginius.
 	Click a note to view or edit	Spustelėkite pastabą, kad ją peržiūrėtumėte arba redaguotumėte
 	Click to refresh object finder.	Spustelėkite, kad atnaujintumėte objektų ieškiklį.
 	Clip Thumbnails to Document Bounds	Apriboti miniatiūras dokumento ribomis
@@ -4781,7 +4781,7 @@ shape	Appearance	Išvaizda
 	Convert Profile to sRGB	Konvertuoti profilį į sRGB
 	Convert to Frame…	Konvertuoti į kadrą…
 	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	Nepavyko įvykdyti užklausos, nes įrankis neveikia su indeksuotų spalvų vaizdais. Prieš naudodami įrankį konvertuokite vaizdą į RGB arba kitą palaikomą režimą.
-	Could not create a new sampler because the maximum number of samplers is {max}.	Nepavyko sukurti naujo spalvų mėginio, nes didžiausias mėginių skaičius yra {max}.
+	Could not create a new sampler because the maximum number of samplers is {max}.	Nepavyko pridėti naujo spalvos mėginio taško. Didžiausias jų skaičius – {max}.
 	Could not open the Image Processor settings file.	Nepavyko atverti vaizdų procesoriaus nuostatų failo.
 	Could not read Image Processor settings: {error}	Nepavyko perskaityti vaizdų procesoriaus nuostatų: {error}
 	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Nepavyko nustatyti klonavimo šaltinio, nes ši funkcija neveikia su indeksuotų spalvų vaizdais (norėdami redaguoti, konvertuokite vaizdą į RGB spalvų režimą).
@@ -5018,8 +5018,8 @@ shape	Appearance	Išvaizda
 	Run	Vykdyti
 	Same as Source	Kaip šaltinyje
 	Sample	Mėginys
-	Sample all layers	Imti mėginį iš visų sluoksnių
-	Sample content from all visible layers	Imti turinio mėginį iš visų matomų sluoksnių
+	Sample all layers	Imti mėginius iš visų sluoksnių
+	Sample content from all visible layers	Imti mėginius iš visų matomų sluoksnių
 	Sampling	Spalvos ėmimas
 	Save and Close	Išsaugoti ir užverti
 	Save as JPEG	Įrašyti kaip JPEG
