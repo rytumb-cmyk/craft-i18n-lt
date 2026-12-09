@@ -292,8 +292,8 @@
 	Set Measurement Scale…	Nustatyti matavimo mastelį…
 	Select Data Points…	Pasirinkti duomenų taškus…
 	Record Measurements	Įrašyti matavimus
-	Ruler Tool	Liniuotė
-	Count Tool	Skaičiavimo įrankis
+	Ruler Tool	Matavimo liniuotė
+	Count Tool	Objektų skaičiavimo įrankis
 	Place Scale Marker…	Įdėti mastelio žymeklį…
 	Custom…	Pasirinktinis…
 	New	Naujas
@@ -860,7 +860,7 @@
 	Always use pressure for opacity	Nepermatomumui visada naudoti spaudimą
 	Always use pressure for size	Dydžiui visada naudoti spaudimą
 	Amount	Kiekis
-	Anchor:	Tvirtinimo taškas:
+	Anchor:	Atraminis taškas:
 	Angle	Kampas
 	Angle Gradient	Kampinis gradientas
 	Angle Jitter	Kampo kitimas
@@ -1666,7 +1666,7 @@
 	Crop Tool	Apkirpimas
 	Crosswise	Skersai
 	Current Tool	Dabartinis įrankis
-	Custom Shape Tool	Pasirinktinė figūra
+	Custom Shape Tool	Pasirinktinės figūros įrankis
 	Cyans	Žalsvai mėlyni atspalviai
 	Default PhotoCraft Size	Numatytasis „PhotoCraft“ dydis
 	Delete Workspace	Ištrinti darbo sritį
@@ -1687,16 +1687,16 @@
 	Edge	Kraštas
 	Efficiency	Efektyvumas
 	Efficiency: 100%	Efektyvumas: 100%
-	Ellipse Tool	Elipsė
-	Elliptical Marquee Tool	Žymėjimas elipse
-	Single Row Marquee Tool	Vienos eilutės žymėjimas
-	Single Column Marquee Tool	Vieno stulpelio žymėjimas
+	Ellipse Tool	Elipsės įrankis
+	Elliptical Marquee Tool	Elipsinio žymėjimo įrankis
+	Single Row Marquee Tool	Vienos eilutės žymėjimo įrankis
+	Single Column Marquee Tool	Vieno stulpelio žymėjimo įrankis
 	Emboss	Reljefas
 	Eraser	Trintukas
 	Eraser Tool	Trintukas
 	ExtraBold	Ypač paryškintas
 	ExtraLight	Ypač plonas
-	Eyedropper Tool	Pipetė
+	Eyedropper Tool	Pipetės įrankis
 	Fade	Išblukimas
 	Fill Opacity	Užpildo nepermatomumas
 	Film & Video	Kinas ir vaizdo įrašai
@@ -1727,13 +1727,13 @@
 	Landscape, 6 x 4	Gulsčias, 6 × 4
 	Landscape, 7 x 5	Gulsčias, 7 × 5
 	Lasso	Laisvojo žymėjimo įrankis
-	Lasso Tool	Laso
+	Lasso Tool	Laso įrankis
 	Layer Count	Sluoksnių skaičius
 	Layer Knocks Out Drop Shadow	Sluoksnis panaikina šešėlį
 	Legal	Legal formato popierius
 	Letter	Letter formato popierius
 	Light	Šviesa
-	Line Tool	Linija
+	Line Tool	Linijos įrankis
 	Linear	Tiesinis
 	Linear Burn	Linijinis tamsinimas
 	Linear Height	Linijinis aukštis
@@ -1756,7 +1756,7 @@
 	Neutrals	Neutralūs atspalviai
 	New Workspace	Nauja darbo sritis
 	Note Tool	Pastabos
-	Object Selection Tool	Objekto žymėjimas
+	Object Selection Tool	Objekto žymėjimo įrankis
 	Off	Išjungta
 	Open	Atverti
 	Orange	Oranžinė
@@ -1767,17 +1767,17 @@
 	Overlay	Perdanga
 	Paint Bucket Tool	Užpildymo įrankis
 	Paints from the document's opening state	Spalvos iš dokumento pradinės būsenos
-	Path Selection Tool	Kontūro žymėjimas
-	Direct Selection Tool	Tiesioginis žymėjimas
-	Add Anchor Point Tool	Atraminio taško pridėjimas
-	Delete Anchor Point Tool	Atraminio taško šalinimas
+	Path Selection Tool	Kontūro žymėjimo įrankis
+	Direct Selection Tool	Tiesioginio žymėjimo įrankis
+	Add Anchor Point Tool	Atraminio taško pridėjimo įrankis
+	Delete Anchor Point Tool	Atraminio taško šalinimo įrankis
 	Click a segment to add an anchor point · {alt}-click an anchor to delete it	Spustelėkite segmentą, kad pridėtumėte atraminį tašką · spustelėkite atraminį tašką laikydami {alt}, kad jį pašalintumėte
 	Click an anchor point to delete it · {alt}-click a segment to add one	Spustelėkite atraminį tašką, kad jį pašalintumėte · spustelėkite segmentą laikydami {alt}, kad pridėtumėte tašką
 	Pattern Overlay	Rašto perdanga
 	Pen Pressure	Rašiklio spaudimas
 	Pen Tilt	Rašiklio pakreipimas
 	Pen Tool	Rašiklis
-	Convert Point Tool	Taško konvertavimas
+	Convert Point Tool	Taško konvertavimo įrankis
 	Photo	Nuotrauka
 	PhotoCraft website	„PhotoCraft“ svetainė
 	Picas	Pikos
@@ -1785,8 +1785,8 @@
 	Pixel Replacement	Pikselių pakeitimas
 	Pixels	Pikseliai
 	Points	Punktai
-	Polygon Tool	Daugiakampis
-	Polygonal Lasso Tool	Daugiakampis laso
+	Polygon Tool	Daugiakampio įrankis
+	Polygonal Lasso Tool	Daugiakampio laso įrankis
 	Portrait, 4 x 6	Portretas, 4 × 6
 	Portrait, 5 x 7	Portretas, 5 × 7
 	PostScript (72 points/inch)	PostScript (72 taškai colyje)
@@ -1799,14 +1799,14 @@
 	Protect Texture	Apsaugoti tekstūrą
 	Purple	Violetinė
 	Quick Mask	Greitoji kaukė
-	Quick Selection Tool	Greitasis žymėjimas
+	Quick Selection Tool	Greitojo žymėjimo įrankis
 	Radial	Radialinis
 	Rasterize Layer	Rastruoti sluoksnį
 	Rasterize Layers	Rastruoti sluoksnius
 	Ratio	Santykis
 	Recent	Neseniai naudoti
-	Rectangle Tool	Stačiakampis
-	Rectangular Marquee Tool	Stačiakampis žymėjimas
+	Rectangle Tool	Stačiakampio įrankis
+	Rectangular Marquee Tool	Stačiakampio žymėjimo įrankis
 	Reds	Raudoni atspalviai
 	Reflected	Atspindėtas
 	Sample: foreground colour	Mėginys: priekinio plano spalva
@@ -1822,8 +1822,8 @@
 	Shape Dynamics	Formos dinamika
 	Sharpen Tool	Ryškinimo įrankis
 	Show Extras Options	Rodyti papildomas parinktis
-	Slice Select Tool	Pjūvio pasirinkimas
-	Slice Tool	Pjūvis
+	Slice Select Tool	Pjūvio žymėjimo įrankis
+	Slice Tool	Pjūvio įrankis
 	Smart Filters	Išmanieji filtrai
 	Smudge Tool	Ištepimo įrankis
 	Soft	Minkštas
@@ -1845,7 +1845,7 @@
 	Thin	Labai plonas
 	Traditional (72.27 points/inch)	Tradicinis (72,27 taško colyje)
 	Transfer	Perdavimas
-	Triangle Tool	Trikampis
+	Triangle Tool	Trikampio įrankis
 	Unsaved changes	Neišsaugoti pakeitimai
 	Uses the foreground and background colours.	Naudoja priekinio plano ir fono spalvas.
 	Web	Žiniatinklis
@@ -1855,7 +1855,7 @@
 	WebP (lossless)	WebP (be nuostolių)
 	Wet Edges	Drėgni kraštai
 	Yellows	Geltoni atspalviai
-	Zoom Tool	Mastelio keitimas
+	Zoom Tool	Mastelio keitimo įrankis
 	{name} Properties	{name} ypatybės
 	Revert “{name}” to the last saved version? Your changes will be lost.	Atkurti paskutinę išsaugotą „{name}“ versiją? Jūsų pakeitimai bus prarasti.
 	Do you want to save the changes you made to “{name}” before quitting?	Ar norite prieš išeidami išsaugoti dokumento „{name}“ pakeitimus?
@@ -2159,7 +2159,7 @@
 	Apply the pen's tilt and rotation to the tip shape	Pritaikyti rašiklio pakreipimą ir pasukimą galiuko formai
 	Mixer Brush	Maišymo teptukas
 	Mixer Brush Tool	Maišymo teptukas
-	Color Replacement Tool	Spalvos keitimas
+	Color Replacement Tool	Spalvų keitimo įrankis
 	Wet	Drėgnumas
 	Current Brush Load	Dabartinis teptuko užpildymas
 	Load Brush	Įkelti teptuką
@@ -2363,7 +2363,7 @@ cameraRaw	Blending	Maišymas
 cameraRaw	Tint	Atspalvis
 cameraRaw	Temperature	Temperatūra
 cameraRaw	Amount	Kiekis
-	Patch Tool	Pataisymas
+	Patch Tool	Lopo įrankis
 	Patch:	Pataisa:
 	Lasso around an area, then drag the selection	Apibrėžkite sritį lasu, tada vilkite pažymėtą sritį
 	Transform On Drop	Transformuoti įdėjus
@@ -2396,7 +2396,7 @@ cameraRaw	Amount	Kiekis
 	Reset to Default	Atkurti numatytąjį nustatymą
 	Couldn't place {name}: {error}	Nepavyko įdėti {name}: {error}
 	Full-resolution preview unavailable	Visos raiškos peržiūra nepasiekiama
-	Magnetic Lasso Tool	Magnetinis laso
+	Magnetic Lasso Tool	Magnetinio laso įrankis
 	Frequency	Dažnis
 	Use tablet pressure to change pen width	Naudoti planšetės spaudimo jautrumą rašiklio pločiui keisti
 	About	Apie programą
@@ -2663,19 +2663,19 @@ cameraData	Lens	Objektyvas
 	Previous Document	Ankstesnis dokumentas
 	W x H x Resolution	Plotis × aukštis × raiška
 	Front Image	Priekinis vaizdas
-	Frame Tool	Rėmelis
+	Frame Tool	Rėmelio įrankis
 	Create a new rectangular frame	Kurti naują stačiakampį rėmelį
 	Create a new elliptical frame	Kurti naują elipsinį rėmelį
 	Include in playback	Įtraukti į atkūrimą
-	Perspective Crop Tool	Perspektyvos apkirpimas
+	Perspective Crop Tool	Perspektyvinio apkirpimo įrankis
 	Show Grid	Rodyti tinklelį
 	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels	Vilkite rėmelį arba spustelėkite keturis kampus · vilkite kampus ant pakreiptos figūros kraštų · {commit} patvirtina · Esc atšaukia
-	Artboard Tool	Darbo sritis
+	Artboard Tool	Darbo srities įrankis
 	Make Portrait	Paversti vertikaliu
 	Make Landscape	Paversti horizontaliu
 	Add New Artboard	Pridėti naują darbo sritį
-	Freeform Pen Tool	Laisvos formos rašiklis
-	Curvature Pen Tool	Kreivės rašiklis
+	Freeform Pen Tool	Laisvos formos rašiklio įrankis
+	Curvature Pen Tool	Kreivės braižymo rašiklis
 	Curve Fit:	Kreivės pritaikymas:
 	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	Vilkimas – piešti laisva ranka · {alt}+spustelėjimas – tiesus segmentas · atleiskite ties pradžios tašku, kad užvertumėte
 	Click: smooth point · Double-click: corner · Drag a point: move · Click first point: close · {key} finish	Spustelėjimas – glotnus taškas · dukart spustelėjimas – kampas · vilkite tašką, kad jį perkeltumėte · spustelėkite pirmąjį tašką, kad užvertumėte · {key} – baigti
@@ -2823,7 +2823,7 @@ curves	Smooth	Glotnus
 	Healing	Atkūrimas
 	Pen	Plunksna
 	Hand	Ranka
-	Sampler	Spalvų mėginių ėmiklis
+	Sampler	Spalvų matuoklis
 	Note tool	Pastabų įrankis
 	Magnetic Lasso	Magnetinis laso
 	Art History Brush	Meno istorijos teptukas
@@ -4286,7 +4286,7 @@ navigator	Zoom	Mastelis
 	violet	violetinė
 	yellow	geltona
 	Export As: {name}	Eksportuoti kaip: {name}
-	Color Sampler Tool	Spalvų mėginių ėmimo įrankis
+	Color Sampler Tool	Spalvų matavimo įrankis
 	Proof Setup…	Bandomojo atspaudo nustatymai…
 	Toggle Layer Mask Overlay	Rodyti arba slėpti sluoksnio kaukės perdangą
 	Increase Type Size	Padidinti teksto dydį
@@ -4769,7 +4769,7 @@ shape	Appearance	Išvaizda
 	Close the Color Picker first.	Pirmiausia uždarykite spalvų parinkiklį.
 	Closed document	Dokumentas užvertas
 	Collage	Koliažas
-	Color samplers	Spalvų mėginių taškai
+	Color samplers	Spalvų matavimo taškai
 	Command Palette	Komandų paletė
 	Commit	Patvirtinti
 	Commit any current edits	Patvirtinkite visus dabartinius pakeitimus
@@ -4781,7 +4781,7 @@ shape	Appearance	Išvaizda
 	Convert Profile to sRGB	Konvertuoti profilį į sRGB
 	Convert to Frame…	Konvertuoti į kadrą…
 	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	Nepavyko įvykdyti užklausos, nes įrankis neveikia su indeksuotų spalvų vaizdais. Prieš naudodami įrankį konvertuokite vaizdą į RGB arba kitą palaikomą režimą.
-	Could not create a new sampler because the maximum number of samplers is {max}.	Nepavyko pridėti naujo spalvos mėginio taško. Didžiausias jų skaičius – {max}.
+	Could not create a new sampler because the maximum number of samplers is {max}.	Nepavyko pridėti naujo spalvų matavimo taško. Didžiausias jų skaičius – {max}.
 	Could not open the Image Processor settings file.	Nepavyko atverti vaizdų procesoriaus nuostatų failo.
 	Could not read Image Processor settings: {error}	Nepavyko perskaityti vaizdų procesoriaus nuostatų: {error}
 	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Nepavyko nustatyti klonavimo šaltinio, nes ši funkcija neveikia su indeksuotų spalvų vaizdais (norėdami redaguoti, konvertuokite vaizdą į RGB spalvų režimą).
@@ -5322,11 +5322,11 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Atn
 	Infrared Foliage	Infraraudonųjų spindulių augalija
 	As Typed	Kaip įvesta
 	Change/Find	Pakeisti ir rasti kitą
-	Click to delete the color sampler.	Spustelėkite, kad pašalintumėte spalvos mėginio tašką.
-	Click to place a new color sampler.	Spustelėkite, kad pridėtumėte naują spalvos mėginio tašką.
-	Drag to move the color sampler.	Vilkite spalvos mėginio tašką, kad jį perkeltumėte.
-	Drag to move the color sampler; Alt deletes it.	Vilkite spalvos mėginio tašką, kad jį perkeltumėte; Alt jį pašalina.
-	Drag to move the color sampler; Option deletes it.	Vilkite spalvos mėginio tašką, kad jį perkeltumėte; Option jį pašalina.
+	Click to delete the color sampler.	Spustelėkite, kad pašalintumėte spalvų matavimo tašką.
+	Click to place a new color sampler.	Spustelėkite, kad pridėtumėte naują spalvų matavimo tašką.
+	Drag to move the color sampler.	Vilkite spalvų matavimo tašką, kad jį perkeltumėte.
+	Drag to move the color sampler; Alt deletes it.	Vilkite spalvų matavimo tašką, kad jį perkeltumėte; Alt jį pašalina.
+	Drag to move the color sampler; Option deletes it.	Vilkite spalvų matavimo tašką, kad jį perkeltumėte; Option jį pašalina.
 	Brush Leash	Teptuko vedimo linija
 	Brush Leash Color	Teptuko vedimo linijos spalva
 	Brush Leash Color:	Teptuko vedimo linijos spalva:
