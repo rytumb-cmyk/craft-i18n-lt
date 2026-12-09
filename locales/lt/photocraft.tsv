@@ -5303,33 +5303,498 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Atn
 	BGR	BGR
 	Batch finished with errors.	Paketas turi klaidų.
 	Batch finished with errors. Check the error log.	Paketas turi klaidų. Patikrinkite klaidų žurnalą.
-	Batch finished, but the error log could not be saved.	Paketinis apdorojimas baigtas, bet nepavyko išsaugoti klaidų žurnalo.
+	Batch finished, but the error log could not be saved.	Paketas baigtas, bet nepavyko įrašyti klaidų žurnalo.
 	Check the error log for details.	Daugiau informacijos rasite klaidų žurnale.
 	Add Pin	Pridėti valdymo tašką
 	Delete Pin	Pašalinti valdymo tašką
 	Select All Pins	Pažymėti visus valdymo taškus
-	Pin menu	Valdymo taško meniu
+	Pin menu	Valdymo taškų meniu
 	Device Link	DeviceLink
 	Device Link Profile	DeviceLink profilis
 	Load DeviceLink Profile…	Įkelti DeviceLink profilį…
-	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	DeviceLink profilių taikymas kol kas nepalaikomas: {name} nepritaikytas, sluoksnio LUT išsaugotas.
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	DeviceLink profilių taikymas kol kas nepalaikomas: {name} nepritaikytas, sluoksnyje palikta LUT lentelė.
 	{name} is not a device link profile.	{name} nėra DeviceLink profilis.
 	Color Handling	Spalvų valdymas
 	Output Medium	Išvesties tipas
-	Deep Shadows	Tamsiausi šešėliai
+	Deep Shadows	Gilūs šešėliai
 	Bright Highlights	Šviesiausios sritys
-	Blue Filter	Mėlynasis filtras
-	Infrared Foliage	Infraraudonųjų spindulių augalija
+	Blue Filter	Mėlynas filtras
+	Infrared Foliage	Infraraudonųjų spindulių augmenija
 	As Typed	Kaip įvesta
-	Change/Find	Pakeisti ir rasti kitą
-	Click to delete the color sampler.	Spustelėkite, kad pašalintumėte spalvų matavimo tašką.
-	Click to place a new color sampler.	Spustelėkite, kad pridėtumėte naują spalvų matavimo tašką.
+	Change/Find	Keisti / rasti
+	Click to delete the color sampler.	Spustelėkite spalvų matavimo tašką, kad jį pašalintumėte.
+	Click to place a new color sampler.	Spustelėkite vaizdą, kad pridėtumėte naują spalvų matavimo tašką.
 	Drag to move the color sampler.	Vilkite spalvų matavimo tašką, kad jį perkeltumėte.
 	Drag to move the color sampler; Alt deletes it.	Vilkite spalvų matavimo tašką, kad jį perkeltumėte; Alt jį pašalina.
 	Drag to move the color sampler; Option deletes it.	Vilkite spalvų matavimo tašką, kad jį perkeltumėte; Option jį pašalina.
-	Brush Leash	Teptuko vedimo linija
-	Brush Leash Color	Teptuko vedimo linijos spalva
-	Brush Leash Color:	Teptuko vedimo linijos spalva:
+	Brush Leash	Potėpio vedimo linija
+	Brush Leash Color	Potėpio vedimo linijos spalva
+	Brush Leash Color:	Potėpio vedimo linijos spalva:
 	Brush Preview Color	Teptuko peržiūros spalva
-	Brush Tip Outline	Teptuko galiuko kontūras
+	Brush Tip Outline	Teptuko antgalio kontūras
 	Could not use Puppet Warp: no opaque pixels at this density and expansion	Nepavyko deformuoti vaizdo valdymo taškais: esant šiam tankiui ir išplėtimui nėra nepermatomų pikselių.
+	%	%
+	% of height	% aukščio
+	% of width	% pločio
+	16 Bits	16 bitų
+	32 Bits	32 bitų
+	3DLUT File	3D LUT failas
+	8 Bits	8 bitų
+	Abstract	Abstraktus
+	Abstract Profile	Abstraktusis profilis
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	Tikrasis dydis nustatomas pagal ekrano skiriamąją gebą, nes fizinis ekrano dydis nežinomas
+	Actual Size uses the display's physical resolution	Tikrasis dydis nustatomas pagal fizinę ekrano skiriamąją gebą
+	Add Frame to Layer	Pridėti rėmelį prie sluoksnio
+	Add Transparency Mask	Pridėti skaidrumo kaukę
+	Add from device	Pridėti iš įrenginio
+	Add image	Pridėti vaizdą
+	Add or generate images	Pridėti arba generuoti vaizdus
+	Add to brushed area	Pridėti prie teptuku pažymėtos srities
+	Adjust spacing to fit	Koreguoti tarpus, kad tilptų
+	Adjust the degree of diffusion	Koreguoti sklaidos laipsnį
+	Align Layers to Selection	Sulygiuoti sluoksnius pagal pažymėtą sritį
+	All Paths	Visi kontūrai
+	Alternate patterns	Kaitalioti raštus
+	Always use sidecar XMP files	Visada naudoti papildomus XMP failus
+	Angle from path	Kampas pagal kontūrą
+	Answer the layer warning to continue	Norėdami tęsti, atsakykite į sluoksnio įspėjimo klausimą
+	Answer the open question first, then delete the group again.	Pirmiausia atsakykite į atvirą klausimą, tada vėl ištrinkite grupę.
+	Answer the open question first, then delete the tool preset again.	Pirmiausia atsakykite į atvirą klausimą, tada vėl ištrinkite įrankio išankstinį nustatymą.
+	Apply to object	Taikyti objektui
+	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Abstrakčiųjų profilių taikymas dar nepalaikomas: {name} nepritaikytas, sluoksnyje paliktas jo LUT.
+	Arabic	Arabų
+	Audio Track	Garso takelis
+	Bengali	Bengalų
+	Blend Text Colors Using Gamma	Maišyti teksto spalvas taikant gama korekciją
+	Bottom align text	Lygiuoti tekstą apačioje
+	Brushed area	Teptuku pažymėta sritis
+	Bulgarian	Bulgarų
+	Byte Order	Baitų tvarka
+	CSV (*.CSV)	CSV (*.CSV)
+	Cancel could not take back the replacements: other changes came after them.	Atšaukus nepavyko atkurti ankstesnės būsenos: po pakeitimų buvo atlikta kitų veiksmų.
+	Cannot erase to history because the source history state has no matching layer.	Negalima ištrinti į istoriją, nes šaltinio istorijos būsenoje nėra atitinkamo sluoksnio.
+	Catalan	Katalonų
+	Changes all layers below. Click to change only the layer below.	Pakeičia visus žemiau esančius sluoksnius. Spustelėkite, jei norite pakeisti tik žemiau esantį sluoksnį.
+	Changes only the layer below. Click to change all layers below.	Pakeičia tik žemiau esantį sluoksnį. Spustelėkite, jei norite pakeisti visus žemiau esančius sluoksnius.
+	Changing modes will discard an adjustment layer; change mode anyway?	Pakeitus režimą bus pašalintas koregavimo sluoksnis. Ar vis tiek pakeisti režimą?
+	Chinese (Simplified)	Kinų (supaprastintoji)
+	Chinese (Traditional)	Kinų (tradicinė)
+	Choose a Workspace	Pasirinkti darbo sritį
+	Choose an object rectangle	Pasirinkti objekto stačiakampį
+	Clear Formats	Išvalyti formatavimą
+	Clear Tools	Išvalyti įrankius
+	Click and drag to adjust the satin effect.	Spustelėkite ir vilkite, kad keistumėte satino efektą.
+	Click image to choose new color	Spustelėkite vaizdą, kad pasirinktumėte naują spalvą
+	Click or drag over the image to enlarge it. The options bar sets the zoom direction.	Spustelėkite vaizdą arba vilkite per jį, kad padidintumėte. Mastelio keitimo kryptis nustatoma parinkčių juostoje.
+	Click to choose a new background color.	Spustelėkite, kad pasirinktumėte naują fono spalvą.
+	Click to choose a new foreground color	Spustelėkite, kad pasirinktumėte naują priekinio plano spalvą
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	Spustelėkite, kad pasirinktumėte naują priekinio plano spalvą; Shift, Alt ir Ctrl suteikia papildomų parinkčių.
+	Click to choose a new foreground color; Shift, Option and Command add options.	Spustelėkite, kad pasirinktumėte naują priekinio plano spalvą; Shift, Option ir Command suteikia papildomų parinkčių.
+	Click to place the selection's points; Shift, Alt and Ctrl add options.	Spustelėkite, kad pažymėtumėte srities taškus; Shift, Alt ir Ctrl suteikia papildomų parinkčių.
+	Click to place the selection's points; Shift, Option and Command add options.	Spustelėkite, kad pažymėtumėte srities taškus; Shift, Option and Command suteikia papildomų parinkčių.
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	Spustelėkite, kad nustatytumėte pirmąjį tvirtinimo tašką; Shift, Alt ir Ctrl suteikia papildomų parinkčių.
+	Click to set the first fastening point; Shift, Option and Command add options.	Spustelėkite, kad nustatytumėte pirmąjį tvirtinimo tašką; Shift, Option and Command suteikia papildomų parinkčių.
+	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	Spustelėkite, kad padidintumėte, arba vilkite pažymėjimo stačiakampį, kad padidintumėte pasirinktą sritį. Alt ir Ctrl suteikia papildomų parinkčių.
+	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	Spustelėkite, kad padidintumėte, arba vilkite pažymėjimo stačiakampį, kad padidintumėte pasirinktą sritį. Option ir Command suteikia papildomų parinkčių.
+	Click to zoom out. Alt and Ctrl give more options.	Spustelėkite, kad sumažintumėte. Alt ir Ctrl suteikia papildomų parinkčių.
+	Click to zoom out. Option and Command give more options.	Spustelėkite, kad sumažintumėte. Option and Command suteikia papildomų parinkčių.
+	Close the current confirmation before changing modes.	Prieš keisdami režimą užverkite dabartinį patvirtinimo langą.
+	Close the end-of-search message to continue	Norėdami tęsti, užverkite paieškos pabaigos pranešimą
+	Color Replacement tool	Spalvų keitimo įrankis
+	Color Swatch Name	Spalvos pavyzdžio pavadinimas
+	Color marks masked areas	Spalva žymi užmaskuotas sritis
+	Color marks selected areas	Spalva žymi pažymėtas sritis
+	Common	Bendrieji
+	Content-Aware Move Selection	Pažymėtos srities perkėlimas pagal turinį
+	Contextual	Kontekstinis
+	Converted to a linked Smart Object	Konvertuota į susietąjį išmanųjį objektą
+	Could not complete your request because its group is locked	Nepavyko įvykdyti užklausos, nes grupė užrakinta
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	Nepavyko atverti „{name}“, nes PhotoCraft neatpažįsta šio tipo failų.
+	Could not use the brush tool because the target channel is hidden.	Nepavyko naudoti teptuko įrankio, nes paskirties kanalas yra paslėptas.
+	Croatian	Kroatų
+	Crop Preview	Apkirpimo peržiūra
+	Crop the image before closing?	Ar prieš užveriant apkirpti vaizdą?
+	Cross Weave	Kryžminis pynimas
+	Customize Save Dialog File Formats	Tinkinti įrašymo dialogo lango failų formatus
+	Customize Toolbar	Tinkinti įrankių juostą
+	Czech	Čekų
+	Danish	Danų
+	Darker	Tamsesnis
+	Dashed Lines	Brūkšninės linijos
+	Data Order	Duomenų tvarka
+	Data Sets as Files stopped at “{name}”	Duomenų rinkinių eksportavimas į failus sustabdytas ties „{name}“
+	Data Sets as Files stopped at “{name}”. Data sets not exported (replacement file not found): {names}	Duomenų rinkinių eksportavimas į failus sustabdytas ties „{name}“. Duomenų rinkiniai neeksportuoti (nerastas pakaitinis failas): {names}
+	Data Sets as Files stopped: another question is open	Duomenų rinkinių eksportavimas į failus sustabdytas: atvertas kitas klausimo langas
+	Data Sets as Files stopped: the document changed while the question was open	Duomenų rinkinių eksportavimas į failus sustabdytas: kol buvo atvertas klausimo langas, dokumentas pasikeitė
+	Data points must be set before measurements can be recorded.	Prieš įrašant matavimus būtina nustatyti matavimo taškus.
+	Data sets not exported (replacement file not found): {names}	Duomenų rinkiniai neeksportuoti (nerastas pakaitinis failas): {names}
+	Delete the group “{group}” and its contents or delete only the group?	Ar ištrinti grupę „{group}“ kartu su jos turiniu, ar tik pačią grupę?
+	Delete the tool preset "{name}"?	Ar ištrinti įrankio išankstinį nustatymą „{name}“?
+	Delete this adjustment layer.	Ištrinti šį koregavimo sluoksnį.
+	Describe "{name}": ({bytes} bytes)	„{name}“ aprašas: ({bytes} baitų)
+	Destination does not exist.	Paskirties vieta neegzistuoja.
+	Devanagari	Devanagari
+	Dimensions	Matmenys
+	Disable Format	Išjungti formatą
+	Disable Vector Mask	Išjungti vektorinę kaukę
+	Disabled File Formats	Išjungti failų formatai
+	Distance from path	Atstumas nuo kontūro
+	Don't Crop	Neapkirpti
+	Drag and drop file formats to customize the saved lists. Save As and Save a Copy still use their standard lists.	Vilkite failų formatus, kad pritaikytumėte išsaugomų formatų sąrašus. „Įrašyti kaip“ ir „Įrašyti kopiją“ ir toliau naudos standartinius sąrašus.
+	Drag to fill with a gradient.	Vilkite, kad užpildytumėte gradientu.
+	Drag to move the layer or a copy of the selection.	Vilkite, kad perkeltumėte sluoksnį arba pažymėtos srities kopiją.
+	Drag to move the layer or selection in 45 degree steps.	Vilkite, kad perkeltumėte sluoksnį arba pažymėtą sritį 45 laipsnių žingsniais.
+	Drag to move the layer or selection.	Vilkite, kad perkeltumėte sluoksnį arba pažymėtą sritį.
+	Drag to paint with the foreground color. Shift, Alt and Ctrl change the brush options.	Vilkite, kad pieštumėte priekinio plano spalva. Shift, Alt ir Ctrl keičia teptuko parinktis.
+	Drag to paint with the foreground color. Shift, Option and Command change the brush options.	Vilkite, kad pieštumėte priekinio plano spalva. Shift, Option ir Command keičia teptuko parinktis.
+	Drag to scroll the image in any direction.  Alt and Ctrl give more options	Vilkite, kad slinktumėte vaizdą bet kuria kryptimi. Alt ir Ctrl suteikia papildomų parinkčių.
+	Drag to scroll the image in any direction.  Option and Command give more options	Vilkite, kad slinktumėte vaizdą bet kuria kryptimi. Option ir Command suteikia papildomų parinkčių.
+	Dragged tools	Vilkimo įrankiai
+	Draws a crosshair at the center of the brush outline.	Teptuko kontūro centre rodo kryželį.
+	Duplicate layer	Dubliuoti sluoksnį
+	Dutch	Olandų
+	Edit Adjustment…	Redaguoti koregavimą…
+	Enable Format	Įjungti formatą
+	Encoding	Koduotė
+	Encoding:	Koduotė:
+	English (UK)	Anglų (JK)
+	English (US)	Anglų (JAV)
+	Enhance edge	Paryškinti kraštą
+	Enter a name for the swatch.	Įveskite spalvos pavyzdžio pavadinimą.
+	Enter a pixel value between {low} and {high}. The previous value was kept.	Įveskite pikselių reikšmę nuo {low} iki {high}. Ankstesnė reikšmė palikta.
+	Enter text to find	Įveskite ieškomą tekstą
+	Estonian	Estų
+	Europe General Purpose 3	Europa – bendrosios paskirties 3
+	Europe Prepress 3	Europa – spaudos paruošimo 3
+	Europe Web/Internet 2	Europa – žiniatinklio / interneto 2
+	Even Color Weights	Vienodi spalvų svoriai
+	Export Data Sets as Files	Eksportuoti duomenų rinkinius kaip failus
+	File Extension	Failo plėtinys
+	File Info Categories	Failo informacijos kategorijos
+	File Info Page	Failo informacijos puslapis
+	File Name Prefix:	Failo pavadinimo priešdėlis:
+	File Type:	Failo tipas:
+	Fill Mode	Užpildymo režimas
+	Fill composite image	Užpildyti sudėtinį vaizdą
+	Fill only contiguous pixels	Užpildyti tik gretimus pikselius
+	Find Next	Rasti kitą
+	Find What:	Ieškoti:
+	Find a match before changing it	Prieš keisdami raskite atitikmenį
+	Find and Replace Text is not available right now	Teksto paieška ir keitimas šiuo metu nepasiekiami
+	Finnish	Suomių
+	Flame can't draw on this layer because the layer is locked.	Liepsnos įrankis negali piešti šiame sluoksnyje, nes jis užrakintas.
+	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.	Laisvasis transformavimas negalimas darbo srityje. Pasirinkite joje esantį sluoksnį, kad galėtumėte transformuoti jo turinį.
+	French	Prancūzų
+	French (Canada)	Prancūzų (Kanada)
+	Full Size Brush Tip	Viso dydžio teptuko antgalis
+	Georgian	Gruzinų
+	German	Vokiečių
+	German (Switzerland)	Vokiečių (Šveicarija)
+	Glossy Paper	Blizgus popierius
+	Gradient presets	Gradientų išankstiniai nustatymai
+	Green Filter	Žalias filtras
+	Grid View	Tinklelio rodinys
+	Group Only	Tik grupė
+	Group and Contents	Grupė ir jos turinys
+	Gujarati	Gudžaratų
+	Gurmukhi	Gurmukhi
+	Header	Antraštė
+	Hebrew	Hebrajų
+	Height (pixels)	Aukštis (pikseliais)
+	Hide Contextual Task Bar	Slėpti kontekstinę užduočių juostą
+	Hide Mesh	Slėpti tinklelį
+	Hide count group	Slėpti skaičiavimo grupę
+	Hides the cursor during a stroke, which keeps large brushes responsive.	Piešiant paslepiamas žymeklis, todėl dideli teptukai veikia sklandžiau.
+	Hindi	Hindi
+	Hold to see the image without this layer's latest changes.	Laikykite nuspaudę, kad matytumėte vaizdą be naujausių šio sluoksnio pakeitimų.
+	How thick the brush outline is drawn on the canvas.	Teptuko kontūro linijos storis drobėje.
+	Hungarian	Vengrų
+	IBM PC	IBM PC
+	ICC Profile	ICC profilis
+	Ignore Accents	Nepaisyti diakritinių ženklų
+	Ignore sidecar XMP files	Nepaisyti papildomųjų XMP failų
+	Import Data Set	Importuoti duomenų rinkinį
+	Import Data Set is not open.	Duomenų rinkinio importavimo langas neatvertas.
+	Indonesian	Indoneziečių
+	Interleaved	Persipynę
+	Intersect Transparency Mask	Sankirta su skaidrumo kauke
+	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.	Netinkama skaitinė reikšmė. Reikia sveikojo skaičiaus nuo {low} iki {high}. Atkurta paskutinė tinkama reikšmė.
+	Italian	Italų
+	Japan Color for Newspaper	Japonija – laikraščių spalvos
+	Japan General Purpose 2	Japonija – bendrosios paskirties 2
+	Japan Magazine Advertisement Color	Japonija – žurnalų reklamos spalvos
+	Japan Prepress 2	Japonija – spaudos paruošimo 2
+	Japan Web/Internet	Japonija – žiniatinklis / internetas
+	Japanese	Japonų
+	Kannada	Kanadų
+	Keep pattern upright	Išlaikyti statmeną rašto padėtį
+	Keeping existing data sets during import is not supported yet.	Esamų duomenų rinkinių išsaugojimas importuojant dar nepalaikomas.
+	Keyboard Shortcut	Spartusis klavišas
+	Korean	Korėjiečių
+	Last Channel is Transparency	Paskutinis kanalas yra skaidrumas
+	Latvian	Latvių
+	Layer Comps To Files was successful.	Sluoksnių kompozicijos sėkmingai eksportuotos į failus.
+	Layer from Background was cancelled	Veiksmas „Sluoksnis iš fono“ atšauktas
+	Layer visibility	Sluoksnio matomumas
+	Lighter	Šviesesnis
+	Liquify was canceled before it was applied.	Skystinimo veiksmas buvo atšauktas prieš jį pritaikant.
+	List View	Sąrašo rodinys
+	Lithuanian	Lietuvių
+	Load Abstract Profile…	Įkelti abstraktųjį profilį…
+	Load Gradients…	Įkelti gradientus…
+	Log (*.TXT)	Žurnalas (*.TXT)
+	Log Errors to File	Įrašyti klaidas į failą
+	Lookup	LUT tipas
+	Mac	Mac
+	Malayalam	Malajalių
+	Mandala Symmetry	Mandala simetrija
+	Marathi	Maratų
+	Mask Color	Kaukės spalva
+	Mask…	Kaukė…
+	Match Best Profile	Parinkti tinkamiausią profilį
+	Matte Paper	Matinis popierius
+	Max distance from path	Didžiausias atstumas nuo kontūro
+	Maximum scale factor	Didžiausias mastelio koeficientas
+	Merge Clipping Mask	Sujungti iškirpimo kaukę
+	Minimum scale factor	Mažiausias mastelio koeficientas
+	Mixer Brush tool	Maišymo teptuko įrankis
+	Monitor Color	Monitoriaus spalva
+	More properties	Daugiau savybių
+	New Artboard	Nauja darbo sritis
+	New Gradient…	Naujas gradientas…
+	New Workflow Preset	Naujas darbo eigos išankstinis nustatymas
+	New Workflow Preset…	Nauja darbo eigos išankstinė nuostata…
+	No Cursor While Painting	Piešiant nerodyti žymeklio
+	No brushed area to subtract from. Turn off Remove after each stroke to brush one first.	Nėra teptuku pažymėtos srities, iš kurios būtų galima atimti. Pirmiausia nubrėžkite sritį išjungę parinktį „Pašalinti po kiekvieno brūkštelėjimo“.
+	No characters are selected	Nepasirinkta jokių simbolių
+	No file has been selected	Nepasirinktas joks failas
+	No layer comp is selected or applied, so nothing was exported.	Nepasirinkta ir nepritaikyta jokia sluoksnių kompozicija, todėl niekas neeksportuota.
+	No more found, one replacement made.	Daugiau atitikmenų nerasta; atliktas 1 pakeitimas.
+	No more found, {count} replacements made.	Daugiau atitikmenų nerasta; atlikta pakeitimų: {count}.
+	No pattern to preview	Nėra rašto, kurį būtų galima peržiūrėti
+	No pixels are more than 50% selected. The selection edges will not be visible.	Nė vienas pikselis nepažymėtas daugiau kaip 50 %, todėl pažymėtos srities kraštai nebus matomi.
+	No sky was detected	Dangus neaptiktas
+	No text is being edited	Šiuo metu tekstas neredaguojamas
+	No tool presets are defined for the current tool.	Dabartiniam įrankiui nenustatyta jokių išankstinių nustatymų.
+	None found, no replacements made.	Nieko nerasta, pakeitimų neatlikta.
+	Normal Brush Tip	Įprastas teptuko antgalis
+	North America General Purpose 2	Šiaurės Amerika – bendrosios paskirties 2
+	North America Newspaper	Šiaurės Amerika – laikraščių
+	North America Prepress 2	Šiaurės Amerika – spaudos paruošimo 2
+	North America Web/Internet	Šiaurės Amerika – žiniatinklis / internetas
+	Norwegian (Bokmål)	Norvegų (bukmolas)
+	Norwegian (Nynorsk)	Norvegų (nynorsk)
+	Odia	Odijų
+	Offset between rows	Poslinkis tarp eilučių
+	Only 8 bits can be read so far	Kol kas galima nuskaityti tik 8 bitus
+	Other Cursor	Kitas žymeklis
+	Other Cursors	Kiti žymekliai
+	Other tools show a crosshair as the pointer.	Kiti įrankiai žymeklį rodo kaip kryželį.
+	Other tools show their tool icon as the pointer.	Kiti įrankiai žymeklį rodo kaip savo įrankio piktogramą.
+	Overlay Options	Perdangos parinktys
+	Painting Cursor	Piešimo žymeklis
+	Painting Cursors	Piešimo žymekliai
+	Painting tools show a crosshair as the pointer.	Piešimo įrankiai žymeklį rodo kaip kryželį.
+	Painting tools show their tool icon as the pointer.	Piešimo įrankiai žymeklį rodo kaip savo įrankio piktogramą.
+	Palette	Paletė
+	Pattern Name	Rašto pavadinimas
+	Pattern Scale	Rašto mastelis
+	Pattern preview	Rašto peržiūra
+	Pattern rotate angle	Rašto pasukimo kampas
+	Pattern spacing	Tarpai tarp rašto elementų
+	Pattern translation along height	Rašto poslinkis pagal aukštį
+	Pattern translation along width	Rašto poslinkis pagal plotį
+	Persian	Persų
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	Įvykus grafikos klaidai, PhotoCraft nepavyko išsaugoti neišsaugoto darbo atkūrimui. Išsaugokite jį patys.
+	Picture Frame can't draw on this layer because the layer is locked.	Paveikslėlio rėmelio įrankis negali piešti šiame sluoksnyje, nes jis užrakintas.
+	Place Along Path	Išdėstyti palei kontūrą
+	Please select the lens profile (LCP) to apply.	Pasirinkite taikytiną objektyvo profilį (LCP).
+	Please specify destination.	Nurodykite paskirties vietą.
+	Polish	Lenkų
+	Portuguese (Brazil)	Portugalų (Brazilija)
+	Portuguese (Portugal)	Portugalų (Portugalija)
+	Preset options	Išankstinio nustatymo parinktys
+	Preview (Alt+P)	Peržiūra (Alt+P)
+	Preview off	Peržiūra išjungta
+	Preview on	Peržiūra įjungta
+	Printer Profile	Spausdintuvo profilis
+	Projection	Projekcija
+	Punjabi	Pandžabų
+	RAW color profile unavailable	RAW spalvų profilis nepasiekiamas
+	Radial Symmetry	Radialinė simetrija
+	Random Fill	Atsitiktinis užpildymas
+	Range of colors to fill	Užpildomų spalvų diapazonas
+	Raw Options	RAW parinktys
+	Raw Options is already open	RAW parinkčių langas jau atvertas
+	Rec. 2020	Rec. 2020
+	Red Filter	Raudonas filtras
+	Relinked Smart Object	Iš naujo susietas išmanusis objektas
+	Remember to disable the printer's color management in the print settings dialog box.	Nepamirškite spausdinimo nuostatų dialogo lange išjungti spausdintuvo spalvų valdymo.
+	Remember to enable the printer's color management in the print settings dialog box.	Nepamirškite spausdinimo nuostatų dialogo lange įjungti spausdintuvo spalvų valdymo.
+	Remove background	Pašalinti foną
+	Rendering Intent	Atvaizdavimo būdas
+	Replace Adjustment	Pakeisti koregavimą
+	Replace Existing Data Sets	Pakeisti esamus duomenų rinkinius
+	Replace Layer Mask?	Pakeisti sluoksnio kaukę?
+	Replace Vector Mask?	Pakeisti vektorinę kaukę?
+	Replace the Shape's Path?	Pakeisti figūros kontūrą?
+	Replaced Smart Object contents	Išmaniojo objekto turinys pakeistas
+	Reset All Warning Dialogs	Iš naujo nustatyti visus įspėjimų dialogo langus
+	Reset Depth	Atkurti gylį
+	Reset {}	Atkurti {}
+	Restore default settings?	Atkurti numatytąsias nuostatas?
+	Restore the defaults for every tool?	Atkurti visų įrankių numatytąsias nuostatas?
+	Retain When Saving	Išsaugant išlaikyti
+	Return this adjustment to its default settings.	Grąžinti šio koregavimo numatytąsias nuostatas.
+	Ring spacing	Žiedų tarpai
+	Romanian	Rumunų
+	Rotate pattern	Pasukti raštą
+	Russian	Rusų
+	Save Dialog File Format Options	Įrašymo dialogo lango failų formatų parinktys
+	Save this document to apply your changes to the smart object in "{name}".	Įrašykite šį dokumentą, kad jūsų pakeitimai būtų pritaikyti išmaniajam objektui faile „{name}“.
+	Saved RGB profile unavailable	Išsaugotas RGB profilis nepasiekiamas
+	Scale progression	Mastelio kitimo seka
+	Script Alert	Scenarijaus įspėjimas
+	Search All Layers	Ieškoti visuose sluoksniuose
+	Search All Layers is not available while editing type	Paieška visuose sluoksniuose negalima redaguojant tekstą
+	Search for tools, help, and more	Ieškoti įrankių, žinyno ir kt.
+	Segment Count:	Segmentų skaičius:
+	Select File…	Pasirinkti failą…
+	Selection mode	Pažymėjimo režimas
+	Serbian	Serbų
+	Set Auto Rotation	Nustatyti automatinį pasukimą
+	Set Data Points…	Nustatyti matavimo taškus…
+	Set Frame stroke type	Nustatyti rėmelio kontūro tipą
+	Set Frame stroke width	Nustatyti rėmelio kontūro plotį
+	Set align type for stroke	Nustatyti kontūro lygiavimo tipą
+	Set opacity for fill	Nustatyti užpildo nepermatomumą
+	Set radius of rounded corners	Nustatyti užapvalintų kampų spindulį
+	Set selection preview overlay opacity.	Nustatyti pažymėtos srities peržiūros perdangos nepermatomumą.
+	Set source for fill area	Nustatyti užpildymo srities šaltinį
+	Set text color	Nustatyti teksto spalvą
+	Shape preview	Figūros peržiūra
+	Shift adds to the selection; with the button up it constrains a straight segment.	Shift prideda prie pažymėtos srities; atleidus mygtuką apribojamas tiesus segmentas.
+	Shift and Alt change the move options.	Shift ir Alt keičia perkėlimo parinktis.
+	Shift and Option change the move options.	Shift ir Option keičia perkėlimo parinktis.
+	Shift constrains it to 45 degree steps.	Shift apriboja judėjimą 45 laipsnių žingsniais.
+	Show Brush Leash While Smoothing	Glodinant rodyti potėpio vedimo liniją
+	Show Contextual Task Bar	Rodyti kontekstinę užduočių juostą
+	Show Crosshair in Brush Tip	Teptuko galiuke rodyti kryželį
+	Show Inactive Artboard Guides	Rodyti neaktyvių darbo sričių gaires
+	Show Only Crosshair While Painting	Piešiant rodyti tik kryželį
+	Show all objects	Rodyti visus objektus
+	Show all objects (hold N to toggle preview mode)	Rodyti visus objektus (laikykite N, kad perjungtumėte peržiūros režimą)
+	Show count group	Rodyti skaičiavimo grupę
+	Show or hide this adjustment layer.	Rodyti arba slėpti šį koregavimo sluoksnį.
+	Show previously dismissed warning dialogs again?	Ar vėl rodyti anksčiau atmestus įspėjimų dialogo langus?
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.	Potėpio metu rodomas tik kryželis, todėl dideli teptukai veikia sklandžiau.
+	Sidecars	Papildomi XMP failai
+	Size (bytes)	Dydis (baitais)
+	Skip All	Praleisti viską
+	Skip symbol rotation	Praleisti simbolio pasukimą
+	Slovak	Slovakų
+	Slovenian	Slovėnų
+	Smoothes edge transition	Išlygina krašto perėjimą
+	Some file formats cannot be disabled	Kai kurių failų formatų negalima išjungti
+	Spanish	Ispanų
+	Spiral	Spiralė
+	Star Ratio	Žvaigždės proporcija
+	Stop for Errors	Sustabdyti aptikus klaidų
+	Strong Blue Filter	Stiprus mėlynas filtras
+	Strong Red Filter	Stiprus raudonas filtras
+	Subtract Transparency Mask	Atimti skaidrumo kaukę
+	Subtract from brushed area	Atimti iš teptuku pažymėtos srities
+	Swatch color	Spalvos pavyzdys
+	Swedish	Švedų
+	Symmetry Fill	Simetriškas užpildymas
+	Symmetry type	Simetrijos tipas
+	System temp folder: {path}	Sistemos laikinųjų failų aplankas: {path}
+	Tab Group	Skirtukų grupė
+	Table Order	Lentelės tvarka
+	Tamil	Tamilų
+	Telugu	Telugų
+	Template Folder	Šablonų aplankas
+	Text Anti-aliasing	Teksto glodinimas
+	Text File (*.TXT)	Tekstinis failas (*.TXT)
+	Text Orientation	Teksto orientacija
+	Thai	Tajų
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	Kol šis dialogo langas atvertas, suaktyvintas liniuotės įrankis. Juo galite išmatuoti pikselių ilgį, kurį naudosite masteliui nustatyti.
+	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	Taškinio retušavimo teptukas automatiškai parenka pikselius ir vienu veiksmu pašalina dėmę. Norėdami šaltinį nustatyti rankiniu būdu, naudokite retušavimo teptuką.
+	The active document changed. Return to the original document or reopen the dialog.	Aktyvus dokumentas pasikeitė. Grįžkite į pradinį dokumentą arba iš naujo atverkite dialogo langą.
+	The brush outline marks the whole area the brush covers.	Teptuko kontūras rodo visą jo dengiamą plotą.
+	The brush outline marks where the brush paints at half strength.	Teptuko kontūras rodo sritį, kurioje teptukas piešia puse stiprumo.
+	The color of the line that joins a smoothed stroke to the pointer.	Glodinamo potėpio ir žymeklio jungties linijos spalva.
+	The color of the preview shown while you edit a brush.	Peržiūros spalva, rodoma redaguojant teptuką.
+	The data set file is not valid UTF-8	Duomenų rinkinio failas nėra tinkamai užkoduotas UTF-8
+	The document changed. Choose the image mode again.	Dokumentas pasikeitė. Dar kartą pasirinkite vaizdo režimą.
+	The document changed. Drag the mask again to replace it.	Dokumentas pasikeitė. Dar kartą vilkite kaukę, kad ją pakeistumėte.
+	The document this question was about is no longer the active document, so nothing was cropped.	Dokumentas, apie kurį buvo klausiama, nebėra aktyvus, todėl vaizdas nebuvo apkirptas.
+	The picker did not return a data file.	Parinkiklis nepateikė duomenų failo.
+	The saved RAW color profile is unavailable. The image opened in Display P3.	Išsaugotas RAW spalvų profilis nepasiekiamas. Vaizdas atvertas naudojant „Display P3“.
+	The selected file must be a path or file name.	Pasirinktas failas turi būti kelias arba failo pavadinimas.
+	The selected path is not valid Unicode.	Pasirinktame kelyje yra netinkamų „Unicode“ simbolių.
+	The shortcut '{letter}' is already in use by {command}.	Spartusis klavišas „{letter}“ jau priskirtas komandai {command}.
+	The system color picker could not open, so the built-in Color Picker is shown.	Nepavyko atverti sistemos spalvų parinkiklio, todėl rodomas integruotasis spalvų parinkiklis.
+	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	Teksto sluoksnis „{name}“ yra paslėptas, todėl jo negalima ieškoti. Ar praleisti paslėptą sluoksnį ir tęsti paiešką?
+	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?	Teksto sluoksnis „{name}“ yra užrakintas, todėl jo negalima ieškoti. Ar praleisti užrakintą sluoksnį ir tęsti paiešką?
+	The tool preset changed. Select it again to delete it.	Įrankio išankstinis nustatymas pasikeitė. Pasirinkite jį dar kartą, kad galėtumėte ištrinti.
+	The value entered is not a valid number.	Įvesta reikšmė nėra tinkamas skaičius.
+	The video layer changed before it could be converted.	Vaizdo įrašo sluoksnis pasikeitė dar prieš jį konvertuojant.
+	There are no measurement data points currently enabled for the {source}.	Šiuo metu neįjungti jokie {source} matavimo taškai.
+	There is no color to sample at this point in this tile.	Šiame plytelės taške nėra spalvos mėginiui paimti.
+	This command is unavailable while a Perspective Crop is pending.	Ši komanda nepasiekiama, kol laukia perspektyvinis apkirpimas.
+	This data set encoding is not supported yet.	Ši duomenų rinkinio koduotė dar nepalaikoma.
+	This key is free, but an action can be given it too, and then the action runs instead of this command.	Šis klavišas laisvas, tačiau jam taip pat galima priskirti veiksmą. Tokiu atveju bus vykdomas veiksmas, o ne ši komanda.
+	This layer uses a font that is not installed.	Šiame sluoksnyje naudojamas neįdiegtas šriftas.
+	This selection isn't available in Quick Mask mode. Leave Quick Mask first.	Šios pažymėtos srities negalima naudoti sparčiosios kaukės režimu. Pirmiausia išjunkite šį režimą.
+	This step plays with the remembered Content-Aware Fill settings, and their Custom sampling area isn't remembered. Fill once with Auto or Rectangular sampling in Content-Aware Fill, then play it again.	Šis veiksmas naudoja įsimintas užpildymo pagal turinį nuostatas, tačiau pasirinktinė mėginių ėmimo sritis neišsaugoma. Pirmiausia vieną kartą užpildykite sritį naudodami automatinę arba stačiakampę mėginių ėmimo sritį, tada paleiskite veiksmą dar kartą.
+	This tool has no options.	Šis įrankis neturi parinkčių.
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	Norėdami pakeisti spartųjį klavišą, pasirinkite keistiną rinkinį arba sukurkite jo kopiją naudodami „Naujas rinkinys“. Spustelėkite komandos spartųjį klavišą, paspauskite norimus klavišus, tada pasirinkite „Priimti“ arba paspauskite Enter. Mygtukas „Gerai“ išsaugo rinkinį.
+	Toggle the Clone Source panel	Rodyti arba slėpti klonavimo šaltinio skydelį
+	Top align text	Lygiuoti tekstą viršuje
+	Transforming a video layer requires converting it to a smart object layer.	Norint transformuoti vaizdo įrašo sluoksnį, jį reikia konvertuoti į išmaniojo objekto sluoksnį.
+	Tree can't draw on this layer because the layer is locked.	Medžio įrankis negali piešti šiame sluoksnyje, nes jis užrakintas.
+	Turkish	Turkų
+	Ukrainian	Ukrainiečių
+	Urdu	Urdu
+	Use First Column For Data Set Names	Naudoti pirmąjį stulpelį duomenų rinkinių pavadinimams
+	Use Legacy Channel Shortcuts	Naudoti senuosius kanalų sparčiuosius klavišus
+	Use Legacy Undo Shortcuts	Naudoti senuosius atšaukimo sparčiuosius klavišus
+	Use sidecars, write only on Done	Naudoti papildomus XMP failus, įrašyti tik paspaudus „Atlikta“
+	Use the mouse to create a new custom Frame	Pele sukurkite naują pasirinktinį rėmelį
+	Use the mouse to create a new elliptical Frame	Pele sukurkite naują elipsinį rėmelį
+	Use the mouse to create a new polygonal Frame	Pele sukurkite naują daugiakampį rėmelį
+	Use the mouse to create a new rectangular Frame	Pele sukurkite naują stačiakampį rėmelį
+	Use the mouse to create a new triangular Frame	Pele sukurkite naują trikampį rėmelį
+	Use transparency when blending patch	Lopant sritį naudoti skaidrumą
+	Using the first column for data set names is not supported yet.	Pirmojo stulpelio naudojimas duomenų rinkinių pavadinimams dar nepalaikomas.
+	Value	Reikšmė
+	Vietnamese	Vietnamiečių
+	View previous state	Peržiūrėti ankstesnę būseną
+	Western	Vakarų
+	Whether to show inactive Artboard guides	Ar rodyti neaktyvių darbo sričių gaires
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	Glodinant potėpis atsilieka nuo žymeklio, o jį su žymekliu jungia vedimo linija.
+	Whole Word Only	Tik visas žodis
+	Width (pixels)	Plotis (pikseliais)
+	Yellow Filter	Geltonas filtras
+	clone stamp tool	Klonavimo antspaudo įrankis
+	healing brush	Atkūrimo teptukas
+	no document open	Neatvertas joks dokumentas
+	not a Contact Sheet II settings file	Tai ne „Contact Sheet II“ nuostatų failas
+	paint bucket	Užpildymo įrankis
+	px	px
+	spot healing brush	Taškinio atkūrimo teptukas
+	the document has only the Background layer	dokumente yra tik fono sluoksnis
+	the layer is locked	sluoksnis užrakintas
+	the layer is locked, so Content-Aware Fill cannot fill it	sluoksnis užrakintas, todėl užpildymo pagal turinį įrankis negali jo užpildyti
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it	sluoksnio grupė užrakinta, todėl užpildymo pagal turinį įrankis negali į ją įtraukti naujo sluoksnio
+	too large	per didelis
+	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{char} yra netinkamas spartusis klavišas. Įrankių spartiesiems klavišams galima naudoti tik A–Z raides.
+	{file} is not a gradient library (.grd)	{file} nėra gradientų biblioteka (.grd)
+	{name} could not be read as an ICC profile: {error}	Nepavyko nuskaityti „{name}“ kaip ICC profilio: {error}
+	{name} is not an abstract profile.	„{name}“ nėra abstraktusis profilis.
+	{name} moved to {group}, position {position}.	„{name}“ perkeltas į grupę {group}, vieta {position}.
+	{name} moved to {list}, position {position}.	„{name}“ perkeltas į sąrašą {list}, vieta {position}.
+	{preset}, {tool}	{preset}, {tool}
+	°	°
+	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?	„{name}“ neeksportuotas: nerastas jį pakeičiantis failas. Ar eksportuoti likusius duomenų rinkinius?
