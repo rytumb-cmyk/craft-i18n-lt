@@ -5143,3 +5143,140 @@ shape	Appearance	Išvaizda
 	Customize Save Dialog File Formats…	Tinkinti įrašymo dialogo failų formatus…
 	Convert to Frame	Konvertuoti į rėmelį
 	Artboard Names	Darbo sričių pavadinimai
+
+# Papildyta pagal PhotoCraft v0.24.4 (2026-12-09): trūkstami sąsajos įrašai.
+	A picked document is no longer a grayscale document of the same size.	Pasirinktas dokumentas nebėra tokio paties dydžio pilkų atspalvių dokumentas.
+	A picked document is no longer open.	Pasirinktas dokumentas jau užvertas.
+	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded source; format-specific features may change.	AI, PDF ir EPS turinys bus redaguojamas kaip SVG. Išsaugojus bus pakeistas įterptasis šaltinis; konkretaus formato funkcijos gali pasikeisti.
+	Align bottom edges	Sulygiuoti apatinius kraštus
+	Align top edges	Sulygiuoti viršutinius kraštus
+	Align vertical centers	Sulygiuoti vertikalius centrus
+	Auto-nest Layers	Automatiškai įdėti sluoksnius į grupes
+	Auto-size Canvas	Automatiškai pritaikyti drobės dydį
+	Background (default)	Fonas (numatytasis)
+	Background (default):	Fonas (numatytasis):
+	Baseline ("Standard")	Pagrindinė linija („Standartinė“)
+	Center the gradient (offset 0, 0)	Centruoti gradientą (poslinkis 0, 0)
+	Channel Options…	Kanalo parinktys…
+	Choose executable…	Pasirinkti vykdomąjį failą…
+	Choose the application used to edit this SVG:	Pasirinkite programą, kuria bus redaguojamas šis SVG:
+	Clear aspect ratio values	Išvalyti kraštinių santykio reikšmes
+	Click to fill similar colors	Spustelėkite, kad užpildytumėte panašias spalvas
+	Click to restore the current color	Spustelėkite, kad atkurtumėte dabartinę spalvą
+	Click to sample the foreground color  ·  {key}-click for background	Spustelėkite, kad paimtumėte priekinio plano spalvą · {key}+spustelėjimas – fono spalvai
+	Consolidate All to Here	Sutraukti visus čia
+	Content-aware fill	Turinį atitinkantis užpildymas
+	Could not transform because the layer is locked.	Nepavyko transformuoti, nes sluoksnis užrakintas.
+	DDS Import	DDS importavimas
+	Determines if pixel data outside the crop box is retained or deleted	Nurodo, ar už apkirpimo srities esantys pikselių duomenys išsaugomi, ar ištrinami
+	Displays pop-up help for the fill methods	Rodo iškylantįjį užpildymo metodų žinyną
+	Distribute Heights	Tolygiai paskirstyti aukščius
+	Distribute horizontally	Tolygiai paskirstyti horizontaliai
+	Distribute vertically	Tolygiai paskirstyti vertikaliai
+	Distribute Widths	Tolygiai paskirstyti pločius
+	Do not append "copy" to filename when saving a copy	Išsaugant kopiją prie failo pavadinimo nepridėti žodžio „kopija“
+	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} center) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	Tempdami nubrėžkite apkirpimo sritį · tempkite jos viduje, kad perkeltumėte · tempkite kraštus, kad keistumėte dydį ({ratio} santykis, {centre} centras) · tarpo klavišas perkelia braižant · rodyklės pastumia · X sukeičia orientaciją · {commit} patvirtina · Esc atšaukia
+	Drag around the center to rotate the view  ·  Shift constrains to 15°	Tempkite aplink centrą, kad pasuktumėte rodinį · Shift apriboja sukimą 15° žingsniais
+	Edit SVG Smart Object	Redaguoti SVG išmanųjį objektą
+	Fill options	Užpildymo parinktys
+	Fill the expanded area with your background color or transparent pixels	Išplėstą sritį užpildyti fono spalva arba skaidriais pikseliais
+	Flip vertically	Apversti vertikaliai
+	Generator enabled	Generatorius įjungtas
+	Gradient-corrected interpolation: sharp and fast, with some color fringing on fine detail.	Gradientais koreguojama interpoliacija: ryški ir greita, tačiau smulkiose detalėse gali atsirasti spalvinių pakraščių.
+	Hide bar	Slėpti juostą
+	Hirakawa–Parks: the cleanest edges and the least color fringing, the slowest.	Hirakawa–Parks: švariausi kraštai ir mažiausiai spalvinių pakraščių, tačiau lėčiausias metodas.
+	How expanded crop area gets filled	Kaip užpildoma išplėsta apkirpimo sritis
+	How the camera's color filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	Kaip atkuriama fotoaparato spalvų filtro mozaika. Metodas pritaikomas atveriant failą; peržiūroje rodomas metodas, naudotas failui atverti.
+	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Netinkama skaitinė reikšmė. Reikia sveikojo skaičiaus nuo {min}% iki {max}%. Įrašyta ankstesnė reikšmė.
+	Keep Relative Position During Layer Reordering	Pertvarkant sluoksnius išlaikyti santykinę jų padėtį
+	Load transparency as alpha channel	Įkelti skaidrumą kaip alfa kanalą
+	Loaded RAW Develop settings from {file} ({n} not supported)	RAW dorojimo nuostatos įkeltos iš {file} ({n} nepalaikoma)
+	Make Shape	Paversti figūra
+	Memory usage percent	Atminties naudojimas procentais
+	Mipmaps as separate layers	Mip lygmenys kaip atskiri sluoksniai
+	More options	Daugiau parinkčių
+	Move bar	Perkelti juostą
+	Move Down	Perkelti žemyn
+	Move to New Window	Perkelti į naują langą
+	Move Toolbar to the Left	Perkelti įrankių juostą į kairę
+	Move Toolbar to the Right	Perkelti įrankių juostą į dešinę
+	Move Up	Perkelti aukštyn
+	New Document…	Naujas dokumentas…
+	New file	Naujas failas
+	Not a web color: click for the nearest web color	Tai nėra žiniatinklio spalva: spustelėkite, kad pasirinktumėte artimiausią žiniatinklio spalvą
+	Not enough grayscale documents for this mode.	Šiam režimui nepakanka pilkų atspalvių dokumentų.
+	On your computer	Jūsų kompiuteryje
+	Open a document to select a color range.	Atverkite dokumentą, kad galėtumėte pasirinkti spalvų diapazoną.
+	Open cancelled	Atvėrimas atšauktas
+	Open Document…	Atverti dokumentą…
+	Open failed: {error}	Nepavyko atverti: {error}
+	Other application	Kita programa
+	Out of gamut for printing: click for the nearest printable color	Už spausdinamų spalvų aprėpties ribų: spustelėkite, kad pasirinktumėte artimiausią spausdinamą spalvą
+	Pause For	Pristabdyti
+	PhotoCraft (internal editor)	PhotoCraft (vidinė rengyklė)
+	Pick a different document for each channel.	Kiekvienam kanalui pasirinkite skirtingą dokumentą.
+	Pin bar position	Fiksuoti juostos padėtį
+	Playback Options…	Atkūrimo parinktys…
+	Plugins	Papildiniai
+	RAW Defaults	RAW numatytosios nuostatos
+	RAW Develop	RAW dorojimas
+	RAW Develop ({name})	RAW dorojimas ({name})
+	RAW Develop Filter	RAW dorojimo filtras
+	RAW Develop Filter ({layer})	RAW dorojimo filtras ({layer})
+	Recently Used Colors	Neseniai naudotos spalvos
+	Remember to turn off the printer's own color management in Print Settings…	Nepamirškite spausdinimo nuostatose išjungti paties spausdintuvo spalvų valdymo…
+	Reset bar position	Atkurti pradinę juostos padėtį
+	Reset the crop box, image rotation, and aspect ratio settings	Atkurti apkirpimo srities, vaizdo pasukimo ir kraštinių santykio nuostatas
+	Reveal in Explorer	Rodyti failų naršyklėje
+	Sample content from part of the image and use it to fill a small area	Paimti turinį iš vaizdo srities ir juo užpildyti nedidelį plotą
+	Save Full-Size Composite in .pcraft Files	.pcraft failuose išsaugoti viso dydžio sujungtą vaizdą
+	Save the settings to each raw's sidecar without opening it	Išsaugoti nuostatas prie kiekvieno RAW failo esančiame šalutiniame faile jo neatveriant
+	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.	Išsaugoti atvertame SVG faile. Kiekvienas išsaugotas pakeitimas PhotoCraft programoje tampa atskiru atšaukimo žingsniu.
+	Scratch Size Limit (MB, 0 = No Limit)	Laikinojo disko dydžio riba (MB, 0 = neribojama)
+	Select a preset aspect ratio or crop size	Pasirinkite iš anksto nustatytą kraštinių santykį arba apkirpimo dydį
+	Set the aspect ratio for the crop box	Nustatyti apkirpimo srities kraštinių santykį
+	Set the overlay options for the Crop Tool	Nustatyti apkirpimo įrankio perdangos parinktis
+	Shapes can't use patterns yet	Figūroms kol kas negalima naudoti raštų
+	Shrinkwrap Canvas on Save	Išsaugant pritaikyti drobės dydį pagal turinį
+	Skip transform when placing	Įdedant praleisti transformaciją
+	Specify Channels:	Nurodykite kanalus:
+	Stop Color	Pabaigos spalva
+	Stop syncing this Smart Object	Neb sinchronizuoti šio išmaniojo objekto
+	SVG editor opened. Save the SVG to update this Smart Object.	Atverta SVG rengyklė. Išsaugokite SVG, kad atnaujintumėte šį išmanųjį objektą.
+	The fastest and the softest, with color fringing on fine detail.	Greičiausias ir švelniausias metodas, tačiau smulkiose detalėse atsiranda spalvinių pakraščių.
+	This Layer:	Šis sluoksnis:
+	Transparent (default)	Skaidrus (numatytasis)
+	Updates wait while another document or an editing dialog is active.	Atnaujinimai laukiama, kol aktyvus kitas dokumentas arba redagavimo dialogo langas.
+	{name} ({width} × {height})	{name} ({width} × {height})
+	{n} mip level|{n} mip levels	{n} mip lygmuo|{n} mip lygmenų
+	Import Conversion Report	Importavimo konvertavimo ataskaita
+	Import-time outcomes. Editing uses native PhotoCraft rules.	Importavimo rezultatai. Redaguojant taikomos savosios PhotoCraft taisyklės.
+	A newer report format is retained. Its details cannot be displayed.	Išsaugotas naujesnio formato ataskaitos failas. Jo išsamios informacijos parodyti negalima.
+	No conversion report was recorded.	Konvertavimo ataskaita nebuvo įrašyta.
+	No entries on this page.	Šiame puslapyje įrašų nėra.
+	Layer mask	Sluoksnio kaukė
+	Source item	Šaltinio elementas
+	{first}–{last} of {total}	{first}–{last} iš {total}
+	Native equivalent	Savąjį atitikmenį
+	Native approximation	Savasis apytikslis atitikmuo
+	Retained, not applied	Išsaugota, bet nepritaikyta
+	Nonessential data skipped	Nebūtini duomenys praleisti
+	Unknown outcome	Nežinomas rezultatas
+	Native rules	Savosios taisyklės
+	Native capability limit	Savosios funkcijos apribojimas
+	Conversion not implemented	Konvertavimas neįgyvendintas
+	Resource unavailable	Išteklius nepasiekiamas
+	Invalid optional data	Netinkami papildomi duomenys
+	Retention limit	Išsaugojimo riba
+	Precision conversion	Tikslusis konvertavimas
+	Unknown reason	Nežinoma priežastis
+	Native layer {id} (removed; historical reference)	Savasis sluoksnis {id} (pašalintas; istorinė nuoroda)
+	Native layer: {name}	Savasis sluoksnis: {name}
+	Alpha Percentile	Alfa procentilis
+	Alpha Weighted	Svertinis alfa
+	Color Percentile	Spalvos procentilis
+	Connectivity	Junglumas
+	Disc	Diskas
+	Each	Kiekvienas
+	The saved panel layout could not be restored.	Nepavyko atkurti išsaugoto skydelių išdėstymo.
+	It has been preserved. Editing panels or resetting the workspace will replace it.	Jis išsaugotas. Redaguojant skydelius arba atkuriant darbo sritį, jis bus pakeistas.
