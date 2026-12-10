@@ -3155,7 +3155,7 @@ curves	Smooth	Glotnus
 	Show the layer's effects  (⌥-click: all layers)	Rodyti sluoksnio efektus (⌥-spustelėjimas – visų sluoksnių efektus)
 cameraRaw	Blacks	Juodi tonai
 cameraRaw	Masking	Maskavimas
-@id@id	edit.stroke	Kontūras…
+@id	edit.stroke	Kontūras…
 @id	edit.transform.scale	Keisti mastelį
 cameraRaw	Luminance	Šviesis
 cameraRaw	Color	Spalva
