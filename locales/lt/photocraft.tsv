@@ -4332,3 +4332,17 @@ shape	Appearance	Išvaizda
 	Quick Mask Options	Greitosios kaukės parinktys
 	Layer Mask Display Options	Sluoksnio kaukės rodymo parinktys
 	New Spot Channel	Naujas taškinės spalvos kanalas
+	Loaded RAW Develop settings from {file}	Įkelti RAW dorojimo nustatymai iš {file}
+	Click and drag to adjust the satin effect.	Spustelėkite ir vilkite, kad koreguotumėte satino efektą.
+	no destination document	nėra paskirties dokumento
+	The destination document is no longer open. Choose another one.	Paskirties dokumentas jau užvertas. Pasirinkite kitą dokumentą.
+	Duplicate Group	Dubliuoti grupę
+	Duplicate:	Dublikatas:
+	As:	Kaip:
+	The document or selected layers changed. Choose Duplicate Layer again.	Dokumentas arba pasirinkti sluoksniai pasikeitė. Dar kartą pasirinkite „Dubliuoti sluoksnį“.
+	Remember to enable the printer's color management in the print settings dialog box.	Nepamirškite įjungti spausdintuvo spalvų valdymo spausdinimo nustatymų dialogo lange.
+	Remember to disable the printer's color management in the print settings dialog box.	Nepamirškite išjungti spausdintuvo spalvų valdymo spausdinimo nustatymų dialogo lange.
+	Color Handling	Spalvų apdorojimas
+	Printer Profile	Spausdintuvo profilis
+	Rendering Intent	Atvaizdavimo būdas
+	Scale (%)	Mastelis (%)
