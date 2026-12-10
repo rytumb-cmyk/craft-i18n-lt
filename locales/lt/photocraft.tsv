@@ -5602,3 +5602,45 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Atn
 	Images saved: {written}	Išsaugota vaizdų: {written}
 	Images saved: {written} of {count}. Could not be saved: {failed}	Išsaugota vaizdų: {written} iš {count}. Nepavyko išsaugoti: {failed}
 	Save Images stopped; the images saved before are kept	Vaizdų išsaugojimas sustabdytas; iki tol išsaugoti vaizdai palikti
+	Active Layers	Aktyvūs sluoksniai
+	Choose how the Patch tool fills a selection	Pasirinkite, kaip Lopymo įrankis užpildo pažymėtą sritį
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	Pasirinkite, ar Šalinimo įrankis gali naudoti generatyvinį DI. Automatinis režimas parenka tai pagal vaizdo sceną
+	Click outside the text to accept it; Escape, or Command and period, discard the edit.	Spustelėkite už teksto ribų, kad jį patvirtintumėte; paspaudus Escape arba Command ir tašką, pakeitimai atmetami.
+	Click outside the text to accept it; Escape, or Ctrl and period, discard the edit.	Spustelėkite už teksto ribų, kad jį patvirtintumėte; paspaudus Escape arba Ctrl ir tašką, pakeitimai atmetami.
+	Click outside the text, or press Escape, to accept it; Command and period discard the edit.	Spustelėkite už teksto ribų arba paspauskite Escape, kad patvirtintumėte; Command ir taškas atmeta pakeitimus.
+	Click outside the text, or press Escape, to accept it; Ctrl and period discard the edit.	Spustelėkite už teksto ribų arba paspauskite Escape, kad patvirtintumėte; Ctrl ir taškas atmeta pakeitimus.
+	Close All Other Groups	Užverti visas kitas grupes
+	Close This Group	Užverti šią grupę
+	Control how closely the patch preserves edges and texture	Nustatykite, kaip tiksliai lopas išsaugo kraštus ir tekstūrą
+	Control how much the patch color adapts to its surroundings	Nustatykite, kiek lopo spalva prisitaiko prie aplinkos
+	Copy Shape Attributes	Kopijuoti figūros atributus
+	Device	Įrenginys
+	Disable Layer Effects	Išjungti sluoksnio efektus
+	Duplicate Group…	Dubliuoti grupę…
+	Duplicate:	Dublikatas:
+	Embedded the linked Smart Object	Susietasis išmanusis objektas įterptas
+	Enable Layer Effects	Įjungti sluoksnio efektus
+	Erase only contiguous pixels	Trinti tik gretimus pikselius
+	Generative AI mode	Generatyvinio DI režimas
+	Generative AI off	Generatyvinis DI išjungtas
+	Generative AI on	Generatyvinis DI įjungtas
+	Generative AI processing	Generatyvinio DI apdorojimas
+	Hide Group	Slėpti grupę
+	Imported {profile}. It cannot be selected as a working space in Color Settings.	Importuotas {profile}. Jo negalima pasirinkti kaip darbinės spalvų erdvės spalvų nustatymuose.
+	Layer Cleanup	Sluoksnių valymas
+	Lock Group	Užrakinti grupę
+	May use generative AI	Gali naudoti generatyvinį DI
+	New Artboard from Layers	Nauja montažinė sritis iš sluoksnių
+	No Tool Presets Defined for Current Tool.	Dabartiniam įrankiui nenustatyta išankstinių įrankio nuostatų.
+	Open Other Groups	Atverti kitas grupes
+	Open This Group	Atverti šią grupę
+	Paste Shape Attributes	Įklijuoti figūros atributus
+	Pattern Angle	Rašto kampas
+	Show Group	Rodyti grupę
+	The selected components have no width or height to resize	Pasirinkti komponentai neturi pločio ar aukščio, kurį būtų galima keisti
+	The spacebar switches to the navigation tools.	Tarpo klavišas perjungia naršymo įrankius.
+	Tip cell	Patarimo langelis
+	Tool Preset Picker	Įrankio nuostatų parinkiklis
+	Use merged data to determine areas to erase	Naudoti sulietus duomenis trintinoms sritims nustatyti
+	White balance	Baltos spalvos balansas
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	Išmaniojo objekto turinys atvertas redaguoti; prieš konvertuodami užverkite turinio dokumentą (pirmiausia jį išsaugokite, kad išlaikytumėte pakeitimus)
