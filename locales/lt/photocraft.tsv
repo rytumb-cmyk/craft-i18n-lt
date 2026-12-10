@@ -4306,3 +4306,29 @@ shape	Appearance	Išvaizda
 	Cooling Filter (80)	Šaltų tonų filtras (80)
 	Cooling Filter (LBB)	Šaltų tonų filtras (LBB)
 	Cooling Filter (82)	Šaltų tonų filtras (82)
+	RAW Develop isn't open	RAW dorojimas neatidarytas
+	Preset options	Išankstinių nuostatų parinktys
+	White balance	Baltos spalvos balansas
+	Shape preview	Formos peržiūra
+	New Artboard from Layers	Nauja piešimo sritis iš sluoksnių
+	Imported {profile}. It cannot be selected as a working space in Color Settings.	Importuotas profilis {profile}. Jo negalima pasirinkti kaip darbinės spalvų erdvės spalvų nuostatose.
+	Scale Layer Effects	Sluoksnio efektų mastelio keitimas
+	Pattern Name	Rašto pavadinimas
+	Closed document	Užvertas dokumentas
+	Layer Comps To Files was successful.	Sluoksnių kompozicijų eksportavimas į failus sėkmingai baigtas.
+	Choose a displacement map	Pasirinkite poslinkio žemėlapį
+	Changing modes will discard an adjustment layer; change mode anyway?	Pakeitus režimą bus pašalintas koregavimo sluoksnis. Ar vis tiek pakeisti režimą?
+	No pixels are selected.	Nepasirinkta jokių pikselių.
+	No pixels are more than 50% selected. The selection edges will not be visible.	Nėra pikselių, kurie būtų pažymėti daugiau nei 50 %. Pažymėjimo kraštai nebus matomi.
+	Embedded the linked Smart Object	Susietasis išmanusis objektas įterptas
+	Commit or cancel the transform first	Pirmiausia patvirtinkite arba atšaukite transformaciją
+	the document has only the Background layer	dokumente yra tik fono sluoksnis
+	the layer is locked	sluoksnis užrakintas
+	the layer is locked, so Content-Aware Fill cannot fill it	sluoksnis užrakintas, todėl užpildymas pagal turinį negali jo užpildyti
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it	sluoksnio grupė užrakinta, todėl užpildymas pagal turinį negali į ją įtraukti sluoksnio
+	Could not complete your request because its group is locked	Nepavyko įvykdyti užklausos, nes grupė užrakinta
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	Atidarytas išmaniojo objekto turinys. Prieš konvertuodami užverkite turinio dokumentą (pirmiausia jį įrašykite, kad išsaugotumėte pakeitimus).
+	Channel Options	Kanalo parinktys
+	Quick Mask Options	Greitosios kaukės parinktys
+	Layer Mask Display Options	Sluoksnio kaukės rodymo parinktys
+	New Spot Channel	Naujas taškinės spalvos kanalas
