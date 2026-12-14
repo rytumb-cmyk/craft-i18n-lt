@@ -5602,3 +5602,11 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Atn
 	Images saved: {written}	Išsaugota vaizdų: {written}
 	Images saved: {written} of {count}. Could not be saved: {failed}	Išsaugota vaizdų: {written} iš {count}. Nepavyko išsaugoti: {failed}
 	Save Images stopped; the images saved before are kept	Vaizdų išsaugojimas sustabdytas; iki tol išsaugoti vaizdai palikti
+
+# Built-in pattern folders and names (PhotoCraft #18473 / #20956)
+	Geometric	Geometriniai raštai
+	Textures	Tekstūros
+	Diagonal Lines	Įstrižos linijos
+	Bricks	Plytos
+	Weave	Pynimas
+	Paper Noise	Popieriaus faktūra
