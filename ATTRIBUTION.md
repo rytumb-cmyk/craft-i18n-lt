@@ -904,3 +904,10 @@ reviewed these rows during the port. All 650 rows are listed as Drafts in
 (storytold/craft-i18n#730), drafted with AI assistance from the English labels
 in `craft-libs@823197fc` and the existing French terminology. Native-speaker
 review is not recorded.
+
+## PhotoCraft: Lithuanian catalog (#779)
+
+The Lithuanian PhotoCraft catalog was translated by Rytis Umbrasas with AI assistance (ChatGPT),
+working from the English source strings and the established Lithuanian terminology. The contributor
+is a native Lithuanian speaker and has reviewed terminology and selected entries; a complete,
+independent line-by-line native-speaker review of the entire catalog has not been completed.
