@@ -461,7 +461,7 @@
 	An ISO date ending in `T`, a clock with extra components, or a malformed fractional second is no longer read as a	ISO data, pasibaigianti raide `T`, laikrodis su papildomais komponentais arba netaisyklinga sekundės trupmeninė dalis nebelaikomi
 	an R6 Mark III with noise added at real ISO levels, the result at ISO 25600 is 2.2 to 2.7 dB closer to the original, and at	„R6 Mark III“ nuotraukoms, kuriose dirbtinai pridėta triukšmo pagal tikras ISO reikšmes, rezultatas ties ISO 25600 yra 2,2–2,7 dB artimesnis originalui, o ties
 	An uncompressed Leaf Aptus 22 MOS no longer opens as a dark, colourless picture of its sensor mosaic: it imports	Nesuspaustas „Leaf Aptus 22“ MOS failas nebeatveriamas kaip tamsus, bespalvis jutiklio mozaikos vaizdas: jis importuojamas
-	Analyzing the photo for AI masks…	Nuotrauka analizuojama ieškant DI maskių…
+	Analyzing the photo for AI masks…	Nuotrauka analizuojama ieškant DI kaukių…
 	Anchored to	Pririšta prie
 	and	ir
 	and `lightcraft-cli mcp --connect PORT` reaches it as before. LightCraft Nightly takes no agents in its window	o `lightcraft-cli mcp --connect PORT` prisijungia prie jo kaip ir anksčiau. „LightCraft Nightly“ savo lange agentų tokiu būdu
