@@ -4377,3 +4377,4 @@ shape	Appearance	Išvaizda
 	ICO export is limited to 256 × 256 pixels; reduce the export scale	ICO eksportuojamo vaizdo matmenys negali viršyti 256 × 256 pikselių. Sumažinkite eksportavimo mastelį.
 	image is too large for indexed PNG conversion; choose a smaller image size	Vaizdas per didelis, kad jį būtų galima konvertuoti į indeksuotą PNG. Pasirinkite mažesnį vaizdo dydį.
 	export canvas exceeds the render limit; choose a smaller canvas	Eksportuojama drobė viršija atvaizdavimo ribą. Pasirinkite mažesnę drobę.
+@id	language.name	Lietuvių
