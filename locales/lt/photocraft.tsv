@@ -1335,7 +1335,7 @@
 	Reset All to Defaults	Atkurti visus numatytuosius nustatymus
 	Import Shortcuts…	Importuoti sparčiuosius klavišus…
 	Load a keyboard shortcut set saved as .kys	Įkelti .kys faile išsaugotą sparčiųjų klavišų rinkinį
-	Imported {n} shortcuts from {file}. Click OK to keep them.	Importuota sparčiųjų klavišų derinių: {n} iš {file}. Spustelėkite Gerai, kad juos išsaugotumėte.
+	Imported {n} shortcuts from {file}. Click OK to keep them.	Iš {file} importuota {n} sparčiųjų klavišų derinių. Spustelėkite Gerai, kad juos išsaugotumėte.
 	{n} commands are not in PhotoCraft.	„PhotoCraft“ nėra šių komandų: {n}.
 	Keyboard shortcuts imported	Spartieji klavišai importuoti
 	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	Čia naudojamas sparčiųjų klavišų rinkinys {set}: {n} derinių skiriasi nuo numatytųjų. Juos galite peržiūrėti skiltyje Redagavimas › Spartieji klavišai; komanda „Atkurti numatytuosius“ panaikina šiuos pakeitimus.
@@ -3892,7 +3892,7 @@ navigator	Zoom	Mastelis
 	Save Contours…	Išsaugoti kontūrus…
 	Delete Contour	Ištrinti kontūrą
 	Loaded contours from {file}	Kontūrai įkelti iš {file}
-	Saved contours to {file}	Kontūrai išsaugoti į {file}
+	Saved contours to {file}	Kontūrai įrašyti į failą {file}
 	Show home recent files	Pradžios ekrane rodyti naujausius failus
 	Clear Brush Controls	Išvalyti teptuko valdiklius
 	Reset All Locked Settings	Atkurti visus užrakintus nustatymus
@@ -4332,7 +4332,7 @@ shape	Appearance	Išvaizda
 	Quick Mask Options	Greitosios kaukės parinktys
 	Layer Mask Display Options	Sluoksnio kaukės rodymo parinktys
 	New Spot Channel	Naujas taškinės spalvos kanalas
-	Loaded RAW Develop settings from {file}	Įkelti RAW dorojimo nustatymai iš {file}
+	Loaded RAW Develop settings from {file}	RAW apdorojimo nustatymai įkelti iš {file}
 	Click and drag to adjust the satin effect.	Spustelėkite ir vilkite, kad koreguotumėte satino efektą.
 	no destination document	nėra paskirties dokumento
 	The destination document is no longer open. Choose another one.	Paskirties dokumentas jau užvertas. Pasirinkite kitą dokumentą.
