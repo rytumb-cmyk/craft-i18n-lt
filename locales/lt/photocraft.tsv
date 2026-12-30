@@ -4402,3 +4402,41 @@ shape	Appearance	Išvaizda
 	Replace the current actions?	Pakeisti dabartinius veiksmus?
 	Append	Pridėti
 	Replace Actions	Pakeisti veiksmus
+@id	actions.name	Veiksmai
+@id	actions.empty	Įrašykite veiksmų seką, o tada atkurkite ją bet kuriame dokumente.
+@id	actions.recording	Įrašoma
+@id	actions.include	Įtraukti į atkūrimą: {row}
+@id	actions.includeTooltip	Įtraukti į atkūrimą
+@id	actions.dialog	Rodyti dialogo langą atkūrimo metu: {row}
+@id	actions.dialogTooltip	Rodyti dialogo langą atkūrimo metu
+@id	actions.stop	Sustabdyti atkūrimą / įrašymą
+@id	actions.record	Pradėti įrašymą
+@id	actions.play	Atkurti pažymėtą seką
+@id	actions.newSet	Kurti naują rinkinį
+@id	actions.newAction	Kurti naują veiksmą
+@id	actions.delete	Naikinti
+@id	actions.buttonMode	Mygtukų režimas
+@id	actions.rowMenu	Veiksmas
+@id	actions.saveSet	Išsaugoti rinkinį…
+@id	actions.menuNewAction	Naujas veiksmas…
+@id	actions.menuNewSet	Naujas rinkinys…
+@id	actions.duplicateSet	Dubliuoti rinkinį
+@id	actions.deleteSet	Naikinti rinkinį
+@id	actions.setOptions	Rinkinio parinktys…
+@id	actions.menuPlay	Atkurti
+@id	actions.menuRecord	Įrašyti
+@id	actions.duplicate	Dubliuoti
+@id	actions.actionOptions	Veiksmo parinktys…
+@id	actions.batch	Paketinis apdorojimas…
+@id	actions.keyboardShortcuts	Spartieji klavišai
+@id	actions.none	Nėra
+@id	actions.shift	Shift
+@id	actions.command	Command
+@id	actions.ctrl	Ctrl
+@id	actions.color	Spalva
+@id	actions.clearAllTitle	Išvalyti visus veiksmus
+@id	actions.clearAllQuestion	Išvalyti visus veiksmus?
+@id	actions.resetTitle	Atkurti veiksmus
+@id	actions.resetQuestion	Pakeisti dabartinius veiksmus?
+@id	actions.append	Pridėti
+@id	actions.replaceTitle	Pakeisti veiksmus
