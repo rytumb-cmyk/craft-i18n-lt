@@ -4935,3 +4935,16 @@ shape	Appearance	Išvaizda
 @id	keyboardShortcuts.modShift	Shift
 @id	keyboardShortcuts.theFileIsLargerThanA	Failas didesnis, nei leidžiama sparčiųjų klavišų rinkiniui.
 @id	keyboardShortcuts.thisSavedTextIsNotA	Šis įrašytas tekstas nėra spartusis klavišas ir nenaudojamas.
+@id	agents.intro	AI programos, pavyzdžiui, „Claude“, gali šiame lange atverti, redaguoti ir įrašyti dokumentus, kai „ArtCraft Launcher“ nustatymuose įjungta parinktis „Leisti DI agentams naudoti „Craft“ programas“. Prisijungti gali tik šiame kompiuteryje veikiančios programos.
+@id	agents.managed	Valdoma paleidimo parametrais (--control).
+@id	agents.starting	Užmezgamas agentų ryšys…
+@id	agents.off	Išjungta: įjunkite DI agentus „ArtCraft Launcher“ nustatymuose.
+@id	agents.controlPort	Valdymo prievadas
+@id	agents.portHint	0 parenka laisvą prievadą; DI programos jį randa automatiškai
+@id	agents.readRoot	Aplankas, iš kurio agentai gali atverti failus
+@id	agents.writeRoot	Aplankas, į kurį agentai gali įrašyti failus
+@id	agents.none	Nėra
+@id	agents.headless	Veikti be lango
+@id	agents.allowAgentControl	Leisti agentų valdymą
+@id	agents.notAllowed	Agentai negali prisijungti: nuostatų faile išjungta parinktis „Leisti agentų valdymą“.
+@plural	{n} step|{n} steps	{n} veiksmas|{n} veiksmai|{n} veiksmų
