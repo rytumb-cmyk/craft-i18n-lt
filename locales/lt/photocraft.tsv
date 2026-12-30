@@ -4614,3 +4614,162 @@ shape	Appearance	Išvaizda
 @id	filterGallery.deleteLayer	Naikinti efektų sluoksnį
 @id	filterGallery.visibilityOf	Matomumas: {row}
 @id	filterGallery.usesColors	Naudojamos priekinio plano ir fono spalvos.
+@id	rawDevelop.name	RAW apdorojimas
+@id	rawDevelop.nameFilter	RAW apdorojimo filtras
+@id	rawDevelop.open	Atverti
+@id	rawDevelop.done	Atlikta
+@id	rawDevelop.saveSettings	Įrašyti nustatymus…
+@id	rawDevelop.loadSettings	Įkelti nustatymus…
+@id	rawDevelop.before	Prieš
+@id	rawDevelop.settings	Nustatymai
+@id	rawDevelop.auto	Automatiškai
+@id	rawDevelop.loadStep	Įkelti nustatymus
+@id	rawDevelop.moreSettings	Daugiau vaizdo nustatymų
+@id	rawDevelop.resetToOpen	Atkurti pradinę atvėrimo būseną
+@id	rawDevelop.resetToDefault	Atkurti numatytuosius nustatymus
+@id	rawDevelop.applyPrevious	Taikyti ankstesnius nustatymus
+@id	rawDevelop.pasteSettings	Įklijuoti redagavimo nustatymus
+@id	rawDevelop.syncTitle	Sinchronizuoti
+@id	rawDevelop.copyTitle	Kopijuoti redagavimo nustatymus
+@id	rawDevelop.copy	Kopijuoti
+@id	rawDevelop.checkAll	Pažymėti viską
+@id	rawDevelop.checkNone	Nieko nežymėti
+@id	rawDevelop.subset	Poaibis
+@id	rawDevelop.subsetAll	Visi
+@id	rawDevelop.subsetModified	Pakeisti
+@id	rawDevelop.subsetDefault	Numatytieji
+@id	rawDevelop.subsetNone	Nė vienas
+@id	rawDevelop.subsetCustom	Pasirinktinis poaibis
+@id	rawDevelop.groups	Nustatymų grupės
+@id	rawDevelop.notYet	Dar nepasiekiama RAW apdorojimo lange
+@id	rawDevelop.copied	Redagavimo nustatymai nukopijuoti
+@id	rawDevelop.groupProfile	Profilis
+@id	rawDevelop.groupHdr	Didelis dinaminis diapazonas
+@id	rawDevelop.groupOptics	Optika
+@id	rawDevelop.groupLensBlur	Objektyvo suliejimas
+@id	rawDevelop.groupProcessVersion	Apdorojimo versija
+@id	rawDevelop.groupCropGeometry	Apkirpimas ir geometrija
+@id	rawDevelop.groupRemove	Šalinimas
+@id	rawDevelop.groupMasking	Kaukės
+@id	rawDevelop.filmstrip	RAW failai
+@id	rawDevelop.edited	Redaguoti
+@id	rawDevelop.clipping	Šviesių ir tamsių sričių nukirpimas
+@id	rawDevelop.samplers	Spalvų mėginių ėmikliai
+@id	rawDevelop.scope	Diapazonas
+@id	rawDevelop.float	Atjungti
+@id	rawDevelop.dock	Prijungti
+@id	rawDevelop.demosaic	Demosaikavimas
+@id	rawDevelop.demosaicAhd	AHD
+@id	rawDevelop.demosaicMhc	MHC
+@id	rawDevelop.demosaicBilinear	Dvi tiesinė interpoliacija
+@id	rawDevelop.sectionLight	Šviesa
+@id	rawDevelop.sectionColor	Spalva
+@id	rawDevelop.sectionEffects	Efektai
+@id	rawDevelop.sectionCurve	Kreivė
+@id	rawDevelop.sectionColorMixer	Spalvų maišytuvas
+@id	rawDevelop.sectionColorGrading	Spalvų tonavimas
+@id	rawDevelop.sectionDetail	Detalės
+@id	rawDevelop.sectionCalibration	Kalibravimas
+@id	rawDevelop.temperature	Temperatūra
+@id	rawDevelop.tint	Atspalvis
+@id	rawDevelop.exposure	Ekspozicija
+@id	rawDevelop.contrast	Kontrastas
+@id	rawDevelop.highlights	Šviesios sritys
+@id	rawDevelop.shadows	Šešėliai
+@id	rawDevelop.whites	Balti tonai
+@id	rawDevelop.blacks	Juodi tonai
+@id	rawDevelop.texture	Tekstūra
+@id	rawDevelop.clarity	Skaidrumas
+@id	rawDevelop.dehaze	Rūko šalinimas
+@id	rawDevelop.vibrance	Spalvų sodrumo gyvinimas
+@id	rawDevelop.saturation	Sodrumas
+@id	rawDevelop.curveHighlights	Šviesios sritys
+@id	rawDevelop.curveLights	Šviesūs tonai
+@id	rawDevelop.curveDarks	Tamsūs tonai
+@id	rawDevelop.curveShadows	Šešėliai
+@id	rawDevelop.curveShadowSplit	Šešėlių atskyrimas
+@id	rawDevelop.curveMidtoneSplit	Vidurinių tonų atskyrimas
+@id	rawDevelop.curveHighlightSplit	Šviesių sričių atskyrimas
+@id	rawDevelop.sharpenAmount	Ryškinimas
+@id	rawDevelop.sharpenRadius	Spindulys
+@id	rawDevelop.sharpenDetail	Detalės
+@id	rawDevelop.sharpenMasking	Maskavimas
+@id	rawDevelop.noiseLuminance	Triukšmo slopinimas
+@id	rawDevelop.noiseLuminanceDetail	Šviesumo detalės
+@id	rawDevelop.noiseColor	Spalvinio triukšmo slopinimas
+@id	rawDevelop.noiseColorDetail	Spalvų detalės
+@id	rawDevelop.grainAmount	Grūdėtumas
+@id	rawDevelop.grainSize	Grūdelių dydis
+@id	rawDevelop.grainRoughness	Grūdelių šiurkštumas
+@id	rawDevelop.vignetteAmount	Vinjetavimas
+@id	rawDevelop.vignetteMidpoint	Vidurio taškas
+@id	rawDevelop.vignetteRoundness	Apvalumas
+@id	rawDevelop.vignetteFeather	Perėjimo švelnumas
+@id	rawDevelop.vignetteHighlights	Vinjetavimo šviesios sritys
+@id	rawDevelop.vignetteStyle	Stilius
+@id	rawDevelop.highlightPriority	Šviesių sričių prioritetas
+@id	rawDevelop.colorPriority	Spalvų prioritetas
+@id	rawDevelop.paintOverlay	Spalvos perdanga
+@id	rawDevelop.mixerHue	Atspalvis
+@id	rawDevelop.mixerSaturation	Sodrumas
+@id	rawDevelop.mixerLuminance	Šviesis
+@id	rawDevelop.bandReds	Raudoni
+@id	rawDevelop.bandOranges	Oranžiniai
+@id	rawDevelop.bandYellows	Geltoni
+@id	rawDevelop.bandGreens	Žali
+@id	rawDevelop.bandAquas	Žydri
+@id	rawDevelop.bandBlues	Mėlyni
+@id	rawDevelop.bandPurples	Violetiniai
+@id	rawDevelop.bandMagentas	Purpuriniai
+@id	rawDevelop.wheelShadows	Šešėliai
+@id	rawDevelop.wheelMidtones	Viduriniai tonai
+@id	rawDevelop.wheelHighlights	Šviesios sritys
+@id	rawDevelop.wheelGlobal	Visas vaizdas
+@id	rawDevelop.blending	Maišymas
+@id	rawDevelop.balance	Balansas
+@id	rawDevelop.shadowTint	Šešėlių atspalvis
+@id	rawDevelop.primaryRed	Raudona
+@id	rawDevelop.primaryGreen	Žalia
+@id	rawDevelop.primaryBlue	Mėlyna
+@id	rawDevelop.filmstripMenu	Juostelė
+@id	rawDevelop.setRating	Nustatyti įvertinimą
+@id	rawDevelop.setLabel	Nustatyti žymą
+@id	rawDevelop.filmstripOrientation	Juostelės orientacija
+@id	rawDevelop.labelSelect	Pasirinkti
+@id	rawDevelop.labelSecond	Antras pasirinkimas
+@id	rawDevelop.labelApproved	Patvirtinta
+@id	rawDevelop.labelReview	Peržiūrėti
+@id	rawDevelop.labelToDo	Reikia atlikti
+@id	rawDevelop.noLabel	Be žymos
+@id	rawDevelop.rejected	Atmesta
+@id	rawDevelop.markDelete	Pažymėti kaip šalintiną
+@id	rawDevelop.markedDelete	Pažymėta kaip šalintina
+@id	rawDevelop.starRating	Įvertinimas žvaigždutėmis
+@id	rawDevelop.gridView	Tinklelio rodinys
+@id	rawDevelop.thumbnailSize	Miniatiūrų dydis
+@id	rawDevelop.noneShown	Filtrą atitinkančių nuotraukų nėra
+@id	rawDevelop.sortBy	Rikiuoti pagal
+@id	rawDevelop.sortReverse	Atvirkštinė tvarka
+@id	rawDevelop.sortAdded	Pridėjimo tvarka
+@id	rawDevelop.sortCaptureDate	Fotografavimo data
+@id	rawDevelop.sortFileName	Failo pavadinimas
+@id	rawDevelop.sortFileType	Failo tipas
+@id	rawDevelop.sortPixelDimensions	Matmenys pikseliais
+@id	rawDevelop.sortAspectRatio	Kraštinių santykis
+@id	rawDevelop.sortRating	Įvertinimas žvaigždutėmis
+@id	rawDevelop.sortLabel	Spalvinė žyma
+@id	rawDevelop.sortAperture	Diafragma
+@id	rawDevelop.sortFocalLength	Židinio nuotolis
+@id	rawDevelop.sortShutterSpeed	Užrakto greitis
+@id	rawDevelop.sortIso	ISO jautrumas
+@id	rawDevelop.filter	Filtras
+@id	rawDevelop.filterRating	Įvertinimas
+@id	rawDevelop.filterStars	Filtruoti pagal žvaigždutes
+@id	rawDevelop.ratingAtLeast	Ne mažiau kaip
+@id	rawDevelop.ratingExactly	Tiksliai
+@id	rawDevelop.ratingAtMost	Ne daugiau kaip
+@id	rawDevelop.filterDate	Data
+@id	rawDevelop.filterType	Tipas
+@id	rawDevelop.filterCamera	Fotoaparatas
+@id	rawDevelop.filterLens	Objektyvas
+@id	rawDevelop.filterAny	Visi
