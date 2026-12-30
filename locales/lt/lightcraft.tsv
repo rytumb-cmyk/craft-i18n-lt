@@ -296,7 +296,7 @@
 	A slideshow can now open with an intro screen and close with an ending screen, like Lightroom Classic's Titles	Skaidrių demonstracija dabar gali prasidėti įžanginiu ir baigtis pabaigos ekranu, kaip „Lightroom Classic“ skiltyje „Pavadinimai“
 	A small edit (a keyword, a rating, a flag, a slider) no longer has the grid's list worked out again from every	Nedidelis pakeitimas (raktažodis, įvertinimas, žyma ar slankiklio reikšmė) nebereikalauja iš naujo sudaryti tinklelio sąrašo iš kiekvienos
 	A smart album can include or exclude another smart album: "Keywords contain travel" and "Album isn't Excluded Photos"	Išmanusis albumas gali įtraukti arba atmesti kitą išmanųjį albumą: sąlygos „Raktažodžiuose yra travel“ ir „Albumas nėra Atmestos nuotraukos“
-	A smart album rule on File Path (contains, doesn't contain, is, isn't, starts with, ends with, is empty, isn't	Išmaniojo albumo taisyklė „Failo kelias“ (yra, nėra, lygus, nelygus, prasideda, baigiasi, tuščias, netuščias) dabar
+	A smart album rule on File Path (contains, doesn't contain, is, isn't, starts with, ends with, is empty, isn't	Išmaniojo albumo taisyklė „Failo kelias“ (turi, neturi, lygus, nelygus, prasideda, baigiasi, tuščias, netuščias) dabar
 	A smart album saved from the view of an album stays limited to that album when you edit its rules and press OK. It used to match the whole library afterwards, because the rules dialog has no album field and replaced the album along with the rules.	Iš albumo rodinio išsaugotas išmanusis albumas ir po jo taisyklių redagavimo bei mygtuko „Gerai“ paspaudimo lieka apribotas tuo albumu. Anksčiau po redagavimo jis apimdavo visą biblioteką, nes taisyklių dialoge nėra albumo lauko ir kartu su taisyklėmis būdavo pakeičiamas pats albumas.
 	A smart album that tests another smart album and also a file path or other text (for example "in Rejects, and the	Išmanusis albumas, kuris tikrina kitą išmanųjį albumą ir kartu failo kelią ar kitą tekstą (pavyzdžiui, „yra atmetimo albume ir kelias
 	A smart album whose rules no longer check (an album they test was deleted) is marked ⚠ in the sidebar; its tooltip	Išmanusis albumas, kurio taisyklės nebegali būti patikrintos (pavyzdžiui, ištrintas albumas, į kurį jos nurodo), šoniniame skydelyje pažymimas simboliu ⚠; jo patarime
@@ -1442,7 +1442,7 @@
 	else (issue #1504): trimming or clearing the cache can't delete files outside it, and thumbnails are never read	(problema Nr. 1504): mažinant arba išvalant podėlį nebegalima ištrinti už jo ribų esančių failų, o miniatiūros niekada neskaitomos
 	embedded JPEG.	įterptas JPEG.
 	Empty Recently Deleted	Išvalyti „Neseniai ištrinta“
-	empty) no longer builds new text for every photo. On a synthetic library of 312,000 photos, a File Path "contains"	nebekuria naujo teksto kiekvienai nuotraukai. Bandomojoje bibliotekoje su 312 000 nuotraukų failo kelio taisyklė „yra“
+	empty) no longer builds new text for every photo. On a synthetic library of 312,000 photos, a File Path "contains"	nebekuria naujo teksto kiekvienai nuotraukai. Bandomojoje bibliotekoje su 312 000 nuotraukų failo kelio taisyklė „turi“
 	Enable Filters	Įjungti filtrus
 	Enable Lens Corrections	Įjungti objektyvo korekcijas
 	Enable Painting	Įjungti žymėjimą piešiant
@@ -2942,7 +2942,7 @@
 	Optional name	Pasirenkamas pavadinimas
 	Optional remote SAM 3: keep the native editor local and run Object, Describe, and detail	Pasirinktinis nuotolinis SAM 3: palikite savąją redagavimo programą vietiniame kompiuteryje, o objektų aptikimą, aprašymų analizę ir detalesnį
 	or	arba
-	or "doesn't contain" rule took about 17 ms per pass instead of about 62 ms, around 3.5 times faster, with the same	arba „nėra“ buvo įvykdoma maždaug per 17 ms vietoj 62 ms – apie 3,5 karto greičiau, o
+	or "doesn't contain" rule took about 17 ms per pass instead of about 62 ms, around 3.5 times faster, with the same	arba „neturi“ taisyklė buvo įvykdoma maždaug per 17 ms vietoj 62 ms – apie 3,5 karto greičiau, o
 	or `xmp`. Those foreign properties no longer become LightCraft settings or ratings when imported.	arba `xmp`. Importuojant šios išorinės savybės nebelaikomos „LightCraft“ nustatymais ar įvertinimais.
 	or a neutral starting colour for a camera without one. The ILCE-7M3 frames that showed it now render smooth, though	arba neutrali pradinė spalva, jei fotoaparatas tokios neturi. ILCE-7M3 kadrai, kuriuose ši problema pasireiškė, dabar atvaizduojami tolygiai, nors
 	or a Synchronize Folder is still running then, they now wait for it to end instead of being dropped, and a message	arba aplanko sinchronizavimas, dabar jos palaukia, kol šis procesas baigsis, užuot buvusios praleistos. Apie tai parodomas pranešimas
@@ -4586,7 +4586,7 @@
 	Watched-folder auto import; Convert to DNG; Duplicate; Build Standard / 1:1 / Smart Previews.	Automatinis importavimas iš stebimo aplanko; konvertavimas į DNG; dublikatų kūrimas; standartinių, 1:1 ir išmaniųjų peržiūrų kūrimas.
 	watermark preview for it, no longer crashes LightCraft; the export is capped at the encoders' 65,535 pixels.	lango vandens ženklo peržiūrą tokiai nuotraukai, „LightCraft“ nebesugenda; eksportuojamo vaizdo matmuo ribojamas iki kodavimo priemonės 65 535 pikselių.
 	watermarks, slideshow overlays and print page text drew those as loose jamo (`ㅈㅔㅈㅜㄷㅗ` for `제주도`), and	vandens ženkluose, skaidrių demonstravimo užrašuose ir spausdinamų puslapių tekste jos būdavo rodomos atskirai (`ㅈㅔㅈㅜㄷㅗ` vietoj `제주도`), o
-	way round, "in the last 0 days", a colour label that doesn't exist, "contains" with nothing to look for, an	„per pastarąsias 0 dienų“, neegzistuojanti spalvos žyma, sąlyga „yra“ be ieškomos reikšmės,
+	way round, "in the last 0 days", a colour label that doesn't exist, "contains" with nothing to look for, an	„per pastarąsias 0 dienų“, neegzistuojanti spalvos žyma, sąlyga „turi“ be ieškomos reikšmės,
 	We	Tr
 	Weak	Silpnas
 	Web / Portfolio	Žiniatinklis / darbų aplankas
