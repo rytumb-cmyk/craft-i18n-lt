@@ -2355,7 +2355,7 @@ fontWeight	Italic	Kursyvas
 	Pattern Stamp Tool	Rašto antspaudas
 	Pattern Stamp	Rašto spaudas
 	Impressionist	Impresionistinis
-	Rotate View	Pasukti vaizdą
+	Rotate View	Pasukti rodinį
 	Rotate View Tool	Vaizdo pasukimas
 	Reset View	Atkurti rodinį
 	Drag around the centre to rotate the view  ·  Shift constrains to 15°	Vilkite aplink centrą, kad pasuktumėte vaizdą · Shift apriboja pasukimą iki 15°
@@ -4973,3 +4973,21 @@ shape	Appearance	Išvaizda
 	A frame supports affine transforms; select its image for perspective transforms	Rėmelį galima transformuoti afiniškai. Norėdami atlikti perspektyvinę transformaciją, pasirinkite jame esantį vaizdą.
 	The frame is unavailable	Rėmelis nepasiekiamas
 	Invalid frame transform	Netinkama rėmelio transformacija
+	Rotate View Left	Pasukti rodinį kairėn
+	Rotate View Right	Pasukti rodinį dešinėn
+	Flip Horizontal	Apversti rodinį horizontaliai
+	Compare with Original	Palyginti su originalu
+	Working CMY Plates	Darbinės CMY plokštelės
+	Legacy Macintosh RGB (Gamma 1.8)	Senasis „Macintosh“ RGB (gama 1,8)
+	Internet Standard RGB (sRGB)	Standartinis interneto RGB (sRGB)
+	Color Blindness - Protanopia-type	Daltonizmas – protanopijos tipas
+	Color Blindness - Deuteranopia-type	Daltonizmas – deuteranopijos tipas
+	Delete Pixel Aspect Ratio…	Naikinti pikselių proporciją…
+	Reset Pixel Aspect Ratios…	Atkurti pikselių proporcijas…
+	Square	Kvadratiniai pikseliai
+	DVCPRO HD 1080 (1.5)	DVCPRO HD 1080 (1,5)
+	Actual Size	Tikrasis dydis
+	Artboard Names	Darbo sričių pavadinimai
+	Pattern Preview Tile Bounds	Rašto peržiūros plytelės ribos
+	All	Visi
+	None	Nė vienas
