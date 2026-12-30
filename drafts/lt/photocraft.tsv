@@ -4298,3 +4298,7 @@ shape	Appearance
 	ICO export is limited to 256 × 256 pixels; reduce the export scale
 	image is too large for indexed PNG conversion; choose a smaller image size
 	export canvas exceeds the render limit; choose a smaller canvas
+	Plugins
+	Plugins Panel
+	Manage Plugins…
+	Plugins…
