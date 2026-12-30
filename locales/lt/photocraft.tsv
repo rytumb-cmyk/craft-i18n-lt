@@ -4378,3 +4378,7 @@ shape	Appearance	Išvaizda
 	image is too large for indexed PNG conversion; choose a smaller image size	Vaizdas per didelis, kad jį būtų galima konvertuoti į indeksuotą PNG. Pasirinkite mažesnį vaizdo dydį.
 	export canvas exceeds the render limit; choose a smaller canvas	Eksportuojama drobė viršija atvaizdavimo ribą. Pasirinkite mažesnę drobę.
 @id	language.name	Lietuvių
+	Plugins	Papildiniai
+	Plugins Panel	Papildinių skydelis
+	Manage Plugins…	Tvarkyti papildinius…
+	Plugins…	Papildiniai…
