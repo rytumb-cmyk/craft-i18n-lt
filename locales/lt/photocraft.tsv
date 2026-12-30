@@ -4440,3 +4440,130 @@ shape	Appearance	Išvaizda
 @id	actions.resetQuestion	Pakeisti dabartinius veiksmus?
 @id	actions.append	Pridėti
 @id	actions.replaceTitle	Pakeisti veiksmus
+@id	appShell.window	Langas
+@id	appShell.document	Dokumentas
+@id	appShell.documentTabs	Dokumentų skirtukai
+@id	appShell.options	Parinktys
+@id	appShell.moveBar	Perkėlimo juosta
+@id	appShell.status	Būsena
+@id	appShell.screenMode	Ekrano režimas
+@id	startScreen.new	Naujas…
+@id	startScreen.open	Atverti…
+@id	startScreen.recent	Naujausi
+@id	startScreen.noRecent	Čia rodomi jūsų atveriami failai.
+@id	startScreen.view	Rodinys
+@id	startScreen.gridView	Tinklelis
+@id	startScreen.listView	Sąrašas
+@id	startScreen.sort	Rikiuoti
+@id	startScreen.clearRecent	Išvalyti
+@id	startScreen.sortOpened	Paskutinį kartą atverti
+@id	startScreen.sortName	Pavadinimas
+@id	startScreen.sortCreated	Sukūrimo data
+@id	startScreen.pinned	Prisegti aplankai
+@id	startScreen.noPinned	Prisekite dažnai naudojamus aplankus.
+@id	startScreen.lookingForFiles	Ieškoma failų…
+@id	startScreen.folderUnavailable	Aplankas nepasiekiamas
+@id	startScreen.folderEmpty	Failų nėra
+@id	startScreen.showMore	Rodyti daugiau
+@id	startScreen.showLess	Rodyti mažiau
+@id	startScreen.unpin	Atsegti
+@id	startScreen.pinFolder	Prisegti aplanką…
+@id	startScreen.templates	Šablonai
+@id	startScreen.recentMenu	Naujausias failas
+@id	startScreen.pinnedMenu	Prisegtas aplankas
+@id	startScreen.links	Nuorodos
+@id	startScreen.columnName	Pavadinimas
+@id	startScreen.columnType	Tipas
+@id	startScreen.columnRecent	Naujausias
+@id	startScreen.columnSize	Dydis
+@id	captionButton.minimize	Sutraukti
+@id	captionButton.maximize	Išdidinti
+@id	captionButton.restore	Atkurti
+@id	captionButton.close	Uždaryti
+@id	titleBar.name	Pavadinimo juosta
+@id	titleBar.unsaved	Neįrašyti pakeitimai
+@id	suiteTheme.installed	Tema įdiegta
+@id	suiteTheme.notNow	Ne dabar
+@id	suiteTheme.useInAllApps	Naudoti visose programose
+@id	suiteTheme.notInstalled	Tema neįdiegta
+@id	suiteTheme.keepBoth	Palikti abu
+@id	suiteTheme.removeEverywhere	Ji pašalinama iš temų bibliotekos visose „Craft“ programose ir „ThemeCraft“.
+@id	suiteTheme.remove	Pašalinti
+@id	suiteTheme.allApps	Visos programos
+@id	suiteTheme.theseSettings	šiuos nustatymus
+@id	prompt.confirmDeleteTitle	Patvirtinti naikinimą
+@id	prompt.delete	Naikinti
+@id	prompt.damagedTitle	Pažeistas failas
+@id	prompt.openAnyway	Vis tiek atverti
+@id	prompt.changedOnDiskTitle	Failas pakeistas
+@id	prompt.changedOnDiskDetail	Pakeisti jį šiuo dokumentu arba atšaukti ir pasirinkti „Įrašyti kaip“, kad išsaugotumėte abu failus.
+@id	prompt.replace	Pakeisti
+@id	prompt.saveAs	Įrašyti kaip…
+@id	prompt.replaceFileTitle	Pakeisti failą
+@id	prompt.trashMaskTitle	Naikinti kaukę
+@id	prompt.trashMaskMessage	Ar prieš pašalinant pritaikyti kaukę sluoksniui?
+@id	prompt.trashVectorMaskTitle	Naikinti vektorinę kaukę
+@id	prompt.trashVectorMaskMessage	Ar naikinti vektorinę kaukę?
+@id	prompt.customTitle	Patvirtinti
+@id	prompt.apply	Taikyti
+@id	prompt.discard	Atmesti
+@id	unsaved.title	Neįrašyti pakeitimai
+@id	unsaved.save	Įrašyti
+@id	unsaved.dontSave	Neįrašyti
+@id	unsaved.revert	Grąžinti ankstesnę būseną
+@id	unsaved.applyToAll	Taikyti visiems
+@id	recovery.title	Atkurti neįrašytus darbus
+@id	recovery.recover	Atkurti
+@id	recovery.discard	Atmesti
+@id	recovery.protected	Apsaugota slaptažodžiu
+@id	recovery.later	Ne dabar
+@id	jobProgress.hide	Tęsti fone
+@id	fullWindowCanvas.name	Vaizdas
+@id	fullWindowZoomBar.zoom	Mastelis
+@id	fullWindowZoomBar.fitInView	Talpinti lange
+@id	fullWindowStatus.updating	Atnaujinama peržiūra
+@id	fullWindowStatus.lost	Peržiūra nepasiekiama
+@id	inspector.empty	Nėra savybių
+@id	history.list	Istorija
+@id	history.empty	Istorijos nėra
+@id	history.deleteTip	Naikinti dabartinę būseną
+@id	history.newSnapshot	Sukurti naują momentinę kopiją
+@id	history.newDocument	Sukurti naują dokumentą iš dabartinės būsenos
+@id	history.rename	Pervadinti…
+@id	history.delete	Naikinti
+@id	history.source	Istorijos teptuko šaltinis
+@id	history.sourceCell	Nustatyti „{row}“ kaip istorijos teptuko šaltinį
+@id	commandPalette.search	Ieškoti komandų
+@id	commandPalette.placeholder	Ieškoti komandų, įrankių ir skydelių…
+@id	commandPalette.list	Komandos
+@id	commandPalette.empty	Atitinkančių komandų nėra
+@id	commandPalette.hidden	Rezultatai paslėpti
+@id	commandPalette.cleared	Paieška išvalyta
+@id	commandPalette.section	Įrankiai ir funkcijos
+@id	commandPalette.back	Atgal
+@id	tour.back	Atgal
+@id	tour.next	Toliau
+@id	tour.done	Baigta
+@id	tour.skip	Praleisti apžvalgą
+@id	preferences.title	Nuostatos
+@id	preferences.searchLabel	Ieškoti nustatymų
+@id	preferences.searchPlaceholder	Ieškoti
+@id	preferences.titleSearchPlaceholder	Ieškoti nuostatose
+@id	preferences.clearSearch	Išvalyti paiešką
+@id	preferences.pagesLabel	Puslapiai
+@id	preferences.cardsLabel	Nustatymai
+@id	preferences.noMatches	Atitinkančių nustatymų nėra
+@id	preferences.suggestionsLabel	Siūlomi nustatymai
+@id	preferences.emptyPage	Šie nustatymai dar nepasiekiami.
+@id	preferences.apply	Taikyti
+@id	preferences.help	Žinynas
+@id	preferences.previous	Ankstesnis
+@id	preferences.prev	Ankstesnis
+@id	preferences.next	Kitas
+@id	preferences.resetSection	Atkurti skyriaus numatytuosius nustatymus
+@id	preferences.resetPage	Atkurti…
+@id	preferences.hexLabel	Šešioliktainis spalvos kodas
+@id	preferences.defaultHint	Numatytoji reikšmė
+@id	preferences.cannotOk	Šių nustatymų dar negalima pritaikyti.
+@id	preferences.captionLabel	Nustatymo aprašas
+@id	settingsDocument.restart	Įsigalios kitą kartą paleidus programą.
