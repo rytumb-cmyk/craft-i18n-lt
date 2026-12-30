@@ -4992,3 +4992,109 @@ shape	Appearance	Išvaizda
 	All	Visi
 	None	Nė vienas
 	RAW Develop Filter…	RAW apdorojimo filtras…
+	Open as Smart Object…	Atverti kaip išmanųjį objektą…
+	Save All	Įrašyti viską
+	Share	Bendrinti
+	Load Multiple DICOM Files…	Įkelti kelis DICOM failus…
+	Paste without Formatting	Įklijuoti be formatavimo
+	Paste Text Attributes	Įklijuoti teksto atributus
+	AI Fill…	DI užpildymas…
+	Convert Warp Anchor Point	Konvertuoti iškraipymo atraminį tašką
+	Toggle Guides	Perjungti kreipiamąsias
+	Customize Save Dialog File Formats…	Tinkinti įrašymo dialogo failų formatus…
+	Notifications…	Pranešimai…
+	History & Content Credentials…	Istorija ir turinio autentiškumo duomenys…
+	RAW Defaults…	RAW numatytieji nustatymai…
+	Convert to Frame	Konvertuoti į rėmelį
+	Layer Via Copy	Sluoksnis kopijuojant
+	Layer Via Cut	Sluoksnis iškerpant
+	Copy CSS	Kopijuoti CSS
+	Copy SVG	Kopijuoti SVG
+	Add Filter Mask	Pridėti filtro kaukę
+	Light…	Šviesa…
+	Color and vibrance…	Spalva ir sodrumas…
+	Clarity and dehaze…	Skaidrumas ir rūko šalinimas…
+	Grain…	Grūdėtumas…
+	Blur Layer	Suliejimo sluoksnis
+	Blur More Layer	Stipresnio suliejimo sluoksnis
+	Gaussian Blur Layer…	Gauso suliejimo sluoksnis…
+	Box Blur Layer…	Stačiakampio suliejimo sluoksnis…
+	Motion Blur Layer…	Judėjimo suliejimo sluoksnis…
+	Surface Blur Layer…	Paviršiaus suliejimo sluoksnis…
+	Sharpen Layer	Ryškinimo sluoksnis
+	Sharpen More Layer	Stipresnio ryškinimo sluoksnis
+	Sharpen Edges Layer	Briaunų ryškinimo sluoksnis
+	Unsharp Mask Layer…	Kontūro ryškinimo kaukės sluoksnis…
+	Smart Sharpen Layer…	Išmaniojo ryškinimo sluoksnis…
+	Add Noise Layer…	Triukšmo pridėjimo sluoksnis…
+	Despeckle Layer	Dėmelių šalinimo sluoksnis
+	Median Layer…	Medianos filtro sluoksnis…
+	Dust & Scratches Layer…	Dulkių ir įbrėžimų šalinimo sluoksnis…
+	Mosaic Layer…	Mozaikos sluoksnis…
+	Emboss Layer…	Reljefo sluoksnis…
+	Find Edges Layer	Briaunų aptikimo sluoksnis
+	Solarize Layer	Solarizavimo sluoksnis
+	High Pass Layer…	Aukštųjų dažnių filtro sluoksnis…
+	Minimum Layer…	Minimumo filtro sluoksnis…
+	Maximum Layer…	Maksimumo filtro sluoksnis…
+	AI Blend into Scene	DI suliejimas su scena
+	Embed Linked	Įterpti susietą objektą
+	Embed All Linked	Įterpti visus susietus objektus
+	Hide Altered Video	Slėpti pakeistą vaizdo įrašą
+	Round Corners…	Suapvalinti kampus…
+	Justification Alternates	Lygiavimo alternatyvos
+	Japanese 78	Japoniški variantai 78
+	Japanese Expert	Japoniški ekspertiniai variantai
+	Japanese Traditional	Tradiciniai japoniški variantai
+	Proportional Metrics	Proporciniai metrikos dydžiai
+	Kana	Kana
+	Roman Italics	Lotyniškos kursyvinės raidės
+	Lining	Vienodo aukščio skaitmenys
+	Proportional	Proporciniai
+	Tabular	Vienodo pločio
+	Proportional Lining	Proporciniai vienodo aukščio
+	Tabular Lining	Vienodo pločio vienodo aukščio
+	Proportional Oldstyle	Proporciniai senojo stiliaus
+	Tabular Oldstyle	Vienodo pločio senojo stiliaus
+	Set 1	1 rinkinys
+	Set 2	2 rinkinys
+	Set 3	3 rinkinys
+	Set 4	4 rinkinys
+	Set 5	5 rinkinys
+	Set 6	6 rinkinys
+	Set 7	7 rinkinys
+	Set 8	8 rinkinys
+	Set 9	9 rinkinys
+	Set 10	10 rinkinys
+	Set 11	11 rinkinys
+	Set 12	12 rinkinys
+	Set 13	13 rinkinys
+	Set 14	14 rinkinys
+	Set 15	15 rinkinys
+	Set 16	16 rinkinys
+	Set 17	17 rinkinys
+	Set 18	18 rinkinys
+	Set 19	19 rinkinys
+	Set 20	20 rinkinys
+	Convert Point and Paragraph Text	Konvertuoti taškinį ir pastraipų tekstą
+	Bow	Lankas
+	Match Font…	Rasti atitinkantį šriftą…
+	Standard Vertical Roman Alignment	Standartinis vertikalus lotyniškų rašmenų lygiavimas
+	Tate-chu-yoko	Tate-chu-yoko
+	Top-to-Top Leading	Eilučių intervalas nuo viršaus iki viršaus
+	Bottom-to-Bottom Leading	Eilučių intervalas nuo apačios iki apačios
+	LTR Arabic Digits - 123%	Arabiški skaitmenys iš kairės į dešinę – 123 %
+	RTL Arabic Digits - %123	Arabiški skaitmenys iš dešinės į kairę – %123
+	Hindi Digits	Indiški skaitmenys
+	Farsi Digits	Persiški skaitmenys
+	Kashidas	Kashidos
+	Default Direction	Numatytoji kryptis
+	Left-to-Right Character Direction	Rašmenų kryptis iš kairės į dešinę
+	Right-to-Left Character Direction	Rašmenų kryptis iš dešinės į kairę
+	Manage Missing Fonts	Tvarkyti trūkstamus šriftus
+	Show Active Layer Only	Rodyti tik aktyvų sluoksnį
+	Core Tools	Pagrindiniai įrankiai
+	Essentials (Default)	Pagrindinė darbo aplinka (numatytoji)
+	Keyboard Shortcuts & Menus…	Spartieji klavišai ir meniu…
+	Agent	Agentas
+	Contextual Task Bar	Kontekstinė užduočių juosta
