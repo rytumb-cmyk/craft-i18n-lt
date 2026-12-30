@@ -874,7 +874,7 @@
 	Capture	Užfiksuoti
 	Capture the visibility, position and style of every layer with + below, then switch between versions.	Užfiksuokite kiekvieno sluoksnio, pažymėto + žemiau, matomumą, padėtį ir stilių, tada perjunkite versijas.
 	Catch-up on Stroke End	Užbaigti potėpio pabaigoje
-	Center	Centras
+	Center	Per vidurį
 	Center Crop Marks	Centruoti apkarpymo žymes
 	Center text	Centruoti tekstą
 	Change	Keisti
@@ -4955,3 +4955,21 @@ shape	Appearance	Išvaizda
 @id	param.chooseColor	Pasirinkti…
 @id	param.help	Žinynas
 @id	param.browseUnavailable	Šioje aplinkoje failų pasirinkimo langas nepasiekiamas.
+	Set Frame stroke type	Nustatyti rėmelio kontūro tipą
+	Set Frame stroke width	Nustatyti rėmelio kontūro plotį
+	Set align type for stroke	Nustatyti kontūro lygiuotę
+	Align	Lygiuotė
+	Frame coordinates must be finite and within 600000 pixels	Rėmelio koordinatės turi būti baigtinės ir neviršyti 600 000 pikselių
+	The frame is locked	Rėmelis užrakintas
+	Use the mouse to create a new rectangular Frame	Pele kurti naują stačiakampį rėmelį
+	Use the mouse to create a new elliptical Frame	Pele kurti naują elipsės formos rėmelį
+	Use the mouse to create a new triangular Frame	Pele kurti naują trikampį rėmelį
+	Use the mouse to create a new polygonal Frame	Pele kurti naują daugiakampį rėmelį
+	Use the mouse to create a new custom Frame	Pele kurti pasirinktinės formos rėmelį
+	Set radius of rounded corners	Nustatyti užapvalintų kampų spindulį
+	Star Ratio	Žvaigždės proporcija
+	Smooth Star Indents	Glotninti žvaigždės įdubas
+	A frame supports affine transforms; select its image to warp it	Rėmelį galima transformuoti afiniškai. Norėdami jį iškraipyti, pasirinkite jame esantį vaizdą.
+	A frame supports affine transforms; select its image for perspective transforms	Rėmelį galima transformuoti afiniškai. Norėdami atlikti perspektyvinę transformaciją, pasirinkite jame esantį vaizdą.
+	The frame is unavailable	Rėmelis nepasiekiamas
+	Invalid frame transform	Netinkama rėmelio transformacija
