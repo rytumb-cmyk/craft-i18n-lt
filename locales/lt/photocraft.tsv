@@ -4567,3 +4567,50 @@ shape	Appearance	Išvaizda
 @id	preferences.cannotOk	Šių nustatymų dar negalima pritaikyti.
 @id	preferences.captionLabel	Nustatymo aprašas
 @id	settingsDocument.restart	Įsigalios kitą kartą paleidus programą.
+@id	presetBrowser.gridView	Tinklelio rodinys
+@id	presetBrowser.listView	Sąrašo rodinys
+@id	presetBrowser.thumbSize	Miniatiūrų dydis
+@id	presetFooter.name	Išankstinių nuostatų veiksmai
+@id	presetBrowser.view	Rodinys
+@id	presetBrowser.menu	Išankstinių nuostatų meniu
+@id	presetBrowser.search	Ieškoti
+@id	presetBrowser.clear	Išvalyti
+@id	namedPresetRow.name	Pavadinimas
+@id	presetBrowser.rename	Pervadinti…
+@id	presetBrowser.renameGroup	Pervadinti grupę…
+@id	presetBrowser.delete	Naikinti
+@id	presetBrowser.deleteGroup	Naikinti grupę
+@id	presetBrowser.moveTo	Perkelti į
+@id	presetFooter.new	Naujas
+@id	presetFooter.newGroup	Nauja grupė
+@id	presetFooter.delete	Naikinti
+@id	presetBrowser.empty	Išankstinių nuostatų nėra
+@id	presetBrowser.noMatch	Atitinkančių išankstinių nuostatų nėra
+@id	presetFiles.reasonNotFound	failas nerastas
+@id	presetFiles.reasonDenied	prieiga uždrausta
+@id	presetFiles.reasonUnsupported	čia ši funkcija nepasiekiama
+@id	presetFiles.reasonOther	failų sistema pranešė apie klaidą
+@id	presetPicker.custom	Pasirinktinė
+@id	presetPicker.mixed	Mišri
+@id	presetPicker.edit	Redaguoti
+@id	namedPresetRow.nameTaken	Išankstinė nuostata tokiu pavadinimu jau yra.
+@id	namedPresetRow.nameInvalid	Šio pavadinimo naudoti negalima.
+@id	namedPresetRow.more	Tvarkyti išankstines nuostatas
+@id	namedPresetRow.saveAsNew	Įrašyti kaip naują išankstinę nuostatą…
+@id	namedPresetRow.save	Įrašyti
+@id	namedPresetRow.presetName	Išankstinės nuostatos pavadinimas
+@id	presetManager.kind	Išankstinės nuostatos tipas
+@id	presetManager.empty	Šio tipo išankstinių nuostatų nėra.
+@id	presetManager.done	Atlikta
+@id	filterGallery.name	Filtrų galerija
+@id	filterGallery.filters	Filtrai
+@id	filterGallery.categories	Kategorijos
+@id	filterGallery.settings	Nustatymai
+@id	filterGallery.filter	Filtras
+@id	filterGallery.effectLayers	Efektų sluoksniai
+@id	filterGallery.moveUp	Perkelti efektų sluoksnį aukštyn
+@id	filterGallery.moveDown	Perkelti efektų sluoksnį žemyn
+@id	filterGallery.newLayer	Naujas efektų sluoksnis
+@id	filterGallery.deleteLayer	Naikinti efektų sluoksnį
+@id	filterGallery.visibilityOf	Matomumas: {row}
+@id	filterGallery.usesColors	Naudojamos priekinio plano ir fono spalvos.
