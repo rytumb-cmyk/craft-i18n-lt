@@ -4773,3 +4773,165 @@ shape	Appearance	Išvaizda
 @id	rawDevelop.filterCamera	Fotoaparatas
 @id	rawDevelop.filterLens	Objektyvas
 @id	rawDevelop.filterAny	Visi
+@id	keyboardShortcuts.keyboardShortcuts	Spartieji klavišai
+@id	keyboardShortcuts.custom	Pasirinktiniai
+@id	keyboardShortcuts.ok	Gerai
+@id	keyboardShortcuts.cancel	Atšaukti
+@id	keyboardShortcuts.close	Uždaryti
+@id	keyboardShortcuts.undo	Atšaukti veiksmą
+@id	keyboardShortcuts.redo	Grąžinti veiksmą
+@id	keyboardShortcuts.resetAllMore	Atkurti visus…
+@id	keyboardShortcuts.restoreEveryDefaultShortcutInThis	Atkurti visus numatytuosius šio rinkinio sparčiuosius klavišus?
+@id	keyboardShortcuts.resetAll	Atkurti visus
+@id	keyboardShortcuts.show	Rodyti:
+@id	keyboardShortcuts.filter	Filtras:
+@id	keyboardShortcuts.search	Ieškoti:
+@id	keyboardShortcuts.searchByKey	Ieškoti pagal klavišą
+@id	keyboardShortcuts.matchCase	Skirti didžiąsias ir mažąsias raides
+@id	keyboardShortcuts.allCommands	Visos komandos
+@id	keyboardShortcuts.tools	Įrankiai
+@id	keyboardShortcuts.other	Kita
+@id	keyboardShortcuts.fixedKeys	Fiksuoti klavišai
+@id	keyboardShortcuts.all	Visi
+@id	keyboardShortcuts.withShortcut	Su sparčiuoju klavišu
+@id	keyboardShortcuts.changed	Pakeisti
+@id	keyboardShortcuts.conflicts	Konfliktai
+@id	keyboardShortcuts.noMatchingCommands	Atitinkančių komandų nėra
+@id	keyboardShortcuts.noCommandsInThisCategoryYet	Šioje kategorijoje komandų dar nėra
+@id	keyboardShortcuts.cycles	(ciklinis perjungimas)
+@id	keyboardShortcuts.sharesAShortcut	Tą patį spartųjį klavišą naudoja kita komanda
+@id	keyboardShortcuts.holdShortcuts	Laikymo spartieji klavišai
+@id	keyboardShortcuts.holdDelay	Laikymo trukmė (sek.):
+@id	keyboardShortcuts.holdExplanation	Trumpai paspaudus spartųjį klavišą vykdoma įprasta komanda. Laikant klavišą vykdoma jam priskirta laikymo komanda.
+@id	keyboardShortcuts.holdColumn	Laikyti
+@id	keyboardShortcuts.clickColumn	Pelė
+@id	keyboardShortcuts.pressAButton	Paspauskite mygtuką…
+@id	keyboardShortcuts.upToThreeInputs	Iki 3 įvesčių
+@id	keyboardShortcuts.command	Komanda
+@id	keyboardShortcuts.commands	Komandos
+@id	keyboardShortcuts.detailPaneSize	Išsamios informacijos skydelio dydis
+@id	keyboardShortcuts.selectACommandToSeeAnd	Pasirinkite komandą, kad peržiūrėtumėte ir pakeistumėte jos sparčiuosius klavišus
+@id	keyboardShortcuts.shortcut	Spartusis klavišas
+@id	keyboardShortcuts.default	Numatytasis
+@id	keyboardShortcuts.application	Programa
+@id	keyboardShortcuts.currentShortcuts	Dabartiniai spartieji klavišai:
+@id	keyboardShortcuts.newShortcut	Naujas spartusis klavišas:
+@id	keyboardShortcuts.pressKeys	paspauskite klavišus
+@id	keyboardShortcuts.typeMore	Įveskite…
+@id	keyboardShortcuts.context	Kontekstas:
+@id	keyboardShortcuts.assign	Priskirti
+@id	keyboardShortcuts.useDefault	Naudoti numatytąjį
+@id	keyboardShortcuts.clear	Išvalyti
+@id	keyboardShortcuts.none	Nėra
+@id	keyboardShortcuts.currentlyAssignedTo	Šiuo metu priskirta:
+@id	keyboardShortcuts.notAssigned	Nepriskirta
+@id	keyboardShortcuts.recordHint	Spustelėkite, tada paspauskite naujus klavišus. Esc atšaukia, Delete išvalo
+@id	keyboardShortcuts.searchHint	Įveskite dalį komandos ar meniu pavadinimo, kad jį rastumėte
+@id	keyboardShortcuts.categories	Kategorijos:
+@id	keyboardShortcuts.notUsedByAnyCommand	Nenaudojamas jokiai komandai
+@id	keyboardShortcuts.remove	Pašalinti
+@id	keyboardShortcuts.theShortcutHasNoKey	spartusis klavišas neturi klavišo
+@id	keyboardShortcuts.keySequencesAreNotSupported	klavišų sekos nepalaikomos
+@id	keyboardShortcuts.theScopeNameIsNotValid	konteksto pavadinimas netinkamas
+@id	keyboardShortcuts.keyboard	Klaviatūra
+@id	keyboardShortcuts.keyboardUs	Klaviatūra: JAV
+@id	keyboardShortcuts.keyboardUsMacos	Klaviatūra: JAV („macOS“)
+@id	keyboardShortcuts.control	Control
+@id	keyboardShortcuts.option	Option
+@id	keyboardShortcuts.shift	Shift
+@id	keyboardShortcuts.ctrl	Ctrl
+@id	keyboardShortcuts.alt	Alt
+@id	keyboardShortcuts.capsLock	Caps Lock
+@id	keyboardShortcuts.win	Win
+@id	keyboardShortcuts.super	Super
+@id	keyboardShortcuts.panelOrContext	Skydelis arba kontekstas
+@id	keyboardShortcuts.both	Abu
+@id	keyboardShortcuts.modifierOn	Modifikavimo klavišas įjungtas
+@id	keyboardShortcuts.clickAKeyToSeeIts	Spustelėkite klavišą, kad pamatytumėte jam priskirtus sparčiuosius klavišus
+@id	keyboardShortcuts.assignToSelected	Priskirti pasirinktam
+@id	keyboardShortcuts.selectACommandFirst	Pirmiausia pasirinkite komandą
+@id	keyboardShortcuts.nothingUsesThisKey	Šis klavišas niekur nenaudojamas
+@id	keyboardShortcuts.tooManyShortcutsAreAssigned	Priskirta per daug sparčiųjų klavišų
+@id	keyboardShortcuts.thisCommandIsUnknown	Ši komanda nežinoma
+@id	keyboardShortcuts.takeIt	Perimti
+@id	keyboardShortcuts.acceptAndGoToConflict	Patvirtinti ir pereiti prie konflikto
+@id	keyboardShortcuts.keepBoth	Palikti abu
+@id	keyboardShortcuts.goToConflict	Pereiti prie konflikto
+@id	keyboardShortcuts.undoChanges	Atšaukti pakeitimus
+@id	keyboardShortcuts.accept	Patvirtinti
+@id	keyboardShortcuts.giveThisCommandThePressedShortcut	Priskirti šiai komandai paspaustą spartųjį klavišą
+@id	keyboardShortcuts.theShortcutsChangedTryReplacingAgain	Spartieji klavišai pasikeitė. Bandykite priskirti dar kartą.
+@id	keyboardShortcuts.dismiss	Užverti
+@id	keyboardShortcuts.set	Rinkinys:
+@id	keyboardShortcuts.modified	(pakeistas)
+@id	keyboardShortcuts.newSetMore	Naujas rinkinys…
+@id	keyboardShortcuts.renameMore	Pervadinti…
+@id	keyboardShortcuts.delete	Naikinti
+@id	keyboardShortcuts.save	Įrašyti
+@id	keyboardShortcuts.revertSet	Atkurti rinkinį
+@id	keyboardShortcuts.importMore	Importuoti…
+@id	keyboardShortcuts.export	Eksportuoti
+@id	keyboardShortcuts.exportMore	Eksportuoti…
+@id	keyboardShortcuts.summarizeMore	Apibendrinti…
+@id	keyboardShortcuts.create	Kurti
+@id	keyboardShortcuts.rename	Pervadinti
+@id	keyboardShortcuts.more	Daugiau
+@id	keyboardShortcuts.name	Pavadinimas:
+@id	keyboardShortcuts.basedOn	Pagrįsta rinkiniu:
+@id	keyboardShortcuts.currentShortcutsHeading	Dabartiniai spartieji klavišai
+@id	keyboardShortcuts.dontSave	Neįrašyti
+@id	keyboardShortcuts.keyboardShortcutsJson	Spartieji klavišai (JSON)
+@id	keyboardShortcuts.theNameIsEmptyTooLong	Pavadinimas tuščias, per ilgas arba jame yra valdymo simbolių
+@id	keyboardShortcuts.aSetWithThisNameExists	Rinkinys tokiu pavadinimu jau yra
+@id	keyboardShortcuts.theSetWasNotFound	Rinkinys nerastas
+@id	keyboardShortcuts.builtInSetsCannotBeChanged	Integruotų rinkinių keisti negalima
+@id	keyboardShortcuts.thereAreTooManySets	Rinkinių per daug
+@id	keyboardShortcuts.thisIsNotAShortcutSet	Tai nėra sparčiųjų klavišų rinkinio failas
+@id	keyboardShortcuts.thisIsNotACraftKeymap	Tai nėra „Craft“ klavišų išdėstymo failas
+@id	keyboardShortcuts.theFileIsTooLarge	Failas per didelis
+@id	keyboardShortcuts.setName	Rinkinio pavadinimas:
+@id	keyboardShortcuts.import	Importuoti
+@id	keyboardShortcuts.cancelImport	Atšaukti importavimą
+@id	keyboardShortcuts.willChange	Bus pakeista
+@id	keyboardShortcuts.notMatched	Neatitikta
+@id	keyboardShortcuts.unreadable	Neperskaitoma
+@id	keyboardShortcuts.approximated	Apytiksliai atitikta
+@id	keyboardShortcuts.numericKeypadKeyReadAsMain	skaitmeninės klaviatūros klavišas atpažintas kaip pagrindinis klavišas
+@id	keyboardShortcuts.characterReadAsFrenchKey	simbolis atpažintas kaip klavišas, kuriuo jis įvedamas prancūziškoje klaviatūroje
+@id	keyboardShortcuts.matchedWithoutChange	Atitiko be pakeitimų
+@id	keyboardShortcuts.chooseACommandMore	Pasirinkti komandą…
+@id	keyboardShortcuts.noCommandHasThisName	komandos tokiu pavadinimu nėra
+@id	keyboardShortcuts.moreThanOneCommandFits	tinka daugiau nei viena komanda
+@id	keyboardShortcuts.inAContextThatIsNot	kontekste, kuris neimportuotas
+@id	keyboardShortcuts.onlyACommandOfTheOther	tinka tik kitos rūšies komanda (įrankio arba meniu komanda)
+@id	keyboardShortcuts.emptyShortcut	tuščias spartusis klavišas
+@id	keyboardShortcuts.theShortcutIsTooLong	spartusis klavišas per ilgas
+@id	keyboardShortcuts.importAsNewSet	Importuoti kaip naują rinkinį
+@id	keyboardShortcuts.imported	Importuota
+@id	keyboardShortcuts.skipped	Praleista
+@id	keyboardShortcuts.takenFromOtherCommands	Perimta iš kitų komandų
+@id	keyboardShortcuts.notChanged	Nepakeista
+@id	keyboardShortcuts.takenByALaterEntry	priskirta vėlesniam įrašui
+@id	keyboardShortcuts.reservedByTheSystem	rezervuota sistemos
+@id	keyboardShortcuts.theScopeIsUnknown	kontekstas nežinomas
+@id	keyboardShortcuts.theSetsShortcutsCouldNotBe	nepavyko pridėti rinkinio sparčiųjų klavišų
+@id	keyboardShortcuts.theShortcutsCouldNotBeRemoved	nepavyko pašalinti sparčiųjų klavišų
+@id	keyboardShortcuts.copyReport	Kopijuoti ataskaitą
+@id	keyboardShortcuts.done	Atlikta
+@id	keyboardShortcuts.start	Pradėti
+@id	keyboardShortcuts.startCurrent	Dabartiniai spartieji klavišai
+@id	keyboardShortcuts.startDefaults	Numatytieji
+@id	keyboardShortcuts.includeEntry	Įtraukti
+@id	keyboardShortcuts.searchEntries	Ieškoti įrašų
+@id	keyboardShortcuts.noEquivalent	Nėra atitikmens
+@id	keyboardShortcuts.notRead	Neperskaityta
+@id	keyboardShortcuts.keysSection	Klavišai
+@id	keyboardShortcuts.recordAKey	Įrašyti klavišą
+@id	keyboardShortcuts.pressAKeyWithoutModifiers	Paspauskite klavišą be modifikavimo klavišų
+@id	keyboardShortcuts.modNone	Be modifikavimo klavišų
+@id	keyboardShortcuts.modCmd	Cmd
+@id	keyboardShortcuts.modCtrl	Ctrl
+@id	keyboardShortcuts.modAlt	Alt
+@id	keyboardShortcuts.modShift	Shift
+@id	keyboardShortcuts.theFileIsLargerThanA	Failas didesnis, nei leidžiama sparčiųjų klavišų rinkiniui.
+@id	keyboardShortcuts.thisSavedTextIsNotA	Šis įrašytas tekstas nėra spartusis klavišas ir nenaudojamas.
