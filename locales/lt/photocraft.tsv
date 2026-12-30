@@ -4948,3 +4948,10 @@ shape	Appearance	Išvaizda
 @id	agents.allowAgentControl	Leisti agentų valdymą
 @id	agents.notAllowed	Agentai negali prisijungti: nuostatų faile išjungta parinktis „Leisti agentų valdymą“.
 @plural	{n} step|{n} steps	{n} veiksmas|{n} veiksmai|{n} veiksmų
+@id	param.randomize	Atsitiktinai parinkti
+@id	param.eyedropper	Pipetė
+@id	param.custom	Pasirinktinis
+@id	param.unit	Vienetas
+@id	param.chooseColor	Pasirinkti…
+@id	param.help	Žinynas
+@id	param.browseUnavailable	Šioje aplinkoje failų pasirinkimo langas nepasiekiamas.
