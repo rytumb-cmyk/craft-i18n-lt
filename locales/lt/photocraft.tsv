@@ -2627,7 +2627,7 @@ curves	Smooth	Glotnus
 @plural	{n} preset|{n} presets	{n} išankstinė nuostata|{n} išankstinės nuostatos|{n} išankstinių nuostatų
 @plural	{n} sample point removed|{n} sample points removed	Pašalintas {n} mėginio taškas|Pašalinti {n} mėginio taškai|Pašalinta {n} mėginio taškų
 @plural	{n} slice|{n} slices	{n} pjūvis|{n} pjūviai|{n} pjūvių
-@plural	{n} step|{n} steps	{n} žingsnis|{n} žingsniai|{n} žingsnių
+@plural	{n} step|{n} steps	{n} veiksmas|{n} veiksmai|{n} veiksmų
 @plural	{warning} (+{n} more brush preset warning)|{warning} (+{n} more brush preset warnings)	{warning} (dar {n} teptukų išankstinės nuostatos įspėjimas)|{warning} (dar {n} teptukų išankstinės nuostatos įspėjimai)|{warning} (dar {n} teptukų išankstinių nuostatų įspėjimų)
 @plural	{what} with {n} warning|{what} with {n} warnings	{what} – {n} įspėjimas|{what} – {n} įspėjimai|{what} – {n} įspėjimų
 	Light Blue	Šviesiai mėlyna
@@ -4947,7 +4947,6 @@ shape	Appearance	Išvaizda
 @id	agents.headless	Veikti be lango
 @id	agents.allowAgentControl	Leisti agentų valdymą
 @id	agents.notAllowed	Agentai negali prisijungti: nuostatų faile išjungta parinktis „Leisti agentų valdymą“.
-@plural	{n} step|{n} steps	{n} veiksmas|{n} veiksmai|{n} veiksmų
 @id	param.randomize	Atsitiktinai parinkti
 @id	param.eyedropper	Pipetė
 @id	param.custom	Pasirinktinis
