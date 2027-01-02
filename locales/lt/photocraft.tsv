@@ -5955,3 +5955,32 @@ shape	Appearance	Išvaizda
 	The Artboards settings take effect only with GPU drawing in RGB documents.	Darbo sričių nustatymai įsigalioja tik naudojant GPU atvaizdavimą RGB dokumentuose.
 	Let Agents Connect	Leisti prisijungti agentams
 	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	DI programos, tokios kaip „Claude“, gali šiame lange atverti, redaguoti ir įrašyti dokumentus. Prisijungti gali tik šiame kompiuteryje veikiančios programos.
+	Open as Smart Object	Atverti kaip išmanųjį objektą
+	Apply automatic tone correction	Taikyti automatinį tonų koregavimą
+	Open in RAW Develop	Atverti RAW apdorojimo aplinkoje
+	Sidecars	Papildomi metaduomenų failai
+	Always use sidecar XMP files	Visada naudoti papildomus XMP failus
+	Ignore sidecar XMP files	Nepaisyti papildomų XMP failų
+	Demosaicing	Demozaiakavimas
+	Haptic Response	Lytėjimo grįžtamasis ryšys
+	A haptics-supporting device, Windows 11 build 28000 or later, and the Windows setting for Haptic Signals must all be present.	Turi būti prijungtas lytėjimo grįžtamąjį ryšį palaikantis įrenginys, įdiegta „Windows 11“ 28000 arba naujesnė versija ir įjungti „Windows“ lytėjimo signalų nustatymai.
+	Enable Haptic Feedback	Įjungti lytėjimo grįžtamąjį ryšį
+	Enable haptic feedback for supported pointer devices	Įjungti lytėjimo grįžtamąjį ryšį palaikomiems žymeklio įrenginiams
+	Text Options	Teksto parinktys
+	Use Smart Quotes	Naudoti tipografines kabutes
+	Enable Missing Glyph Protection	Įjungti trūkstamų glifų pakaitą
+	Show Font Names in English	Rodyti šriftų pavadinimus anglų kalba
+	Use ESC key to commit text	Tekstui patvirtinti naudoti klavišą „Esc“
+	Set default font size automatically	Automatiškai nustatyti numatytąjį šrifto dydį
+	Enable Type layer glyph alternates	Įjungti alternatyvius teksto sluoksnio glifus
+	Fill new type layers with placeholder text	Naujus teksto sluoksnius užpildyti vietaženkliu tekstu
+	Automatic detection of Bulleted and Numbered lists while typing	Rašant automatiškai atpažinti sąrašus su ženkleliais ir numeruotus sąrašus
+	Number of Recent Fonts to Display	Rodomų neseniai naudotų šriftų skaičius
+	Font Menu	Šriftų meniu
+	Spelling	Rašybos tikrinimas
+	Check Spelling as You Type	Tikrinti rašybą rašant
+	Text Engine	Teksto apdorojimo variklis
+	PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes right-to-left with left-to-right text on the same line.	PhotoCraft visuose teksto sluoksniuose naudoja vieną teksto apdorojimo variklį: jis formuoja sudėtingų rašto sistemų tekstą ir toje pačioje eilutėje derina rašymą iš dešinės į kairę su rašymu iš kairės į dešinę.
+	Enable Generator Plug-Ins.	Įjungti „Generator“ papildinius.
+	Use additional plug-ins folder	Naudoti papildomų papildinių aplanką
+	Additional plug-ins folder	Papildomų papildinių aplankas
