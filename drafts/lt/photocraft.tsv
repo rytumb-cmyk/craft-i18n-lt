@@ -4128,6 +4128,28 @@ shape	Appearance
 	Set GPU Memory in Preferences › Performance to what your graphics card can hold, at most 3/8 of its memory. Automatic follows Memory Usage, within a quarter of this computer's memory and 3/8 of the card's, and doesn't count the document against a card whose memory is known. The status bar shows GPU Memory Full while they don't fit.
 	GPU Memory Full
 	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.
+	Graphics Processor Settings	Grafikos procesoriaus nustatymai
+	Detected Graphics Processor:	Aptiktas grafikos procesorius:
+	Use Graphics Processor	Naudoti grafikos procesorių
+	Advanced Settings…	Išplėstiniai nustatymai…
+	History & Cache	Istorija ir podėlis
+	Optimize Cache Levels and Tile Size for:	Optimizuoti podėlio lygius ir plytelių dydį:
+	Web / UI Design	Žiniatinklio ir sąsajos dizainas
+	Default / Photos	Numatytieji / nuotraukos
+	Huge Pixel Dimensions	Labai dideli vaizdo matmenys
+	History States:	Istorijos būsenos:
+	Cache Levels:	Podėlio lygiai:
+	Cache Tile Size:	Podėlio plytelės dydis:
+	Set Cache Levels to 2 or higher for optimum GPU performance.	Kad grafikos procesorius veiktų optimaliai, nustatykite bent 2 podėlio lygius.
+	Low Resolution Previews	Mažos raiškos peržiūros
+	Effect Cache (MB)	Efektų podėlis (MB)
+	Multithreaded compositing	Daugiagijis komponavimas
+	Foreground Composite Caching	Pirmojo plano komponavimo podėlis
+	Let PhotoCraft Use:	Leisti PhotoCraft naudoti:
+	Available RAM:	Prieinama RAM:
+	Ideal Range:	Rekomenduojamas intervalas:
+	Advanced Graphics Processor Settings	Išplėstiniai grafikos procesoriaus nustatymai
+	Turn on Use Graphics Processor to change these settings.	Norėdami keisti šiuos nustatymus, įjunkite grafikos procesoriaus naudojimą.
 	GPU memory budget: {budget}
 	Graphics memory: {size}
 	This document's layers: {needed} of {budget} for layers
