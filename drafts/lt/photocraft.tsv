@@ -1198,10 +1198,10 @@
 	Not in Dictionary:
 	Offset
 	Only Web Colors
-	Additional Plug-ins	Papildomi įskiepiai
-	Generator	Generatorius
-	History & Content Credentials	Istorija ir turinio autentiškumo duomenys
-	Notifications	Pranešimai
+	Additional Plug-ins
+	Generator
+	History & Content Credentials
+	Notifications
 	Opacity Jitter
 	Open a document to define variables.
 	Open a document to select a colour range.
@@ -4128,28 +4128,28 @@ shape	Appearance
 	Set GPU Memory in Preferences › Performance to what your graphics card can hold, at most 3/8 of its memory. Automatic follows Memory Usage, within a quarter of this computer's memory and 3/8 of the card's, and doesn't count the document against a card whose memory is known. The status bar shows GPU Memory Full while they don't fit.
 	GPU Memory Full
 	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.
-	Graphics Processor Settings	Grafikos procesoriaus nustatymai
-	Detected Graphics Processor:	Aptiktas grafikos procesorius:
-	Use Graphics Processor	Naudoti grafikos procesorių
-	Advanced Settings…	Išplėstiniai nustatymai…
-	History & Cache	Istorija ir podėlis
-	Optimize Cache Levels and Tile Size for:	Optimizuoti podėlio lygius ir plytelių dydį:
-	Web / UI Design	Žiniatinklio ir sąsajos dizainas
-	Default / Photos	Numatytieji / nuotraukos
-	Huge Pixel Dimensions	Labai dideli vaizdo matmenys
-	History States:	Istorijos būsenos:
-	Cache Levels:	Podėlio lygiai:
-	Cache Tile Size:	Podėlio plytelės dydis:
-	Set Cache Levels to 2 or higher for optimum GPU performance.	Kad grafikos procesorius veiktų optimaliai, nustatykite bent 2 podėlio lygius.
-	Low Resolution Previews	Mažos raiškos peržiūros
-	Effect Cache (MB)	Efektų podėlis (MB)
-	Multithreaded compositing	Daugiagijis komponavimas
-	Foreground Composite Caching	Pirmojo plano komponavimo podėlis
-	Let PhotoCraft Use:	Leisti PhotoCraft naudoti:
-	Available RAM:	Prieinama RAM:
-	Ideal Range:	Rekomenduojamas intervalas:
-	Advanced Graphics Processor Settings	Išplėstiniai grafikos procesoriaus nustatymai
-	Turn on Use Graphics Processor to change these settings.	Norėdami keisti šiuos nustatymus, įjunkite grafikos procesoriaus naudojimą.
+	Graphics Processor Settings
+	Detected Graphics Processor:
+	Use Graphics Processor
+	Advanced Settings…
+	History & Cache
+	Optimize Cache Levels and Tile Size for:
+	Web / UI Design
+	Default / Photos
+	Huge Pixel Dimensions
+	History States:
+	Cache Levels:
+	Cache Tile Size:
+	Set Cache Levels to 2 or higher for optimum GPU performance.
+	Low Resolution Previews
+	Effect Cache (MB)
+	Multithreaded compositing
+	Foreground Composite Caching
+	Let PhotoCraft Use:
+	Available RAM:
+	Ideal Range:
+	Advanced Graphics Processor Settings
+	Turn on Use Graphics Processor to change these settings.
 	GPU memory budget: {budget}
 	Graphics memory: {size}
 	This document's layers: {needed} of {budget} for layers
@@ -4329,317 +4329,316 @@ shape	Appearance
 	Manage Plugins…
 	Plugins…
 
-	New Document Preset Resolutions	Naujo dokumento numatytosios raiškos
-	Column Size	Stulpelio matmenys
-	Point/Pica Size	Punkto ir picos dydis
-	Screen Resolution	Ekrano raiška
-	Screen Resolution:	Ekrano raiška:
-	Transparency Settings	Skaidrumo nustatymai
-	Grid Colors:	Tinklelio spalvos:
-	Painting Cursors	Piešimo žymekliai
-	Other Cursors	Kiti žymekliai
-	Normal Brush Tip	Įprastas teptuko kontūras
-	Full Size Brush Tip	Viso dydžio teptuko kontūras
-	Brush Tip Outline	Teptuko kontūro linija
-	Show Crosshair in Brush Tip	Rodyti kryželį teptuko kontūre
-	Show Only Crosshair While Painting	Piešiant rodyti tik kryželį
-	No Cursor While Painting	Piešiant nerodyti žymeklio
-	Show Brush Leash While Smoothing	Glodinant rodyti teptuko vedimo liniją
-	Active?	Aktyvus?
-	Drive	Diskas
-	Free Space	Laisva vieta
-	Startup	Paleidimo metu
-	System temp folder: {path}	Sistemos laikinųjų failų aplankas: {path}
-	You can also change your scratch disks by holding control-alt when launching PhotoCraft.	Taip pat galite pakeisti laikinųjų diskų nustatymus paleisdami PhotoCraft ir laikydami nuspaudę Ctrl + Alt.
-	Scratch Size Limit (MB, 0 = No Limit)	Laikinojo disko dydžio riba (MB, 0 – neribojama)
-	Sets few cache levels and small tiles, for small images with many layers.	Nustato nedaug podėlio lygių ir mažas plyteles, skirtas mažiems vaizdams su daug sluoksnių.
-	Sets the cache levels and tile size of a new install, for images of ordinary size.	Nustato naujo įdiegimo podėlio lygius ir plytelių dydį, skirtus įprasto dydžio vaizdams.
-	Sets many cache levels and large tiles, for very large images.	Nustato daug podėlio lygių ir dideles plyteles, skirtas labai dideliems vaizdams.
-	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.	Jei grafikos plokštė veikia, drobė atvaizduojama ja, kitu atveju – procesoriumi. Pakeitimas įsigalioja kitą kartą paleidus programą; išjungus šią parinktį, RAW apdorojimas iškart perkeliamas į procesorių.
-	Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws through.	Parodo, kaip naudojama grafikos plokštė, ir leidžia pasirinkti grafikos sąsają, per kurią atvaizduojama PhotoCraft.
-	Quick Export Format	Greitojo eksporto formatas
-	Smaller File (8-bit)	Mažesnis failas (8 bitų)
-	Quick Export Location	Greitojo eksporto vieta
-	Ask where to export each time	Kiekvieną kartą klausti, kur eksportuoti
-	Export files to an assets folder next to the current document	Eksportuoti failus į išteklių aplanką šalia dabartinio dokumento
-	Quick Export Metadata	Greitojo eksporto metaduomenys
-	Quick Export Color Space	Greitojo eksporto spalvų erdvė
-	Use legacy “Export As”	Naudoti senąją komandą „Eksportuoti kaip“
-	Use compact export controls. Quick Export settings and files are unchanged.	Naudoti supaprastintus eksporto valdiklius. Greitojo eksporto nustatymai ir failai nekeičiami.
-	File Saving Options	Failų įrašymo parinktys
-	Image Previews	Vaizdų peržiūros
-	Never Save	Niekada neįrašyti
-	Always Save	Visada įrašyti
-	Ask When Saving	Klausti įrašant
-	File Extension	Failo plėtinys
-	Use Lower Case	Naudoti mažąsias raides
-	Use Upper Case	Naudoti didžiąsias raides
-	Save in Background	Įrašyti fone
-	Automatically Save Recovery Information Every	Automatiškai įrašyti atkūrimo informaciją kas
-	Recovery Interval	Atkūrimo intervalas
-	Do not append "copy" to filename when saving a copy	Įrašant kopiją, prie failo pavadinimo nepridėti „copy“
-	File Compatibility	Failų suderinamumas
-	Ignore EXIF Profile Tag	Nepaisyti EXIF profilio žymos
-	Ignore Rotation Metadata	Nepaisyti pasukimo metaduomenų
-	Ask Before Saving Layered TIFF Files	Prieš įrašant sluoksniuotus TIFF failus klausti
-	Maximize PSD and PSB File Compatibility	Maksimalus PSD ir PSB failų suderinamumas
-	Never	Niekada
-	Always	Visada
-	Recent File List Contains	Naujausių failų sąraše rodyti
-	More Options	Daugiau parinkčių
-	Save Full-Size Composite in .pcraft Files	Įrašyti viso dydžio sudėtinį vaizdą .pcraft failuose
-	Rasterize SVG groups deeper than	Rastruoti SVG grupes, kurių įdėjimo gylis viršija
-	Scripts folder	Scenarijų aplankas
-	Enable Gestures	Įjungti gestus
-	Zoom with Scroll Wheel	Keisti mastelį pelės ratuku
-	Animated Zoom	Animuojamas mastelio keitimas
-	Zoom Resizes Windows	Keičiant mastelį keisti langų dydį
-	Zoom Clicked Point to Center	Spustelėtą tašką centruoti keičiant mastelį
-	Use Shift Key for Tool Switch	Įrankiams perjungti naudoti klavišą „Shift“
-	Enable Flick Panning	Įjungti inercinį slinkimą
-	Double Click Layer Mask Launches Select and Mask Workspace	Dukart spustelėjus sluoksnio kaukę atverti sritį „Pažymėti ir maskuoti“
-	Vary Round Brush Hardness based on HUD vertical movement	Keisti apvalaus teptuko kietumą pagal HUD vertikalų judėjimą
-	Disable brush opacity based on HUD vertical movement	Išjungti teptuko nepermatomumo keitimą pagal HUD vertikalų judėjimą
-	Arrow Keys Rotate Brush Tip	Rodyklių klavišais pasukti teptuko kontūrą
-	Use Paintbrush Tip to Erase While Using a Stylus Eraser	Naudojant rašiklio trintuką trinti teptuko kontūru
-	Use WinTab	Naudoti „WinTab“
-	Snap Vector Tools and Transforms to Pixel Grid	Priderinti vektorinius įrankius ir transformacijas prie pikselių tinklelio
-	Show Reference Point when using Transform	Naudojant transformaciją rodyti atskaitos tašką
-	Show Tool Groups on Hover in the Toolbar	Užvedus žymeklį virš įrankių juostos rodyti įrankių grupes
-	Spring-loaded Tool Shortcuts	Laikinieji įrankių spartieji klavišai
-	Timing Sensitivity	Laiko jautrumas
-	Set your notification preferences.	Nustatykite pranešimų nuostatas.
-	System alerts (always active)	Sistemos įspėjimai (visada aktyvūs)
-	Error messages, legal consent requests and other messages the app needs.	Klaidų pranešimai, teisinio sutikimo užklausos ir kiti programai būtini pranešimai.
-	Tooltips	Paaiškinimai
-	Text-only tool labels on hover.	Užvedus žymeklį rodomi tik tekstiniai įrankių pavadinimai.
-	Enable quiet mode	Įjungti tylųjį režimą
-	Rich Tooltips	Išsamūs paaiškinimai
-	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.	Užvedus žymeklį virš įrankio juostoje, rodoma kortelė su jo pavadinimu, sparčiuoju klavišu ir funkcijos aprašymu.
-	Auto-Collapse Iconic Panels	Automatiškai sutraukti skydelius iki piktogramų
-	Auto-Show Hidden Panels	Automatiškai rodyti paslėptus skydelius
-	Open Documents as Tabs	Atverti dokumentus kortelėse
-	Enable Floating Document Window Docking	Leisti prijungti slankiuosius dokumentų langus
-	Large Tabs	Didelės kortelės
-	Align UI according to OS settings	Derinti sąsają pagal operacinės sistemos nustatymus
-	Enable Narrow Options Bar	Įjungti siaurą parinkčių juostą
-	Import Theme…	Importuoti temą…
-	You can also drop a .crafttheme file on any window.	Taip pat galite nutempti .crafttheme failą ant bet kurio lango.
-	The Artboards settings take effect only with GPU drawing in RGB documents.	Darbo sričių nustatymai įsigalioja tik naudojant GPU atvaizdavimą RGB dokumentuose.
-	Let Agents Connect	Leisti prisijungti agentams
-	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	DI programos, tokios kaip „Claude“, gali šiame lange atverti, redaguoti ir įrašyti dokumentus. Prisijungti gali tik šiame kompiuteryje veikiančios programos.
-	Open as Smart Object	Atverti kaip išmanųjį objektą
-	Apply automatic tone correction	Taikyti automatinį tonų koregavimą
-	Open in RAW Develop	Atverti RAW apdorojimo aplinkoje
-	Sidecars	Papildomi metaduomenų failai
-	Always use sidecar XMP files	Visada naudoti papildomus XMP failus
-	Ignore sidecar XMP files	Nepaisyti papildomų XMP failų
-	Demosaicing	Demozaiakavimas
-	Haptic Response	Lytėjimo grįžtamasis ryšys
-	A haptics-supporting device, Windows 11 build 28000 or later, and the Windows setting for Haptic Signals must all be present.	Turi būti prijungtas lytėjimo grįžtamąjį ryšį palaikantis įrenginys, įdiegta „Windows 11“ 28000 arba naujesnė versija ir įjungti „Windows“ lytėjimo signalų nustatymai.
-	Enable Haptic Feedback	Įjungti lytėjimo grįžtamąjį ryšį
-	Enable haptic feedback for supported pointer devices	Įjungti lytėjimo grįžtamąjį ryšį palaikomiems žymeklio įrenginiams
-	Text Options	Teksto parinktys
-	Use Smart Quotes	Naudoti tipografines kabutes
-	Enable Missing Glyph Protection	Įjungti trūkstamų glifų pakaitą
-	Show Font Names in English	Rodyti šriftų pavadinimus anglų kalba
-	Use ESC key to commit text	Tekstui patvirtinti naudoti klavišą „Esc“
-	Set default font size automatically	Automatiškai nustatyti numatytąjį šrifto dydį
-	Enable Type layer glyph alternates	Įjungti alternatyvius teksto sluoksnio glifus
-	Fill new type layers with placeholder text	Naujus teksto sluoksnius užpildyti vietaženkliu tekstu
-	Automatic detection of Bulleted and Numbered lists while typing	Rašant automatiškai atpažinti sąrašus su ženkleliais ir numeruotus sąrašus
-	Number of Recent Fonts to Display	Rodomų neseniai naudotų šriftų skaičius
-	Font Menu	Šriftų meniu
-	Spelling	Rašybos tikrinimas
-	Check Spelling as You Type	Tikrinti rašybą rašant
-	Text Engine	Teksto apdorojimo variklis
-	PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes right-to-left with left-to-right text on the same line.	PhotoCraft visuose teksto sluoksniuose naudoja vieną teksto apdorojimo variklį: jis formuoja sudėtingų rašto sistemų tekstą ir toje pačioje eilutėje derina rašymą iš dešinės į kairę su rašymu iš kairės į dešinę.
-	Enable Generator Plug-Ins.	Įjungti „Generator“ papildinius.
-	Use additional plug-ins folder	Naudoti papildomų papildinių aplanką
-	Additional plug-ins folder	Papildomų papildinių aplankas
-	Print Resolution:	Spausdinimo raiška:
-	Rulers:	Liniuotės:
-	Width:	Plotis:
-	Gutter:	Tarpas:
-	Close the save dialog first.	Pirmiausia užverkite įrašymo dialogo langą.
-	Close the Color Picker first.	Pirmiausia užverkite spalvų parinkiklį.
-	Close Advanced Graphics Processor Settings first.	Pirmiausia užverkite išplėstinius grafikos procesoriaus nustatymus.
-	Reset Preferences On Quit	Išeinant atkurti nuostatų numatytąsias reikšmes
-	Reset All Warning Dialogs	Iš naujo rodyti visus įspėjimų dialogus
-	Lists the built-in workspaces you deleted again.	Vėl pateikia ištrintų integruotų darbo sričių sąrašą.
-	Restore Default Workspaces	Atkurti numatytąsias darbo sritis
-	Color	Spalva
-	Color to use for out of gamut image areas	Spalva, naudojama už spalvų aprėpties ribų esančioms vaizdo sritims.
-	Cache Levels changed.	Pakeistas podėlio lygių skaičius.
-	Cache Tile Size changed.	Pakeistas podėlio bloko dydis.
-	Cache Levels and Cache Tile Size changed.	Pakeisti podėlio lygių skaičius ir podėlio bloko dydis.
-	Autosave is available.	Automatinis įrašymas pasiekiamas.
-	Autosave is off while background saving is off.	Automatinis įrašymas išjungtas, nes išjungtas įrašymas fone.
-	The autosave interval is available.	Automatinio įrašymo intervalas pasiekiamas.
-	The autosave interval is disabled.	Automatinio įrašymo intervalas išjungtas.
-	Rich Tooltips is off while quiet mode is on.	Įjungus tylųjį režimą, išsamūs paaiškinimai išjungiami.
-	Rich Tooltips is back to its own setting.	Išsamūs paaiškinimai vėl valdomi pagal atskirą jų nustatymą.
-	milliseconds	milisekundės
-	Preferences	Nuostatos
-	Opacity for the out of gamut colored areas	Už spalvų aprėpties ribų esančių sričių nepermatomumas.
-	How many undo steps each document keeps in the History panel. Applies at once.	Kiek atšaukimo veiksmų kiekvienas dokumentas saugo istorijos skydelyje. Pakeitimas įsigalioja iš karto.
-	How far the Histogram panel may scale a large document down before counting it: higher is faster, lower is more exact. Applies at once.	Kiek histogramos skydelis gali sumažinti didelio dokumento mastelį prieš jį analizuodamas: didesnė reikšmė spartesnė, mažesnė – tikslesnė. Pakeitimas įsigalioja iš karto.
-	How many of the fonts you used last the font menu lists at its top.	Kiek paskiausiai naudotų šriftų rodyti šriftų meniu viršuje.
-	Resolution	Raiška
-	Saved color profile unavailable	Įrašytas spalvų profilis nepasiekiamas
-	Simulate Paper & Ink	Imituoti popierių ir rašalą
-	Saved with the RAW defaults; it does not yet change how a raw is converted.	Įrašoma kartu su RAW numatytaisiais nustatymais; kol kas nekeičia RAW konvertavimo būdo.
-	Standard	Standartinis
-	Gridline Every	Tinklelio linijų intervalas
-	Print Resolution	Spausdinimo raiška
-	Print Resolution Unit	Spausdinimo raiškos matavimo vienetas
-	Set the resolution for new document presets destined for print	Nustatyti spausdinti skirtų naujų dokumentų išankstinių nuostatų raišką
-	Screen Resolution Unit	Ekrano raiškos matavimo vienetas
-	Set the resolution for new document presets destined for the screen	Nustatyti ekranui skirtų naujų dokumentų išankstinių nuostatų raišką
-	Width	Plotis
-	Width Unit	Pločio matavimo vienetas
-	Column size used for Crop and Image Size	Stulpelio dydis, naudojamas apkirpimo ir vaizdo dydžio įrankiuose
-	Gutter Unit	Tarpelio matavimo vienetas
-	Gutter width used for Crop and Image Size	Tarpelio plotis, naudojamas apkirpimo ir vaizdo dydžio įrankiuose
-	Pica size definition	Picos dydžio apibrėžimas
-	Line Color	Linijos spalva
-	Panel Color	Skydelio spalva
-	Dark	Tamsi
-	Red	Raudona
-	Orange	Oranžinė
-	Green	Žalia
-	Blue	Mėlyna
-	Purple	Violetinė
-	Transparency Grid Color	Skaidrumo tinklelio spalva
-	Grid Colors	Tinklelio spalvos
-	Colors to use for the transparency background	Skaidrumo fono spalvos
-	First transparency background color	Pirmoji skaidrumo fono spalva
-	Second transparency background color	Antroji skaidrumo fono spalva
-	Transparency preview	Skaidrumo peržiūra
-	Grid colors is now Custom.	Tinklelio spalvos dabar nustatytos pasirinktinai.
-	width	plotis
-	px	px
-	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.	Netinkama skaitinė reikšmė. Reikia įvesti skaičių nuo {low} iki {high}. Atkurta paskutinė tinkama reikšmė.
-	Available RAM: {ram} MB	Prieinama RAM: {ram} MB
-	Ideal Range: {low}-{high} MB	Rekomenduojamas intervalas: {low}–{high} MB
-	The most memory PhotoCraft may use for open documents, their History and its caches. The oldest History states go when a document needs more. Applies at once; the memory is not reserved in advance.	Didžiausias atminties kiekis, kurį PhotoCraft gali naudoti atvertiems dokumentams, jų istorijai ir podėliams. Prireikus daugiau atminties pašalinamos seniausios istorijos būsenos. Pakeitimas įsigalioja iš karto; atmintis iš anksto nerezervuojama.
-	MB ({percent}%)	MB ({percent} %)
-	{mb} MB ({percent}%)	{mb} MB ({percent} %)
-	Use Less Memory	Naudoti mažiau atminties
-	Lowers the amount by 1% of the available RAM.	Sumažina naudojamos atminties kiekį 1 % prieinamos RAM.
-	Use More Memory	Naudoti daugiau atminties
-	Raises the amount by 1% of the available RAM.	Padidina naudojamos atminties kiekį 1 % prieinamos RAM.
-	The most memory each open document may use for its pixels and History, in MB. Applies at once.	Didžiausias atminties kiekis MB, kurį kiekvienas atvertas dokumentas gali naudoti pikseliams ir istorijai. Pakeitimas įsigalioja iš karto.
-	The graphics interface PhotoCraft draws through; Auto picks one that works here. Applies at next launch.	Grafikos sąsaja, per kurią PhotoCraft atvaizduoja vaizdą. Automatinis režimas parenka šiame kompiuteryje veikiančią sąsają. Pakeitimas įsigalioja kitą kartą paleidus programą.
-	Which graphics card draws the window and the canvas on a computer with more than one. Applies at next launch.	Kuri vaizdo plokštė atvaizduoja programos langą ir drobę, kai kompiuteryje yra kelios vaizdo plokštės. Pakeitimas įsigalioja kitą kartą paleidus programą.
-	Clear	Išvalyti
-	PhotoCraft can't keep an appearance of its own yet: these settings apply to all Craft apps.	Kol kas PhotoCraft negali turėti atskiros išvaizdos: šie nustatymai taikomi visoms „Craft“ programoms.
-	PhotoCraft doesn't follow Contrast and Motion yet.	Kol kas PhotoCraft neatsižvelgia į kontrasto ir animacijos nustatymus.
-	PhotoCraft can't import theme files yet.	Kol kas PhotoCraft negali importuoti temų failų.
-	PhotoCraft can't remove theme files yet.	Kol kas PhotoCraft negali pašalinti temų failų.
-	{app} Edit Log	„{app}“ veiksmų žurnalas
-	Log (*.txt)	Žurnalas (*.txt)
-	The log file could not be created: {error}	Nepavyko sukurti žurnalo failo: {error}
-	Save Log Items To:	Įrašyti žurnalo įrašus į:
-	Save Log Items To	Įrašyti žurnalo įrašus į
-	Metadata	Metaduomenys
-	Text File	Tekstinis failas
-	Both	Abu
-	Choose…	Pasirinkti…
-	Edit Log Items	Redaguoti žurnalo įrašus
-	Move selected Scratch Disk up	Perkelti pasirinktą laikinųjų duomenų diską aukštyn
-	Move selected Scratch Disk down	Perkelti pasirinktą laikinųjų duomenų diską žemyn
-	Unknown	Nežinoma
-	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.	Dabartinis laikinųjų duomenų aplankas ({path}) nepateikia informacijos apie laisvą vietą, todėl PhotoCraft negali sustabdyti įrašymo prieš užsipildant diskui. Be laikinųjų duomenų dydžio ribos dideliems failams jame taip pat neskiriama papildomos vietos. Šis įspėjimas taikomas dabartinei konfigūracijai; aukščiau atlikti pakeitimai įsigalios paspaudus „Taikyti“ arba „Gerai“. Nustatykite ribą arba naudokite vietinį diską.
-	Scratch disk order	Laikinųjų duomenų diskų tvarka
-	How hard you press the pen maps to how strongly the brush paints. Drag the points to reshape the curve.	Rašiklio spaudimo stiprumas lemia, kaip stipriai teptukas piešia. Vilkite taškus, kad pakeistumėte kreivės formą.
-	Brush strength follows pen pressure evenly.	Teptuko stiprumas tolygiai priklauso nuo rašiklio spaudimo.
-	A light touch already paints strongly.	Net ir lengvai spaudžiant piešiama stipriai.
-	It takes a firm press to paint at full strength.	Norint piešti visu stiprumu, reikia stipriai spausti.
-	Pressure Curve	Spaudimo kreivė
-	Painting Cursor	Piešimo žymeklis
-	Painting tools show their tool icon as the pointer.	Piešimo įrankiai žymekliu rodo savo įrankio piktogramą.
-	Painting tools show a crosshair as the pointer.	Piešimo įrankiai žymekliu rodo kryželį.
-	The brush outline marks where the brush paints at half strength.	Teptuko kontūras žymi sritį, kurioje teptukas piešia pusės stiprumo intensyvumu.
-	The brush outline marks the whole area the brush covers.	Teptuko kontūras žymi visą teptuko dengiamą sritį.
-	Draws a crosshair at the center of the brush outline.	Teptuko kontūro centre rodo kryželį.
-	Shows just a crosshair during a stroke, which keeps large brushes responsive.	Piešimo metu rodo tik kryželį, todėl dideli teptukai veikia sklandžiau.
-	Hides the cursor during a stroke, which keeps large brushes responsive.	Piešimo metu paslepia žymeklį, todėl dideli teptukai veikia sklandžiau.
-	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	Kai glodinant potėpis atsilieka nuo žymeklio, linija sujungia potėpį su žymekliu.
-	Brush Leash Color:	Teptuko vedimo linijos spalva:
-	Brush Leash Color	Teptuko vedimo linijos spalva
-	The color of the line that joins a smoothed stroke to the pointer.	Linijos, jungiančios glodinant atsiliekantį potėpį su žymekliu, spalva.
-	Other Cursor	Kitas žymeklis
-	Other tools show their tool icon as the pointer.	Kiti įrankiai žymekliu rodo savo įrankio piktogramą.
-	Other tools show a crosshair as the pointer.	Kiti įrankiai žymekliu rodo kryželį.
-	Color:	Spalva:
-	Brush Preview Color	Teptuko peržiūros spalva
-	The color of the preview shown while you edit a brush.	Peržiūros, rodomos redaguojant teptuką, spalva.
-	Bold	Pusjuodis
-	How thick the brush outline is drawn on the canvas.	Kokio storio teptuko kontūras rodomas drobėje.
-	A RAW Develop preset needs a name.	RAW apdorojimo išankstinei nuostatai reikia pavadinimo.
-	Choose a RAW Develop settings file with supported adjustments and no crop.	Pasirinkite RAW apdorojimo nustatymų failą, kuriame yra palaikomų koregavimų ir nėra apkirpimo.
-	Factory Default	Gamykliniai numatytieji nustatymai
-	Camera-Matched Rendering	Atvaizdavimas pagal fotoaparato charakteristikas
-	Use Global Default	Naudoti bendruosius numatytuosius nustatymus
-	Global Opening Default	Bendrasis atvėrimo numatytasis nustatymas
-	Import RAW Develop Preset…	Importuoti RAW apdorojimo išankstinę nuostatą…
-	Add an XMP file created with Save Settings in RAW Develop.	Pridėti XMP failą, sukurtą RAW apdorojimo aplinkoje naudojant komandą „Įrašyti nustatymus“.
-	Remove Selected Preset	Pašalinti pasirinktą išankstinę nuostatą
-	Remove this preset and reset its camera defaults to Factory Default.	Pašalinti šią išankstinę nuostatą ir atkurti fotoaparato numatytuosius nustatymus į gamyklinius.
-	Use Specific Defaults by Camera Model	Naudoti konkretaus fotoaparato modelio numatytuosius nustatymus
-	Override the global opening default for selected camera models.	Pasirinktiems fotoaparatų modeliams taikyti ne bendrąjį, o atskirą atvėrimo numatytąjį nustatymą.
-	No RAW Images Open	Neatidaryta RAW vaizdų
-	Available Camera Models	Galimi fotoaparatų modeliai
-	Show Serial Numbers	Rodyti serijos numerius
-	Default for Selected Camera	Pasirinkto fotoaparato numatytasis nustatymas
-	Set Camera Default	Nustatyti fotoaparato numatytąjį nustatymą
-	Opening Default	Atvėrimo numatytasis nustatymas
-	Opening Default for {camera}	Fotoaparato „{camera}“ atvėrimo numatytasis nustatymas
-	Application Menus	Programos meniu
-	Application Menu Command	Programos meniu komanda
-	Search in Application Menus	Ieškoti programos meniu
-	Panel Menus	Skydelių meniu
-	Panel Menu Command	Skydelio meniu komanda
-	Search in Panel Menus	Ieškoti skydelių meniu
-	Tools	Įrankiai
-	Tool Panel Command	Įrankių skydelio komanda
-	Search in Tools	Ieškoti įrankiuose
-	Taskspaces	Užduočių sritys
-	Taskspace Command	Užduočių srities komanda
-	Search in Taskspaces	Ieškoti užduočių srityse
-	A menu set file was not read: {error}	Nepavyko perskaityti meniu rinkinio failo: {error}
-	Shortcuts For:	Spartieji klavišai:
-	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	Norėdami pakeisti spartųjį klavišą, pasirinkite keistiną rinkinį arba sukurkite jo kopiją naudodami „Naujas rinkinys“. Spustelėkite komandos spartųjį klavišą, paspauskite norimus klavišus, tada pasirinkite „Patvirtinti“ arba paspauskite „Enter“. Mygtukas „Gerai“ įrašo rinkinį.
-	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{key} yra netinkamas spartusis klavišas. Įrankių spartiesiems klavišams galima naudoti tik A–Z raides.
-	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} yra netinkamas spartusis klavišas. Meniu komandų sparčiuosiuose klavišuose turi būti „Ctrl“ ir (arba) funkcinis klavišas F.
-	If you continue, you will change these shortcuts already in use:	Jei tęsite, pakeisite šiuo metu naudojamus sparčiuosius klavišus:
-	Apply to All Commands	Taikyti visoms komandoms
-	This key is free, but an action can be given it too, and then the action runs instead of this command.	Šis klavišas laisvas, tačiau jam taip pat galima priskirti veiksmą. Tokiu atveju vietoj šios komandos bus vykdomas tas veiksmas.
-	The keyboard shortcuts were not saved: {error}	Nepavyko įrašyti sparčiųjų klavišų: {error}
-	The menus were not saved: {error}	Nepavyko įrašyti meniu: {error}
-	The menu set was not saved: {error}	Nepavyko įrašyti meniu rinkinio: {error}
-	Use Legacy Undo Shortcuts	Naudoti senuosius atšaukimo sparčiuosius klavišus
-	Use Legacy Channel Shortcuts	Naudoti senuosius kanalų sparčiuosius klavišus
-	These tool shortcuts were ignored, because tools can only use A-Z: {keys}	Šie įrankių spartieji klavišai nepaisyti, nes įrankiams galima naudoti tik A–Z raides: {keys}
-	The menu set was not deleted: {error}	Nepavyko ištrinti meniu rinkinio: {error}
-	{error} and {n} more	{error} ir dar {n}
-	a menu set named {name} already exists	Meniu rinkinys pavadinimu „{name}“ jau yra
-	Yes	Taip
-	No	Ne
-	Cancel	Atšaukti
-	Set	Rinkinys
-	Save all changes to the current set of menus	Įrašyti visus dabartinio meniu rinkinio pakeitimus
-	Create a new set based on the current set of menus	Sukurti naują rinkinį pagal dabartinį meniu rinkinį
-	Delete the current set of menus	Ištrinti dabartinį meniu rinkinį
-	Menu For	Meniu, skirtas
-	Search	Ieškoti
-	Match Case	Skirti didžiąsias ir mažąsias raides
-	To turn off menu colors, go to the Interface Preference panel and uncheck Show Menu Colors.	Norėdami išjungti meniu spalvas, atverkite sąsajos nuostatas ir panaikinkite parinkties „Rodyti meniu spalvas“ žymėjimą.
-	Could not define the custom shape because the current path is empty.	Nepavyko apibrėžti pasirinktinės figūros, nes dabartinis kontūras tuščias.
-	There are no presets to migrate from an earlier version.	Nėra išankstinių nuostatų, kurias būtų galima perkelti iš ankstesnės versijos.
-	OK	Gerai
-	Another question is open.	Jau atvertas kitas klausimo dialogas.
-	Save a Copy will stop adding \	Įrašant kopiją prie failo pavadinimo nebebus pridedama „\“
-	Preferences weren't saved: {error}	Nepavyko įrašyti nuostatų: {error}
-	RAW Develop Settings	RAW apdorojimo nustatymai
+	New Document Preset Resolutions
+	Column Size
+	Point/Pica Size
+	Screen Resolution
+	Screen Resolution:
+	Transparency Settings
+	Grid Colors:
+	Painting Cursors
+	Other Cursors
+	Normal Brush Tip
+	Full Size Brush Tip
+	Brush Tip Outline
+	Show Crosshair in Brush Tip
+	Show Only Crosshair While Painting
+	No Cursor While Painting
+	Show Brush Leash While Smoothing
+	Active?
+	Drive
+	Free Space
+	Startup
+	System temp folder: {path}
+	You can also change your scratch disks by holding control-alt when launching PhotoCraft.
+	Scratch Size Limit (MB, 0 = No Limit)
+	Sets few cache levels and small tiles, for small images with many layers.
+	Sets the cache levels and tile size of a new install, for images of ordinary size.
+	Sets many cache levels and large tiles, for very large images.
+	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.
+	Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws through.
+	Quick Export Format
+	Smaller File (8-bit)
+	Quick Export Location
+	Ask where to export each time
+	Export files to an assets folder next to the current document
+	Quick Export Metadata
+	Quick Export Color Space
+	Use legacy “Export As”
+	Use compact export controls. Quick Export settings and files are unchanged.
+	File Saving Options
+	Image Previews
+	Never Save
+	Always Save
+	Ask When Saving
+	File Extension
+	Use Lower Case
+	Use Upper Case
+	Save in Background
+	Automatically Save Recovery Information Every
+	Recovery Interval
+	Do not append "copy" to filename when saving a copy
+	File Compatibility
+	Ignore EXIF Profile Tag
+	Ignore Rotation Metadata
+	Ask Before Saving Layered TIFF Files
+	Maximize PSD and PSB File Compatibility
+	Never
+	Always
+	Recent File List Contains
+	More Options
+	Save Full-Size Composite in .pcraft Files
+	Rasterize SVG groups deeper than
+	Scripts folder
+	Enable Gestures
+	Zoom with Scroll Wheel
+	Animated Zoom
+	Zoom Resizes Windows
+	Zoom Clicked Point to Center
+	Use Shift Key for Tool Switch
+	Enable Flick Panning
+	Double Click Layer Mask Launches Select and Mask Workspace
+	Vary Round Brush Hardness based on HUD vertical movement
+	Disable brush opacity based on HUD vertical movement
+	Arrow Keys Rotate Brush Tip
+	Use Paintbrush Tip to Erase While Using a Stylus Eraser
+	Use WinTab
+	Snap Vector Tools and Transforms to Pixel Grid
+	Show Reference Point when using Transform
+	Show Tool Groups on Hover in the Toolbar
+	Spring-loaded Tool Shortcuts
+	Timing Sensitivity
+	Set your notification preferences.
+	System alerts (always active)
+	Error messages, legal consent requests and other messages the app needs.
+	Tooltips
+	Text-only tool labels on hover.
+	Enable quiet mode
+	Rich Tooltips
+	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.
+	Auto-Collapse Iconic Panels
+	Auto-Show Hidden Panels
+	Open Documents as Tabs
+	Enable Floating Document Window Docking
+	Large Tabs
+	Align UI according to OS settings
+	Enable Narrow Options Bar
+	Import Theme…
+	You can also drop a .crafttheme file on any window.
+	The Artboards settings take effect only with GPU drawing in RGB documents.
+	Let Agents Connect
+	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.
+	Open as Smart Object
+	Apply automatic tone correction
+	Open in RAW Develop
+	Sidecars
+	Always use sidecar XMP files
+	Ignore sidecar XMP files
+	Demosaicing
+	Haptic Response
+	A haptics-supporting device, Windows 11 build 28000 or later, and the Windows setting for Haptic Signals must all be present.
+	Enable Haptic Feedback
+	Enable haptic feedback for supported pointer devices
+	Text Options
+	Use Smart Quotes
+	Enable Missing Glyph Protection
+	Show Font Names in English
+	Use ESC key to commit text
+	Set default font size automatically
+	Enable Type layer glyph alternates
+	Fill new type layers with placeholder text
+	Automatic detection of Bulleted and Numbered lists while typing
+	Number of Recent Fonts to Display
+	Font Menu
+	Spelling
+	Check Spelling as You Type
+	Text Engine
+	PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes right-to-left with left-to-right text on the same line.
+	Enable Generator Plug-Ins.
+	Use additional plug-ins folder
+	Additional plug-ins folder
+	Rulers:
+	Width:
+	Gutter:
+	Close the save dialog first.
+	Close the Color Picker first.
+	Close Advanced Graphics Processor Settings first.
+	Reset Preferences On Quit
+	Reset All Warning Dialogs
+	Lists the built-in workspaces you deleted again.
+	Restore Default Workspaces
+	Color
+	Color to use for out of gamut image areas
+	Cache Levels changed.
+	Cache Tile Size changed.
+	Cache Levels and Cache Tile Size changed.
+	Autosave is available.
+	Autosave is off while background saving is off.
+	The autosave interval is available.
+	The autosave interval is disabled.
+	Rich Tooltips is off while quiet mode is on.
+	Rich Tooltips is back to its own setting.
+	milliseconds
+	Preferences
+	Opacity for the out of gamut colored areas
+	How many undo steps each document keeps in the History panel. Applies at once.
+	How far the Histogram panel may scale a large document down before counting it: higher is faster, lower is more exact. Applies at once.
+	How many of the fonts you used last the font menu lists at its top.
+	Resolution
+	Saved color profile unavailable
+	Simulate Paper & Ink
+	Saved with the RAW defaults; it does not yet change how a raw is converted.
+	Standard
+	Gridline Every
+	Print Resolution
+	Print Resolution Unit
+	Set the resolution for new document presets destined for print
+	Screen Resolution Unit
+	Set the resolution for new document presets destined for the screen
+	Width
+	Width Unit
+	Column size used for Crop and Image Size
+	Gutter Unit
+	Gutter width used for Crop and Image Size
+	Pica size definition
+	Line Color
+	Panel Color
+	Dark
+	Red
+	Orange
+	Green
+	Blue
+	Purple
+	Transparency Grid Color
+	Grid Colors
+	Colors to use for the transparency background
+	First transparency background color
+	Second transparency background color
+	Transparency preview
+	Grid colors is now Custom.
+	width
+	px
+	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.
+	Available RAM: {ram} MB
+	Ideal Range: {low}-{high} MB
+	The most memory PhotoCraft may use for open documents, their History and its caches. The oldest History states go when a document needs more. Applies at once; the memory is not reserved in advance.
+	MB ({percent}%)
+	{mb} MB ({percent}%)
+	Use Less Memory
+	Lowers the amount by 1% of the available RAM.
+	Use More Memory
+	Raises the amount by 1% of the available RAM.
+	The most memory each open document may use for its pixels and History, in MB. Applies at once.
+	The graphics interface PhotoCraft draws through; Auto picks one that works here. Applies at next launch.
+	Which graphics card draws the window and the canvas on a computer with more than one. Applies at next launch.
+	Clear
+	PhotoCraft can't keep an appearance of its own yet: these settings apply to all Craft apps.
+	PhotoCraft doesn't follow Contrast and Motion yet.
+	PhotoCraft can't import theme files yet.
+	PhotoCraft can't remove theme files yet.
+	{app} Edit Log
+	Log (*.txt)
+	The log file could not be created: {error}
+	Save Log Items To:
+	Save Log Items To
+	Metadata
+	Text File
+	Both
+	Choose…
+	Edit Log Items
+	Move selected Scratch Disk up
+	Move selected Scratch Disk down
+	Unknown
+	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.
+	Scratch disk order
+	How hard you press the pen maps to how strongly the brush paints. Drag the points to reshape the curve.
+	Brush strength follows pen pressure evenly.
+	A light touch already paints strongly.
+	It takes a firm press to paint at full strength.
+	Pressure Curve
+	Painting Cursor
+	Painting tools show their tool icon as the pointer.
+	Painting tools show a crosshair as the pointer.
+	The brush outline marks where the brush paints at half strength.
+	The brush outline marks the whole area the brush covers.
+	Draws a crosshair at the center of the brush outline.
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.
+	Hides the cursor during a stroke, which keeps large brushes responsive.
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.
+	Brush Leash Color:
+	Brush Leash Color
+	The color of the line that joins a smoothed stroke to the pointer.
+	Other Cursor
+	Other tools show their tool icon as the pointer.
+	Other tools show a crosshair as the pointer.
+	Color:
+	Brush Preview Color
+	The color of the preview shown while you edit a brush.
+	Bold
+	How thick the brush outline is drawn on the canvas.
+	A RAW Develop preset needs a name.
+	Choose a RAW Develop settings file with supported adjustments and no crop.
+	Factory Default
+	Camera-Matched Rendering
+	Use Global Default
+	Global Opening Default
+	Import RAW Develop Preset…
+	Add an XMP file created with Save Settings in RAW Develop.
+	Remove Selected Preset
+	Remove this preset and reset its camera defaults to Factory Default.
+	Use Specific Defaults by Camera Model
+	Override the global opening default for selected camera models.
+	No RAW Images Open
+	Available Camera Models
+	Show Serial Numbers
+	Default for Selected Camera
+	Set Camera Default
+	Opening Default
+	Opening Default for {camera}
+	Application Menus
+	Application Menu Command
+	Search in Application Menus
+	Panel Menus
+	Panel Menu Command
+	Search in Panel Menus
+	Tools
+	Tool Panel Command
+	Search in Tools
+	Taskspaces
+	Taskspace Command
+	Search in Taskspaces
+	A menu set file was not read: {error}
+	Shortcuts For:
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.
+	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.
+	If you continue, you will change these shortcuts already in use:
+	Apply to All Commands
+	This key is free, but an action can be given it too, and then the action runs instead of this command.
+	The keyboard shortcuts were not saved: {error}
+	The menus were not saved: {error}
+	The menu set was not saved: {error}
+	Use Legacy Undo Shortcuts
+	Use Legacy Channel Shortcuts
+	These tool shortcuts were ignored, because tools can only use A-Z: {keys}
+	The menu set was not deleted: {error}
+	{error} and {n} more
+	a menu set named {name} already exists
+	Yes
+	No
+	Cancel
+	Set
+	Save all changes to the current set of menus
+	Create a new set based on the current set of menus
+	Delete the current set of menus
+	Menu For
+	Search
+	Match Case
+	To turn off menu colors, go to the Interface Preference panel and uncheck Show Menu Colors.
+	Could not define the custom shape because the current path is empty.
+	There are no presets to migrate from an earlier version.
+	OK
+	Another question is open.
+	Save a Copy will stop adding \
+	Preferences weren't saved: {error}
+	RAW Develop Settings
