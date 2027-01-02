@@ -5849,3 +5849,11 @@ shape	Appearance	Išvaizda
 @id	window.panel.tools	Įrankiai
 @id	window.panel.contextualTaskBar	Kontekstinė užduočių juosta
 	Plug-ins you install are listed here, ready to run.	Čia pateikiami įdiegti papildiniai, paruošti naudoti.
+
+	Active?	Aktyvus?
+	Drive	Diskas
+	Free Space	Laisva vieta
+	Startup	Paleidimo metu
+	System temp folder: {path}	Sistemos laikinųjų failų aplankas: {path}
+	You can also change your scratch disks by holding control-alt when launching PhotoCraft.	Taip pat galite pakeisti laikinųjų diskų nustatymus paleisdami PhotoCraft ir laikydami nuspaudę Ctrl + Alt.
+	Scratch Size Limit (MB, 0 = No Limit)	Laikinojo disko dydžio riba (MB, 0 – neribojama)
