@@ -4314,3 +4314,12 @@ shape	Appearance
 	Screen Resolution:	Ekrano raiška:
 	Transparency Settings	Skaidrumo nustatymai
 	Grid Colors:	Tinklelio spalvos:
+	Painting Cursors	Piešimo žymekliai
+	Other Cursors	Kiti žymekliai
+	Normal Brush Tip	Įprastas teptuko kontūras
+	Full Size Brush Tip	Viso dydžio teptuko kontūras
+	Brush Tip Outline	Teptuko kontūro linija
+	Show Crosshair in Brush Tip	Rodyti kryželį teptuko kontūre
+	Show Only Crosshair While Painting	Piešiant rodyti tik kryželį
+	No Cursor While Painting	Piešiant nerodyti žymeklio
+	Show Brush Leash While Smoothing	Glodinant rodyti teptuko vedimo liniją
