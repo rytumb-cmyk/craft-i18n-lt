@@ -4352,3 +4352,8 @@ shape	Appearance
 	System temp folder: {path}	Sistemos laikinųjų failų aplankas: {path}
 	You can also change your scratch disks by holding control-alt when launching PhotoCraft.	Taip pat galite pakeisti laikinųjų diskų nustatymus paleisdami PhotoCraft ir laikydami nuspaudę Ctrl + Alt.
 	Scratch Size Limit (MB, 0 = No Limit)	Laikinojo disko dydžio riba (MB, 0 – neribojama)
+	Sets few cache levels and small tiles, for small images with many layers.	Nustato nedaug podėlio lygių ir mažas plyteles, skirtas mažiems vaizdams su daug sluoksnių.
+	Sets the cache levels and tile size of a new install, for images of ordinary size.	Nustato naujo įdiegimo podėlio lygius ir plytelių dydį, skirtus įprasto dydžio vaizdams.
+	Sets many cache levels and large tiles, for very large images.	Nustato daug podėlio lygių ir dideles plyteles, skirtas labai dideliems vaizdams.
+	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.	Jei grafikos plokštė veikia, drobė atvaizduojama ja, kitu atveju – procesoriumi. Pakeitimas įsigalioja kitą kartą paleidus programą; išjungus šią parinktį, RAW apdorojimas iškart perkeliamas į procesorių.
+	Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws through.	Parodo, kaip naudojama grafikos plokštė, ir leidžia pasirinkti grafikos sąsają, per kurią atvaizduojama PhotoCraft.
