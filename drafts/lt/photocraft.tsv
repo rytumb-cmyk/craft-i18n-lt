@@ -4357,3 +4357,74 @@ shape	Appearance
 	Sets many cache levels and large tiles, for very large images.	Nustato daug podėlio lygių ir dideles plyteles, skirtas labai dideliems vaizdams.
 	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.	Jei grafikos plokštė veikia, drobė atvaizduojama ja, kitu atveju – procesoriumi. Pakeitimas įsigalioja kitą kartą paleidus programą; išjungus šią parinktį, RAW apdorojimas iškart perkeliamas į procesorių.
 	Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws through.	Parodo, kaip naudojama grafikos plokštė, ir leidžia pasirinkti grafikos sąsają, per kurią atvaizduojama PhotoCraft.
+	Quick Export Format	Greitojo eksporto formatas
+	Smaller File (8-bit)	Mažesnis failas (8 bitų)
+	Quick Export Location	Greitojo eksporto vieta
+	Ask where to export each time	Kiekvieną kartą klausti, kur eksportuoti
+	Export files to an assets folder next to the current document	Eksportuoti failus į išteklių aplanką šalia dabartinio dokumento
+	Quick Export Metadata	Greitojo eksporto metaduomenys
+	Quick Export Color Space	Greitojo eksporto spalvų erdvė
+	Use legacy “Export As”	Naudoti senąją komandą „Eksportuoti kaip“
+	Use compact export controls. Quick Export settings and files are unchanged.	Naudoti supaprastintus eksporto valdiklius. Greitojo eksporto nustatymai ir failai nekeičiami.
+	File Saving Options	Failų įrašymo parinktys
+	Image Previews	Vaizdų peržiūros
+	Never Save	Niekada neįrašyti
+	Always Save	Visada įrašyti
+	Ask When Saving	Klausti įrašant
+	File Extension	Failo plėtinys
+	Use Lower Case	Naudoti mažąsias raides
+	Use Upper Case	Naudoti didžiąsias raides
+	Save in Background	Įrašyti fone
+	Automatically Save Recovery Information Every	Automatiškai įrašyti atkūrimo informaciją kas
+	Recovery Interval	Atkūrimo intervalas
+	Do not append "copy" to filename when saving a copy	Įrašant kopiją, prie failo pavadinimo nepridėti „copy“
+	File Compatibility	Failų suderinamumas
+	Ignore EXIF Profile Tag	Nepaisyti EXIF profilio žymos
+	Ignore Rotation Metadata	Nepaisyti pasukimo metaduomenų
+	Ask Before Saving Layered TIFF Files	Prieš įrašant sluoksniuotus TIFF failus klausti
+	Maximize PSD and PSB File Compatibility	Maksimalus PSD ir PSB failų suderinamumas
+	Never	Niekada
+	Always	Visada
+	Recent File List Contains	Naujausių failų sąraše rodyti
+	More Options	Daugiau parinkčių
+	Save Full-Size Composite in .pcraft Files	Įrašyti viso dydžio sudėtinį vaizdą .pcraft failuose
+	Rasterize SVG groups deeper than	Rastruoti SVG grupes, kurių įdėjimo gylis viršija
+	Scripts folder	Scenarijų aplankas
+	Enable Gestures	Įjungti gestus
+	Zoom with Scroll Wheel	Keisti mastelį pelės ratuku
+	Animated Zoom	Animuojamas mastelio keitimas
+	Zoom Resizes Windows	Keičiant mastelį keisti langų dydį
+	Zoom Clicked Point to Center	Spustelėtą tašką centruoti keičiant mastelį
+	Use Shift Key for Tool Switch	Įrankiams perjungti naudoti klavišą „Shift“
+	Enable Flick Panning	Įjungti inercinį slinkimą
+	Double Click Layer Mask Launches Select and Mask Workspace	Dukart spustelėjus sluoksnio kaukę atverti sritį „Pažymėti ir maskuoti“
+	Vary Round Brush Hardness based on HUD vertical movement	Keisti apvalaus teptuko kietumą pagal HUD vertikalų judėjimą
+	Disable brush opacity based on HUD vertical movement	Išjungti teptuko nepermatomumo keitimą pagal HUD vertikalų judėjimą
+	Arrow Keys Rotate Brush Tip	Rodyklių klavišais pasukti teptuko kontūrą
+	Use Paintbrush Tip to Erase While Using a Stylus Eraser	Naudojant rašiklio trintuką trinti teptuko kontūru
+	Use WinTab	Naudoti „WinTab“
+	Snap Vector Tools and Transforms to Pixel Grid	Priderinti vektorinius įrankius ir transformacijas prie pikselių tinklelio
+	Show Reference Point when using Transform	Naudojant transformaciją rodyti atskaitos tašką
+	Show Tool Groups on Hover in the Toolbar	Užvedus žymeklį virš įrankių juostos rodyti įrankių grupes
+	Spring-loaded Tool Shortcuts	Laikinieji įrankių spartieji klavišai
+	Timing Sensitivity	Laiko jautrumas
+	Set your notification preferences.	Nustatykite pranešimų nuostatas.
+	System alerts (always active)	Sistemos įspėjimai (visada aktyvūs)
+	Error messages, legal consent requests and other messages the app needs.	Klaidų pranešimai, teisinio sutikimo užklausos ir kiti programai būtini pranešimai.
+	Tooltips	Paaiškinimai
+	Text-only tool labels on hover.	Užvedus žymeklį rodomi tik tekstiniai įrankių pavadinimai.
+	Enable quiet mode	Įjungti tylųjį režimą
+	Rich Tooltips	Išsamūs paaiškinimai
+	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.	Užvedus žymeklį virš įrankio juostoje, rodoma kortelė su jo pavadinimu, sparčiuoju klavišu ir funkcijos aprašymu.
+	Auto-Collapse Iconic Panels	Automatiškai sutraukti skydelius iki piktogramų
+	Auto-Show Hidden Panels	Automatiškai rodyti paslėptus skydelius
+	Open Documents as Tabs	Atverti dokumentus kortelėse
+	Enable Floating Document Window Docking	Leisti prijungti slankiuosius dokumentų langus
+	Large Tabs	Didelės kortelės
+	Align UI according to OS settings	Derinti sąsają pagal operacinės sistemos nustatymus
+	Enable Narrow Options Bar	Įjungti siaurą parinkčių juostą
+	Import Theme…	Importuoti temą…
+	You can also drop a .crafttheme file on any window.	Taip pat galite nutempti .crafttheme failą ant bet kurio lango.
+	The Artboards settings take effect only with GPU drawing in RGB documents.	Darbo sričių nustatymai įsigalioja tik naudojant GPU atvaizdavimą RGB dokumentuose.
+	Let Agents Connect	Leisti prisijungti agentams
+	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	DI programos, tokios kaip „Claude“, gali šiame lange atverti, redaguoti ir įrašyti dokumentus. Prisijungti gali tik šiame kompiuteryje veikiančios programos.
