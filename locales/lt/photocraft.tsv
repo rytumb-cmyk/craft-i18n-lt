@@ -6169,3 +6169,33 @@ shape	Appearance	Išvaizda
 	Save a Copy will stop adding \	Įrašant kopiją prie failo pavadinimo nebebus pridedama „\“
 	Preferences weren't saved: {error}	Nepavyko įrašyti nuostatų: {error}
 	RAW Develop Settings	RAW apdorojimo nustatymai
+	System temp folder:	Sistemos laikinųjų failų aplankas:
+	Add Disk	Pridėti diską
+	Scratch Size Limit (MB, 0 = No Limit):	Laikinųjų diskų vietos riba (MB, 0 – neribojama):
+	Advanced Settings...	Išplėstiniai nustatymai...
+	GPU memory (MB, 0 = auto):	GPU atmintis (MB, 0 – automatiškai):
+	Effect Cache (MB):	Efektų podėlis (MB):
+	Set your notification preferences:	Nustatykite pranešimų nuostatas:
+	System alerts (always active):	Sistemos įspėjimai (visada aktyvūs):
+	Image Previews:	Vaizdų peržiūros:
+	File Extension:	Failo plėtinys:
+	Recovery Interval:	Atkūrimo intervalas:
+	Do not append “copy” to filename when saving a copy	Išsaugant kopiją, prie failo pavadinimo nepridėti „copy“
+	Maximize PSD and PSB File Compatibility:	Maksimalus PSD ir PSB failų suderinamumas:
+	Recent File List Contains:	Naujausių failų sąrašo elementų skaičius:
+	Pdf dpi:	PDF raiška (taškais colyje):
+	Pdf first page:	Pirmasis PDF puslapis:
+	Pdf last page:	Paskutinis PDF puslapis:
+	Rasterize SVG groups, whose nesting depth exceeds:	Rastruoti SVG grupes, kurių įdėjimo gylis viršija:
+	Recently used files:	Neseniai naudoti failai:
+	LUT folder:	LUT aplankas:
+	Scripts folder:	Scenarijų aplankas:
+	Flick Panning	Greitas slinkimas
+	Timing Sensitivity:	Laiko jautrumas:
+	Show Transformation Values:	Rodyti transformavimo reikšmes:
+	UI Language:	Sąsajos kalba:
+	UI Font Size:	Sąsajos šrifto dydis:
+	PostScript (72 points per inch)	PostScript (72 taškai colyje)
+	Traditional (72.27 points per inch)	Tradicinis (72,27 taško colyje)
+	Number of Recent Fonts to Display:	Rodomų neseniai naudotų šriftų skaičius:
+	Text layer options	Teksto sluoksnio parinktys
