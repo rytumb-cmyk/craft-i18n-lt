@@ -4323,3 +4323,10 @@ shape	Appearance
 	Show Only Crosshair While Painting	Piešiant rodyti tik kryželį
 	No Cursor While Painting	Piešiant nerodyti žymeklio
 	Show Brush Leash While Smoothing	Glodinant rodyti teptuko vedimo liniją
+	Active?	Aktyvus?
+	Drive	Diskas
+	Free Space	Laisva vieta
+	Startup	Paleidimo metu
+	System temp folder: {path}	Sistemos laikinųjų failų aplankas: {path}
+	You can also change your scratch disks by holding control-alt when launching PhotoCraft.	Taip pat galite pakeisti laikinųjų diskų nustatymus paleisdami PhotoCraft ir laikydami nuspaudę Ctrl + Alt.
+	Scratch Size Limit (MB, 0 = No Limit)	Laikinojo disko dydžio riba (MB, 0 – neribojama)
