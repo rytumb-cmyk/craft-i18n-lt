@@ -4329,9 +4329,9 @@ shape	Appearance
 	Manage Plugins…
 	Plugins…
 
-	New Document Preset Resolutions	Naujo dokumento išankstinių nuostatų raiška
-	Column Size	Stulpelio dydis
-	Point/Pica Size	Punkto / picos dydis
+	New Document Preset Resolutions	Naujo dokumento numatytosios raiškos
+	Column Size	Stulpelio matmenys
+	Point/Pica Size	Punkto ir picos dydis
 	Screen Resolution	Ekrano raiška
 	Screen Resolution:	Ekrano raiška:
 	Transparency Settings	Skaidrumo nustatymai
@@ -4457,3 +4457,7 @@ shape	Appearance
 	Enable Generator Plug-Ins.	Įjungti „Generator“ papildinius.
 	Use additional plug-ins folder	Naudoti papildomų papildinių aplanką
 	Additional plug-ins folder	Papildomų papildinių aplankas
+	Print Resolution:	Spausdinimo raiška:
+	Rulers:	Liniuotės:
+	Width:	Plotis:
+	Gutter:	Tarpas:
